@@ -1,75 +1,64 @@
-# Resume & LinkedIn Portfolio Guide
+# Resume, LinkedIn, & Career Preparation Guide
 
-**Project**: Syntecxhub Banking Risk Analytics  
-**Goal**: Maximize ATS visibility and recruiter engagement.  
-**Author**: Priya Pradeep Nakate  
-**Role**: Senior BI Consultant & Data Storytelling Expert  
+This guide provides materials to help you feature this project on your resume, post about it on LinkedIn, and prepare for interviews. All descriptions are written to sound authentic and focus on the business results of your work.
 
 ---
 
-## 1. ATS-Optimized Resume Descriptions
-Copy and paste these bullet points into your Resume under **Projects** or **Experience**:
+## 1. Resume Bullet Points (ATS-Friendly)
 
-### Project Title: Banking Risk Analytics & Loan Performance Dashboard
-**Key Technologies**: Power BI Desktop, Advanced DAX, SQL (PostgreSQL/SQL Server), Python (Pandas, NumPy), Data Warehousing (Star Schema).
+Add these bullet points under your **Projects** or **Technical Experience** section:
 
-- **Data Modeling & Architecture**: Designed and implemented an industry-grade Star Schema containing 1 Fact table and 6 normalized Dimension tables, enforcing referential integrity and leveraging alphanumeric surrogate keys for optimized query execution.
-- **SQL Analysis**: Authored 100+ lines of production-ready SQL utilizing window functions (`LAG`, `SUM OVER`), common table expressions (CTEs), and advanced aggregates to profile loan defaults, geographic risk concentrations, and Month-over-Month (MoM) portfolio growth.
-- **Advanced DAX Development**: Developed a suite of complex DAX measures (YTD totals, MoM growth percentages, rolling recoveries, and dynamic calendar filtering using `USERELATIONSHIP`) to monitor portfolio health, default rates, and borrower DTI ratios.
-- **Interactive Visual Design**: Built a 6-page interactive executive dashboard in Power BI featuring Good vs. Bad loan splits, borrower segmentation (income tiers, home ownership), geographic heat maps, and underwriting risk grids, resulting in a self-service BI asset for credit risk management.
-- **Data Auditing & ETL**: Programmatically resolved 100% of data quality issues (whitespace trim, NULL value imputation for 1,438 records, numeric outlier bounds checking) using a custom Python ETL pipeline.
+### Syntecxhub — Data Analytics Intern (15 May 2025 – 22 May 2025)
+**Project: Banking Risk Analytics & Loan Portfolio Intelligence Dashboard**
+**Tools used**: Power BI, SQL (PostgreSQL/SQL Server), Python (pandas), Star Schema Data Modeling.
+
+
+* **Database Design**: Rebuilt a flat 38k-row loan dataset into a normalized Star Schema containing a central Fact table and six Dimension tables (Customer, Employment, Geography, Date, Grade, and Purpose) to speed up analytical queries and prevent redundant data.
+* **SQL Querying**: Wrote SQL scripts using Common Table Expressions (CTEs), window functions, and table joins to analyze default trends, calculate Month-over-Month (MoM) originations growth, and spot geographic risk patterns.
+* **Power BI Dashboard**: Created an interactive 6-page dashboard featuring an Executive Summary, Loan Portfolio Deep-Dive, Borrower Risk Analysis, and Geographic Performance. Implemented inactive relationships in DAX using `USERELATIONSHIP` to report on multiple dates (issue date, payment date, credit pull).
+* **Data Preparation**: Programmed a Python data pipeline using pandas to handle missing records (mapping null employment fields to "Unknown"), format text casing, calculate income categories, and check referential integrity constraints across the database.
+* **Risk Insights**: Discovered a key interest rate pricing mismatch where 60-month terms defaulted at 22.34% but were priced only 3.8% higher than 36-month terms (10.71% default), recommending a 250 basis point increase to protect interest margins.
 
 ---
 
-## 2. Professional LinkedIn Post Template
-Copy this text, customize your name, and post it on LinkedIn to showcase your portfolio:
+## 2. LinkedIn Post Template
+
+Share your project with your network using this draft:
 
 ```text
-🚀 Thrilled to share my latest data analytics project: Syntecxhub Banking Risk & Loan Performance Analytics!
+I just finished a new project analyzing loan default trends and credit risk using SQL, Python, and Power BI. 
 
-In the banking sector, monitoring default patterns and understanding borrower profiles is key to mitigating credit risk and steering strategic growth. I built a complete, end-to-end analytics solution using SQL, Python, and Power BI to analyze a large-scale loan portfolio.
+Lending institutions rely on clear data to manage credit risk and make pricing decisions. For this project, I processed a dataset of 38,000 loans to see where default risks were clustered and how the bank could optimize its rates.
 
-Key accomplishments of the project:
-1️⃣ Data Warehousing & Star Schema: Restructured a flat dataset into a normalized Star Schema consisting of 1 Fact Table and 6 Dimension Tables (Customer, Employment, Geography, Loan Details, Grade, and Date), improving query efficiency.
-2️⃣ Advanced SQL: Authored optimized SQL scripts utilizing Common Table Expressions (CTEs), Window Functions, and joins to segment customers and calculate Month-over-Month (MoM) originations growth.
-3️⃣ Python ETL: Programmed a data cleaning script to handle missing values, trim whitespaces, map state codes to full US names/regions, and enforce database referential integrity.
-4️⃣ Power BI Dashboard: Created a 6-page interactive executive reporting dashboard featuring deep dive sheets on Loan Performance, Customer Segmentation, Risk Analytics, and State-wise Default Concentrations.
-5️⃣ Business Insights: Extracted 25+ actionable recommendations for credit policy, showing that high DTI ratios (>20%) and renters represent the highest risk bands.
+Here are the key parts of the project:
+1. Data Design: Evolved flat csv files into a normalized Star Schema database model to optimize query speed and reporting structure.
+2. Data Prep: Wrote a Python script using pandas to handle missing data, format text, and map geographic state codes to regions.
+3. SQL Queries: Authored queries using window functions and CTEs to calculate growth trends and analyze customer segments.
+4. Power BI Reporting: Built a 6-page interactive dashboard showing portfolio yields, borrower demographics, and regional risk maps.
+5. Findings: Discovered that small business loans carry our highest default risk (25.6%) and that 60-month loans are underpriced relative to their default rate (22.3%).
 
-📂 Explore the full SQL scripts, data modeling guides, and documentation on my GitHub:
+You can check out my SQL scripts, python files, and full documentation on my GitHub repository here:
 👉 https://github.com/Priyan2520/Syntecxhub_Banking_Risk_Analytics
 
-I'd love to hear your thoughts! How does your organization monitor portfolio risk? Let's connect!
+I'd love to get your thoughts on this! If you work in risk or analytics, how does your team track default concentrations?
 
-#DataAnalytics #BusinessIntelligence #PowerBI #SQL #Python #RiskAnalytics #BankingDomain #DataStorytelling #StarSchema #JobSearch #Portfolio Showcase
+#dataanalytics #powerbi #sql #python #riskmanagement #banking #portfolioanalytics
 ```
+
 ---
 
-## 3. Recruiter Email Pitch
-If you are applying directly to a Data Analyst position in finance, banking, or fintech, customize and send this note:
+## 3. Interview Talking Points (STAR Method)
 
-```text
-Subject: Portfolio Submission: Banking Risk Analyst - Priya Pradeep Nakate
+When discussing this project in interviews, structure your answers using the **Situation, Task, Action, Result (STAR)** framework.
 
-Dear [Recruiter Name / Hiring Manager],
+### Question: "Can you tell me about a time you handled messy data and prepared it for analysis?"
+* **Situation**: I worked with a raw lending dataset containing 38,000 loan records. The files were flat, contained missing employment data, had inconsistent spacing, and lacked regional categories.
+* **Task**: I needed to clean the data, normalize it into a relational database schema, and enrich it to support geographic and demographic reports in Power BI.
+* **Action**: I wrote a Python script using `pandas` to trim trailing spaces, replace missing employment titles with "Unknown", and map state abbreviations to regions. I then split the data into a conformed Star Schema. I also wrote a testing script (`verify_integrity.py`) to double-check that all primary keys were unique and that every foreign key in the fact table successfully joined to its dimension table.
+* **Result**: The cleaned files had zero referential integrity errors. By normalising the tables, I reduced the file size, optimized query performance, and set up a clean structure for the Power BI dashboard.
 
-I am writing to express my interest in the Data Analyst position. I recently completed a portfolio-grade project on Banking Risk Analytics that mimics the real-world responsibilities of a credit risk analyst.
-
-The project, titled "Syntecxhub Banking Risk Analytics", utilizes a data warehousing Star Schema model (1 Fact, 6 Dimensions) to audit loan repayment trends, borrower profiles, and default risk.
-
-For this project, I:
-- Authored production-ready SQL scripts with window functions to track MoM origination metrics and ROI.
-- Coded a Python ETL script to perform whitespace trimming, value imputation, and geographic mapping.
-- Formulated advanced DAX measures in Power BI (including time intelligence and inactive join handling via USERELATIONSHIP) to build a 6-page executive dashboard.
-
-You can view the full repository here: https://github.com/Priyan2520/Syntecxhub_Banking_Risk_Analytics
-
-I would welcome the opportunity to discuss how my analytical skills and database design experience can add value to your team.
-
-Best regards,
-
-Priya Pradeep Nakate
-9372827502
-nakatepriya525@gmail.com
-https://www.linkedin.com/in/priyanakate25/
-```
+### Question: "How do you translate technical findings into recommendations for business leaders?"
+* **Situation**: While analyzing the loan portfolio using SQL and Power BI, I found several areas where the bank's pricing did not match the risk of the borrowers.
+* **Task**: I needed to present these findings to executive stakeholders in a clear, non-technical way and offer actionable steps.
+* **Action**: I wrote a management report summarizing the findings. I highlighted two critical issues: 60-month loans defaulted at 22.34% (double the 36-month rate) but were only priced 3.8% higher, and Grade G loans operated at a net loss because their default rate (31.31%) was higher than their interest rate (21.40%). 
+* **Result**: I proposed a 250 basis point increase for 60-month loans and a 300 basis point increase for Grade F/G loans. This translates technical data directly into profit-protecting credit policies.

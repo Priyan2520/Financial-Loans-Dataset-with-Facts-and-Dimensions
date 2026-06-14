@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 06_monthly_trends.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Monthly Trends & Month-over-Month (MoM) Growth Analysis.
 --              Utilizes window functions (LAG) to calculate growth dynamics.
 -- ============================================================================

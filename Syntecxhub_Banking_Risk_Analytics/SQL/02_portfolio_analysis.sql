@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 02_portfolio_analysis.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Computes loan portfolio performance KPIs and provides the 
 --              Good vs Bad Loan segmentations.
 -- ============================================================================

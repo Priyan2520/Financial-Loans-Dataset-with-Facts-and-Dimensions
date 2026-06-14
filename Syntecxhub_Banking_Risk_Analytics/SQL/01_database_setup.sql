@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 01_database_setup.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Creates the physical database schema (Star Schema),
 --              defines PK/FK constraints, check constraints, and indexes.
 -- DATABASE SYSTEM: PostgreSQL / SQL Server / Oracle compatible

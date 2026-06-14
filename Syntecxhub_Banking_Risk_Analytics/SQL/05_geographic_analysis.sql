@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 05_geographic_analysis.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Geographic Analysis. Evaluates lending volumes, repayment ratios, 
 --              and defaults state-by-state and by macro-region.
 -- ============================================================================

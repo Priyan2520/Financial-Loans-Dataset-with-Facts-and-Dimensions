@@ -1,0 +1,28 @@
+# Python virtual environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Power BI temporary files and backups
+*.tmp
+*.pbit
+*.pbi
+*.pbip
+*.pbix.temp
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.workspace

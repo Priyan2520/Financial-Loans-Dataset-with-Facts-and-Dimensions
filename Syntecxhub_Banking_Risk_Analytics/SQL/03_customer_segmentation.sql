@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 03_customer_segmentation.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Customer Segmentation Analysis. Identifies the most profitable 
 --              customer tiers and the highest-risk cohorts.
 -- ============================================================================

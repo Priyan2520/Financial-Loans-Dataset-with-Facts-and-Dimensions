@@ -3,7 +3,10 @@
 **Project**: Syntecxhub Banking Risk Analytics  
 **Objective**: Prepare candidates for Data Analyst, BI Developer, and Risk Analyst roles.  
 **Author**: Priya Pradeep Nakate  
-**Role**: Senior Data Analyst & Banking Domain Expert  
+**Role**: Data Analytics Intern  
+**Organization**: Syntecxhub  
+**Internship Period**: 15 May 2025 – 22 May 2025  
+
 
 ---
 

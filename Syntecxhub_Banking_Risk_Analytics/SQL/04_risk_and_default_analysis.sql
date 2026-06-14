@@ -2,7 +2,8 @@
 -- PROJECT: Syntecxhub Banking Risk Analytics
 -- SCRIPT: 04_risk_and_default_analysis.sql
 -- AUTHOR: Priya Pradeep Nakate
--- ROLE: Senior Data Analyst & SQL Architect
+-- ROLE: Data Analytics Intern (Syntecxhub)
+
 -- DESCRIPTION: Credit Risk and Default Analysis. Analyzes risk correlation with 
 --              Credit Grades, DTI bands, and Interest Rate tiers.
 -- ============================================================================
