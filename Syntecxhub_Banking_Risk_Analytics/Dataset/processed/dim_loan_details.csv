@@ -1,0 +1,3417 @@
+dim_loan_id,term,loan_status,verification_status,purpose_id,grade_id
+1,36 months,Fully Paid,Source Verified,P01,G01
+2,36 months,Fully Paid,Verified,P01,G01
+3,36 months,Fully Paid,Not Verified,P03,G01
+4,36 months,Fully Paid,Source Verified,P03,G01
+5,36 months,Fully Paid,Verified,P03,G01
+6,36 months,Fully Paid,Not Verified,P05,G01
+7,36 months,Fully Paid,Not Verified,P02,G01
+8,36 months,Fully Paid,Source Verified,P02,G01
+9,36 months,Fully Paid,Verified,P02,G01
+10,36 months,Charged Off,Not Verified,P01,G01
+11,36 months,Charged Off,Source Verified,P01,G01
+12,36 months,Charged Off,Verified,P01,G01
+13,36 months,Charged Off,Not Verified,P02,G01
+14,36 months,Charged Off,Source Verified,P02,G01
+15,36 months,Charged Off,Verified,P02,G01
+16,36 months,Charged Off,Not Verified,P03,G01
+17,36 months,Charged Off,Verified,P03,G01
+18,36 months,Charged Off,Not Verified,P05,G01
+19,36 months,Charged Off,Source Verified,P07,G01
+20,36 months,Charged Off,Source Verified,P08,G01
+21,36 months,Charged Off,Not Verified,P09,G01
+22,36 months,Charged Off,Not Verified,P10,G01
+23,36 months,Charged Off,Source Verified,P13,G01
+24,36 months,Charged Off,Verified,P13,G01
+25,36 months,Charged Off,Not Verified,P14,G01
+26,36 months,Fully Paid,Not Verified,P01,G01
+27,36 months,Fully Paid,Source Verified,P01,G02
+28,36 months,Fully Paid,Verified,P01,G02
+29,36 months,Fully Paid,Source Verified,P05,G01
+30,36 months,Fully Paid,Verified,P05,G01
+31,36 months,Fully Paid,Not Verified,P06,G01
+32,36 months,Fully Paid,Source Verified,P06,G01
+33,36 months,Fully Paid,Verified,P06,G01
+34,36 months,Fully Paid,Not Verified,P07,G01
+35,36 months,Fully Paid,Source Verified,P07,G01
+36,36 months,Fully Paid,Verified,P07,G01
+37,36 months,Fully Paid,Not Verified,P08,G01
+38,36 months,Fully Paid,Source Verified,P08,G01
+39,36 months,Fully Paid,Verified,P08,G01
+40,36 months,Fully Paid,Not Verified,P09,G01
+41,36 months,Fully Paid,Source Verified,P09,G01
+42,36 months,Fully Paid,Verified,P09,G01
+43,36 months,Fully Paid,Not Verified,P10,G01
+44,36 months,Fully Paid,Source Verified,P10,G01
+45,36 months,Fully Paid,Verified,P10,G01
+46,36 months,Fully Paid,Not Verified,P11,G01
+47,36 months,Fully Paid,Source Verified,P11,G01
+48,36 months,Fully Paid,Verified,P11,G01
+49,36 months,Fully Paid,Not Verified,P12,G01
+50,36 months,Fully Paid,Source Verified,P12,G01
+51,36 months,Fully Paid,Verified,P12,G01
+52,36 months,Fully Paid,Not Verified,P13,G01
+53,36 months,Fully Paid,Source Verified,P13,G01
+54,36 months,Fully Paid,Verified,P13,G01
+55,36 months,Fully Paid,Not Verified,P14,G01
+56,36 months,Fully Paid,Source Verified,P14,G01
+57,36 months,Fully Paid,Verified,P14,G01
+58,36 months,Charged Off,Not Verified,P01,G02
+59,36 months,Charged Off,Source Verified,P01,G02
+60,36 months,Charged Off,Verified,P01,G02
+61,36 months,Charged Off,Not Verified,P02,G02
+62,36 months,Charged Off,Source Verified,P02,G02
+63,36 months,Charged Off,Verified,P02,G02
+64,36 months,Charged Off,Not Verified,P03,G02
+65,36 months,Charged Off,Source Verified,P03,G02
+66,36 months,Charged Off,Verified,P03,G02
+67,36 months,Charged Off,Not Verified,P05,G02
+68,36 months,Charged Off,Source Verified,P05,G02
+69,36 months,Charged Off,Verified,P05,G02
+70,36 months,Charged Off,Not Verified,P07,G02
+71,36 months,Charged Off,Source Verified,P07,G02
+72,36 months,Charged Off,Not Verified,P09,G02
+73,36 months,Charged Off,Not Verified,P10,G02
+74,36 months,Charged Off,Source Verified,P10,G02
+75,36 months,Charged Off,Verified,P10,G02
+76,36 months,Charged Off,Not Verified,P12,G02
+77,36 months,Charged Off,Source Verified,P12,G02
+78,36 months,Charged Off,Verified,P12,G02
+79,36 months,Fully Paid,Not Verified,P01,G02
+80,36 months,Fully Paid,Source Verified,P05,G02
+81,36 months,Fully Paid,Verified,P05,G02
+82,36 months,Fully Paid,Not Verified,P06,G02
+83,36 months,Fully Paid,Source Verified,P06,G02
+84,36 months,Fully Paid,Verified,P06,G02
+85,36 months,Fully Paid,Not Verified,P07,G02
+86,36 months,Fully Paid,Verified,P08,G02
+87,36 months,Fully Paid,Not Verified,P09,G02
+88,36 months,Fully Paid,Source Verified,P09,G02
+89,36 months,Fully Paid,Verified,P09,G02
+90,36 months,Fully Paid,Not Verified,P10,G02
+91,36 months,Fully Paid,Source Verified,P10,G02
+92,36 months,Fully Paid,Source Verified,P07,G02
+93,36 months,Fully Paid,Verified,P07,G02
+94,36 months,Fully Paid,Not Verified,P08,G02
+95,36 months,Fully Paid,Source Verified,P08,G02
+96,36 months,Fully Paid,Not Verified,P02,G02
+97,36 months,Fully Paid,Source Verified,P02,G02
+98,36 months,Fully Paid,Verified,P02,G02
+99,36 months,Fully Paid,Not Verified,P03,G02
+100,36 months,Fully Paid,Source Verified,P03,G02
+101,36 months,Fully Paid,Verified,P03,G02
+102,36 months,Fully Paid,Not Verified,P04,G02
+103,36 months,Fully Paid,Not Verified,P05,G02
+104,36 months,Fully Paid,Verified,P01,G03
+105,36 months,Fully Paid,Not Verified,P02,G03
+106,36 months,Fully Paid,Source Verified,P02,G03
+107,36 months,Fully Paid,Verified,P10,G02
+108,36 months,Fully Paid,Source Verified,P11,G02
+109,36 months,Fully Paid,Verified,P11,G02
+110,36 months,Fully Paid,Not Verified,P12,G02
+111,36 months,Fully Paid,Source Verified,P12,G02
+112,36 months,Fully Paid,Verified,P12,G02
+113,36 months,Fully Paid,Not Verified,P13,G02
+114,36 months,Fully Paid,Source Verified,P13,G02
+115,36 months,Fully Paid,Verified,P13,G02
+116,36 months,Fully Paid,Not Verified,P14,G02
+117,36 months,Fully Paid,Source Verified,P14,G02
+118,36 months,Fully Paid,Verified,P14,G02
+119,60 months,Charged Off,Verified,P01,G02
+120,60 months,Fully Paid,Not Verified,P01,G02
+121,60 months,Fully Paid,Verified,P01,G02
+122,60 months,Fully Paid,Not Verified,P02,G02
+123,60 months,Fully Paid,Not Verified,P03,G02
+124,60 months,Fully Paid,Not Verified,P07,G02
+125,60 months,Fully Paid,Verified,P07,G02
+126,60 months,Fully Paid,Source Verified,P08,G02
+127,60 months,Fully Paid,Source Verified,P10,G02
+128,36 months,Charged Off,Not Verified,P01,G03
+129,36 months,Charged Off,Source Verified,P01,G03
+130,36 months,Charged Off,Verified,P01,G03
+131,36 months,Charged Off,Not Verified,P02,G03
+132,36 months,Charged Off,Source Verified,P02,G03
+133,36 months,Charged Off,Not Verified,P03,G03
+134,36 months,Charged Off,Source Verified,P03,G03
+135,36 months,Charged Off,Verified,P03,G03
+136,36 months,Charged Off,Verified,P04,G03
+137,36 months,Charged Off,Not Verified,P05,G03
+138,36 months,Charged Off,Verified,P05,G03
+139,36 months,Charged Off,Not Verified,P07,G03
+140,36 months,Charged Off,Source Verified,P07,G03
+141,36 months,Charged Off,Verified,P07,G03
+142,36 months,Charged Off,Not Verified,P08,G03
+143,36 months,Charged Off,Verified,P08,G03
+144,36 months,Charged Off,Not Verified,P09,G03
+145,36 months,Charged Off,Source Verified,P09,G03
+146,36 months,Charged Off,Verified,P09,G03
+147,36 months,Charged Off,Not Verified,P10,G03
+148,36 months,Charged Off,Source Verified,P10,G03
+149,36 months,Charged Off,Verified,P10,G03
+150,36 months,Charged Off,Not Verified,P11,G03
+151,36 months,Charged Off,Not Verified,P12,G03
+152,36 months,Charged Off,Source Verified,P12,G03
+153,36 months,Charged Off,Verified,P12,G03
+154,36 months,Charged Off,Verified,P14,G03
+155,36 months,Fully Paid,Not Verified,P01,G03
+156,36 months,Fully Paid,Source Verified,P01,G03
+157,36 months,Fully Paid,Verified,P05,G03
+158,36 months,Fully Paid,Not Verified,P06,G03
+159,36 months,Fully Paid,Source Verified,P06,G03
+160,36 months,Fully Paid,Verified,P06,G03
+161,36 months,Fully Paid,Not Verified,P07,G03
+162,36 months,Fully Paid,Source Verified,P07,G03
+163,36 months,Fully Paid,Verified,P07,G03
+164,36 months,Fully Paid,Not Verified,P08,G03
+165,36 months,Fully Paid,Source Verified,P10,G03
+166,36 months,Fully Paid,Verified,P10,G03
+167,36 months,Fully Paid,Source Verified,P11,G03
+168,36 months,Fully Paid,Not Verified,P12,G03
+169,36 months,Fully Paid,Source Verified,P08,G03
+170,36 months,Fully Paid,Verified,P08,G03
+171,36 months,Fully Paid,Not Verified,P09,G03
+172,36 months,Fully Paid,Source Verified,P09,G03
+173,36 months,Fully Paid,Verified,P09,G03
+174,36 months,Fully Paid,Not Verified,P10,G03
+175,36 months,Fully Paid,Verified,P02,G03
+176,36 months,Fully Paid,Not Verified,P03,G03
+177,36 months,Fully Paid,Source Verified,P03,G03
+178,36 months,Fully Paid,Verified,P03,G03
+179,36 months,Fully Paid,Not Verified,P04,G03
+180,36 months,Fully Paid,Verified,P04,G03
+181,36 months,Fully Paid,Not Verified,P05,G03
+182,36 months,Fully Paid,Source Verified,P05,G03
+183,36 months,Fully Paid,Source Verified,P01,G04
+184,36 months,Fully Paid,Source Verified,P12,G03
+185,36 months,Fully Paid,Verified,P12,G03
+186,36 months,Fully Paid,Not Verified,P13,G03
+187,36 months,Fully Paid,Source Verified,P13,G03
+188,36 months,Fully Paid,Verified,P13,G03
+189,36 months,Fully Paid,Not Verified,P14,G03
+190,36 months,Fully Paid,Source Verified,P14,G03
+191,36 months,Fully Paid,Verified,P14,G03
+192,60 months,Charged Off,Not Verified,P10,G03
+193,60 months,Fully Paid,Not Verified,P01,G03
+194,60 months,Fully Paid,Source Verified,P01,G03
+195,60 months,Fully Paid,Verified,P01,G03
+196,60 months,Fully Paid,Not Verified,P02,G03
+197,60 months,Fully Paid,Source Verified,P02,G03
+198,60 months,Fully Paid,Verified,P02,G03
+199,60 months,Fully Paid,Not Verified,P03,G03
+200,60 months,Fully Paid,Source Verified,P03,G03
+201,60 months,Fully Paid,Verified,P03,G03
+202,60 months,Fully Paid,Not Verified,P05,G03
+203,60 months,Fully Paid,Verified,P05,G03
+204,60 months,Fully Paid,Not Verified,P07,G03
+205,60 months,Fully Paid,Source Verified,P07,G03
+206,60 months,Fully Paid,Verified,P07,G03
+207,60 months,Fully Paid,Not Verified,P09,G03
+208,60 months,Fully Paid,Verified,P09,G03
+209,60 months,Fully Paid,Not Verified,P10,G03
+210,60 months,Fully Paid,Source Verified,P10,G03
+211,60 months,Fully Paid,Verified,P10,G03
+212,60 months,Fully Paid,Not Verified,P12,G03
+213,60 months,Fully Paid,Not Verified,P13,G03
+214,36 months,Charged Off,Not Verified,P01,G04
+215,36 months,Charged Off,Source Verified,P01,G04
+216,36 months,Charged Off,Verified,P01,G04
+217,36 months,Charged Off,Not Verified,P02,G04
+218,36 months,Charged Off,Source Verified,P02,G04
+219,36 months,Charged Off,Verified,P02,G04
+220,36 months,Charged Off,Not Verified,P03,G04
+221,36 months,Charged Off,Source Verified,P03,G04
+222,36 months,Charged Off,Verified,P03,G04
+223,36 months,Charged Off,Not Verified,P04,G04
+224,36 months,Charged Off,Not Verified,P05,G04
+225,36 months,Charged Off,Source Verified,P05,G04
+226,36 months,Charged Off,Verified,P05,G04
+227,36 months,Charged Off,Source Verified,P06,G04
+228,36 months,Charged Off,Not Verified,P07,G04
+229,36 months,Charged Off,Source Verified,P07,G04
+230,36 months,Charged Off,Verified,P07,G04
+231,36 months,Charged Off,Not Verified,P08,G04
+232,36 months,Charged Off,Not Verified,P09,G04
+233,36 months,Charged Off,Source Verified,P09,G04
+234,36 months,Charged Off,Not Verified,P10,G04
+235,36 months,Charged Off,Source Verified,P10,G04
+236,36 months,Charged Off,Verified,P10,G04
+237,36 months,Charged Off,Source Verified,P11,G04
+238,36 months,Charged Off,Verified,P11,G04
+239,36 months,Charged Off,Not Verified,P12,G04
+240,36 months,Charged Off,Source Verified,P12,G04
+241,36 months,Charged Off,Verified,P12,G04
+242,36 months,Charged Off,Not Verified,P13,G04
+243,36 months,Charged Off,Verified,P13,G04
+244,36 months,Charged Off,Not Verified,P14,G04
+245,36 months,Charged Off,Verified,P14,G04
+246,36 months,Fully Paid,Not Verified,P01,G04
+247,36 months,Fully Paid,Not Verified,P02,G04
+248,36 months,Fully Paid,Source Verified,P02,G04
+249,36 months,Fully Paid,Source Verified,P03,G04
+250,36 months,Fully Paid,Verified,P02,G04
+251,36 months,Fully Paid,Not Verified,P03,G04
+252,36 months,Fully Paid,Verified,P01,G04
+253,36 months,Fully Paid,Source Verified,P10,G04
+254,36 months,Fully Paid,Verified,P10,G04
+255,36 months,Fully Paid,Not Verified,P11,G04
+256,36 months,Fully Paid,Source Verified,P11,G04
+257,36 months,Fully Paid,Not Verified,P12,G04
+258,36 months,Fully Paid,Verified,P03,G04
+259,36 months,Fully Paid,Not Verified,P04,G04
+260,36 months,Fully Paid,Source Verified,P04,G04
+261,36 months,Fully Paid,Verified,P04,G04
+262,36 months,Fully Paid,Not Verified,P05,G04
+263,36 months,Fully Paid,Source Verified,P05,G04
+264,36 months,Fully Paid,Verified,P05,G04
+265,36 months,Fully Paid,Not Verified,P06,G04
+266,36 months,Fully Paid,Source Verified,P06,G04
+267,36 months,Fully Paid,Verified,P06,G04
+268,36 months,Fully Paid,Not Verified,P07,G04
+269,36 months,Fully Paid,Source Verified,P07,G04
+270,36 months,Fully Paid,Verified,P07,G04
+271,36 months,Fully Paid,Not Verified,P08,G04
+272,36 months,Fully Paid,Source Verified,P08,G04
+273,36 months,Fully Paid,Verified,P08,G04
+274,36 months,Fully Paid,Not Verified,P09,G04
+275,36 months,Fully Paid,Source Verified,P09,G04
+276,36 months,Fully Paid,Verified,P09,G04
+277,36 months,Fully Paid,Not Verified,P10,G04
+278,36 months,Charged Off,Not Verified,P02,G05
+279,36 months,Charged Off,Verified,P02,G05
+280,36 months,Charged Off,Not Verified,P03,G05
+281,36 months,Charged Off,Source Verified,P03,G05
+282,36 months,Charged Off,Verified,P03,G05
+283,36 months,Charged Off,Verified,P04,G05
+284,36 months,Charged Off,Not Verified,P05,G05
+285,36 months,Charged Off,Source Verified,P05,G05
+286,36 months,Charged Off,Verified,P05,G05
+287,36 months,Charged Off,Not Verified,P06,G05
+288,36 months,Charged Off,Not Verified,P07,G05
+289,36 months,Charged Off,Source Verified,P07,G05
+290,36 months,Charged Off,Verified,P07,G05
+291,36 months,Charged Off,Not Verified,P08,G05
+292,36 months,Charged Off,Source Verified,P08,G05
+293,36 months,Charged Off,Not Verified,P09,G05
+294,36 months,Charged Off,Source Verified,P09,G05
+295,36 months,Charged Off,Verified,P09,G05
+296,36 months,Charged Off,Not Verified,P10,G05
+297,36 months,Charged Off,Source Verified,P10,G05
+298,36 months,Charged Off,Verified,P10,G05
+299,36 months,Charged Off,Not Verified,P12,G05
+300,36 months,Charged Off,Source Verified,P12,G05
+301,36 months,Charged Off,Verified,P12,G05
+302,36 months,Charged Off,Not Verified,P13,G05
+303,36 months,Charged Off,Source Verified,P13,G05
+304,36 months,Charged Off,Verified,P13,G05
+305,36 months,Fully Paid,Not Verified,P01,G05
+306,36 months,Fully Paid,Source Verified,P12,G04
+307,36 months,Fully Paid,Verified,P12,G04
+308,36 months,Fully Paid,Not Verified,P13,G04
+309,36 months,Fully Paid,Source Verified,P13,G04
+310,36 months,Fully Paid,Verified,P13,G04
+311,36 months,Fully Paid,Not Verified,P14,G04
+312,36 months,Fully Paid,Source Verified,P14,G04
+313,36 months,Fully Paid,Verified,P14,G04
+314,60 months,Charged Off,Not Verified,P01,G04
+315,60 months,Charged Off,Source Verified,P01,G04
+316,60 months,Charged Off,Verified,P01,G04
+317,60 months,Charged Off,Source Verified,P02,G04
+318,60 months,Charged Off,Verified,P02,G04
+319,60 months,Charged Off,Source Verified,P05,G04
+320,60 months,Charged Off,Not Verified,P09,G04
+321,60 months,Charged Off,Verified,P10,G04
+322,60 months,Charged Off,Source Verified,P11,G04
+323,60 months,Charged Off,Source Verified,P13,G04
+324,60 months,Current,Not Verified,P01,G04
+325,60 months,Current,Verified,P01,G04
+326,60 months,Current,Not Verified,P05,G04
+327,60 months,Current,Source Verified,P05,G04
+328,60 months,Current,Verified,P05,G04
+329,60 months,Current,Not Verified,P08,G04
+330,60 months,Current,Not Verified,P10,G04
+331,60 months,Current,Source Verified,P12,G04
+332,60 months,Fully Paid,Not Verified,P01,G04
+333,60 months,Fully Paid,Source Verified,P01,G04
+334,60 months,Fully Paid,Verified,P01,G04
+335,60 months,Fully Paid,Not Verified,P02,G04
+336,60 months,Fully Paid,Source Verified,P02,G04
+337,60 months,Fully Paid,Verified,P02,G04
+338,60 months,Fully Paid,Not Verified,P03,G04
+339,60 months,Fully Paid,Source Verified,P03,G04
+340,60 months,Fully Paid,Not Verified,P05,G04
+341,60 months,Fully Paid,Source Verified,P05,G04
+342,60 months,Fully Paid,Not Verified,P06,G04
+343,60 months,Fully Paid,Verified,P06,G04
+344,60 months,Fully Paid,Not Verified,P07,G04
+345,60 months,Fully Paid,Source Verified,P07,G04
+346,60 months,Fully Paid,Not Verified,P08,G04
+347,60 months,Fully Paid,Source Verified,P09,G04
+348,60 months,Fully Paid,Not Verified,P10,G04
+349,60 months,Fully Paid,Source Verified,P10,G04
+350,60 months,Fully Paid,Verified,P10,G04
+351,60 months,Fully Paid,Not Verified,P12,G04
+352,60 months,Fully Paid,Source Verified,P12,G04
+353,60 months,Fully Paid,Verified,P12,G04
+354,60 months,Fully Paid,Source Verified,P14,G04
+355,60 months,Fully Paid,Verified,P14,G04
+356,36 months,Charged Off,Not Verified,P01,G05
+357,36 months,Charged Off,Source Verified,P01,G05
+358,36 months,Charged Off,Verified,P01,G05
+359,36 months,Fully Paid,Not Verified,P02,G05
+360,36 months,Fully Paid,Source Verified,P02,G05
+361,36 months,Fully Paid,Verified,P02,G05
+362,36 months,Fully Paid,Not Verified,P03,G05
+363,36 months,Fully Paid,Source Verified,P01,G05
+364,36 months,Fully Paid,Verified,P01,G05
+365,36 months,Fully Paid,Verified,P05,G05
+366,36 months,Fully Paid,Not Verified,P06,G05
+367,36 months,Fully Paid,Source Verified,P06,G05
+368,36 months,Fully Paid,Verified,P06,G05
+369,36 months,Fully Paid,Not Verified,P07,G05
+370,36 months,Fully Paid,Source Verified,P07,G05
+371,36 months,Fully Paid,Verified,P07,G05
+372,36 months,Fully Paid,Source Verified,P10,G05
+373,36 months,Fully Paid,Verified,P10,G05
+374,36 months,Fully Paid,Not Verified,P08,G05
+375,36 months,Fully Paid,Source Verified,P08,G05
+376,36 months,Fully Paid,Verified,P08,G05
+377,36 months,Fully Paid,Not Verified,P09,G05
+378,36 months,Fully Paid,Source Verified,P09,G05
+379,36 months,Fully Paid,Verified,P09,G05
+380,36 months,Fully Paid,Not Verified,P10,G05
+381,36 months,Fully Paid,Source Verified,P03,G05
+382,36 months,Fully Paid,Verified,P03,G05
+383,36 months,Fully Paid,Not Verified,P04,G05
+384,36 months,Fully Paid,Source Verified,P04,G05
+385,36 months,Fully Paid,Verified,P04,G05
+386,36 months,Fully Paid,Not Verified,P05,G05
+387,36 months,Fully Paid,Source Verified,P05,G05
+388,36 months,Fully Paid,Source Verified,P01,G06
+389,36 months,Fully Paid,Not Verified,P11,G05
+390,36 months,Fully Paid,Source Verified,P11,G05
+391,36 months,Fully Paid,Not Verified,P12,G05
+392,36 months,Fully Paid,Source Verified,P12,G05
+393,36 months,Fully Paid,Verified,P12,G05
+394,36 months,Fully Paid,Not Verified,P13,G05
+395,36 months,Fully Paid,Source Verified,P13,G05
+396,36 months,Fully Paid,Verified,P13,G05
+397,36 months,Fully Paid,Not Verified,P14,G05
+398,36 months,Fully Paid,Source Verified,P14,G05
+399,36 months,Fully Paid,Verified,P14,G05
+400,60 months,Charged Off,Not Verified,P01,G05
+401,60 months,Charged Off,Source Verified,P01,G05
+402,60 months,Charged Off,Verified,P01,G05
+403,60 months,Charged Off,Not Verified,P02,G05
+404,60 months,Charged Off,Not Verified,P03,G05
+405,60 months,Charged Off,Verified,P03,G05
+406,60 months,Charged Off,Verified,P05,G05
+407,60 months,Charged Off,Not Verified,P06,G05
+408,60 months,Charged Off,Not Verified,P07,G05
+409,60 months,Charged Off,Source Verified,P07,G05
+410,60 months,Charged Off,Not Verified,P10,G05
+411,60 months,Charged Off,Verified,P10,G05
+412,60 months,Charged Off,Not Verified,P12,G05
+413,60 months,Charged Off,Source Verified,P12,G05
+414,60 months,Current,Not Verified,P01,G05
+415,60 months,Current,Source Verified,P01,G05
+416,60 months,Current,Verified,P01,G05
+417,60 months,Current,Not Verified,P02,G05
+418,60 months,Current,Not Verified,P03,G05
+419,60 months,Current,Source Verified,P03,G05
+420,60 months,Current,Verified,P03,G05
+421,60 months,Current,Not Verified,P05,G05
+422,60 months,Current,Verified,P06,G05
+423,60 months,Current,Not Verified,P07,G05
+424,60 months,Current,Source Verified,P07,G05
+425,60 months,Current,Not Verified,P10,G05
+426,60 months,Current,Source Verified,P10,G05
+427,60 months,Current,Verified,P10,G05
+428,60 months,Fully Paid,Not Verified,P01,G05
+429,60 months,Fully Paid,Source Verified,P01,G05
+430,60 months,Fully Paid,Verified,P01,G05
+431,60 months,Fully Paid,Not Verified,P02,G05
+432,60 months,Fully Paid,Source Verified,P02,G05
+433,60 months,Fully Paid,Verified,P02,G05
+434,60 months,Fully Paid,Not Verified,P03,G05
+435,60 months,Fully Paid,Source Verified,P03,G05
+436,60 months,Fully Paid,Verified,P03,G05
+437,60 months,Fully Paid,Not Verified,P05,G05
+438,60 months,Fully Paid,Source Verified,P05,G05
+439,60 months,Fully Paid,Verified,P05,G05
+440,60 months,Fully Paid,Not Verified,P06,G05
+441,60 months,Fully Paid,Not Verified,P07,G05
+442,60 months,Fully Paid,Source Verified,P07,G05
+443,60 months,Fully Paid,Verified,P07,G05
+444,60 months,Fully Paid,Verified,P08,G05
+445,60 months,Fully Paid,Not Verified,P10,G05
+446,60 months,Fully Paid,Source Verified,P10,G05
+447,60 months,Fully Paid,Verified,P10,G05
+448,60 months,Fully Paid,Verified,P11,G05
+449,60 months,Fully Paid,Source Verified,P12,G05
+450,60 months,Fully Paid,Verified,P12,G05
+451,60 months,Fully Paid,Not Verified,P13,G05
+452,60 months,Fully Paid,Source Verified,P13,G05
+453,60 months,Fully Paid,Not Verified,P14,G05
+454,60 months,Fully Paid,Source Verified,P14,G05
+455,60 months,Fully Paid,Verified,P14,G05
+456,36 months,Charged Off,Not Verified,P01,G06
+457,36 months,Charged Off,Source Verified,P01,G06
+458,36 months,Charged Off,Verified,P01,G06
+459,36 months,Charged Off,Not Verified,P02,G06
+460,36 months,Charged Off,Verified,P02,G06
+461,36 months,Charged Off,Not Verified,P03,G06
+462,36 months,Charged Off,Source Verified,P03,G06
+463,36 months,Charged Off,Verified,P03,G06
+464,36 months,Charged Off,Not Verified,P04,G06
+465,36 months,Charged Off,Verified,P04,G06
+466,36 months,Charged Off,Not Verified,P05,G06
+467,36 months,Charged Off,Source Verified,P05,G06
+468,36 months,Charged Off,Verified,P05,G06
+469,36 months,Charged Off,Source Verified,P06,G06
+470,36 months,Charged Off,Verified,P06,G06
+471,36 months,Charged Off,Not Verified,P07,G06
+472,36 months,Charged Off,Source Verified,P07,G06
+473,36 months,Charged Off,Verified,P07,G06
+474,36 months,Charged Off,Source Verified,P08,G06
+475,36 months,Charged Off,Not Verified,P09,G06
+476,36 months,Charged Off,Source Verified,P09,G06
+477,36 months,Charged Off,Not Verified,P10,G06
+478,36 months,Charged Off,Source Verified,P10,G06
+479,36 months,Charged Off,Verified,P10,G06
+480,36 months,Charged Off,Not Verified,P12,G06
+481,36 months,Charged Off,Verified,P12,G06
+482,36 months,Charged Off,Not Verified,P13,G06
+483,36 months,Charged Off,Verified,P13,G06
+484,36 months,Charged Off,Not Verified,P14,G06
+485,36 months,Charged Off,Source Verified,P14,G06
+486,36 months,Fully Paid,Not Verified,P01,G06
+487,36 months,Fully Paid,Source Verified,P03,G06
+488,36 months,Fully Paid,Verified,P03,G06
+489,36 months,Fully Paid,Not Verified,P04,G06
+490,36 months,Fully Paid,Source Verified,P04,G06
+491,36 months,Fully Paid,Not Verified,P05,G06
+492,36 months,Fully Paid,Source Verified,P07,G06
+493,36 months,Fully Paid,Verified,P07,G06
+494,36 months,Fully Paid,Not Verified,P08,G06
+495,36 months,Fully Paid,Source Verified,P08,G06
+496,36 months,Fully Paid,Verified,P08,G06
+497,36 months,Fully Paid,Not Verified,P09,G06
+498,36 months,Fully Paid,Source Verified,P09,G06
+499,36 months,Fully Paid,Source Verified,P05,G06
+500,36 months,Fully Paid,Verified,P05,G06
+501,36 months,Fully Paid,Not Verified,P06,G06
+502,36 months,Fully Paid,Source Verified,P06,G06
+503,36 months,Fully Paid,Verified,P06,G06
+504,36 months,Fully Paid,Not Verified,P07,G06
+505,36 months,Fully Paid,Verified,P01,G06
+506,36 months,Fully Paid,Not Verified,P02,G06
+507,36 months,Fully Paid,Source Verified,P02,G06
+508,36 months,Fully Paid,Verified,P02,G06
+509,36 months,Fully Paid,Not Verified,P03,G06
+510,36 months,Fully Paid,Verified,P09,G06
+511,36 months,Fully Paid,Not Verified,P10,G06
+512,36 months,Fully Paid,Source Verified,P10,G06
+513,36 months,Fully Paid,Verified,P10,G06
+514,36 months,Fully Paid,Not Verified,P11,G06
+515,36 months,Fully Paid,Source Verified,P11,G06
+516,36 months,Fully Paid,Verified,P11,G06
+517,36 months,Fully Paid,Not Verified,P12,G06
+518,36 months,Fully Paid,Source Verified,P12,G06
+519,36 months,Fully Paid,Verified,P12,G06
+520,36 months,Fully Paid,Not Verified,P13,G06
+521,36 months,Fully Paid,Source Verified,P13,G06
+522,36 months,Fully Paid,Verified,P13,G06
+523,36 months,Fully Paid,Not Verified,P14,G06
+524,36 months,Fully Paid,Source Verified,P14,G06
+525,36 months,Fully Paid,Verified,P14,G06
+526,60 months,Charged Off,Not Verified,P01,G06
+527,60 months,Charged Off,Source Verified,P01,G06
+528,60 months,Charged Off,Verified,P01,G06
+529,60 months,Charged Off,Not Verified,P02,G06
+530,60 months,Charged Off,Not Verified,P03,G06
+531,60 months,Charged Off,Source Verified,P03,G06
+532,60 months,Charged Off,Not Verified,P05,G06
+533,60 months,Charged Off,Verified,P07,G06
+534,60 months,Charged Off,Not Verified,P09,G06
+535,60 months,Charged Off,Not Verified,P10,G06
+536,60 months,Charged Off,Source Verified,P10,G06
+537,60 months,Charged Off,Source Verified,P12,G06
+538,60 months,Charged Off,Verified,P12,G06
+539,60 months,Current,Not Verified,P01,G06
+540,60 months,Current,Source Verified,P01,G06
+541,60 months,Current,Verified,P01,G06
+542,60 months,Current,Not Verified,P02,G06
+543,60 months,Current,Source Verified,P05,G06
+544,60 months,Current,Verified,P05,G06
+545,60 months,Current,Verified,P06,G06
+546,60 months,Current,Not Verified,P07,G06
+547,60 months,Current,Not Verified,P08,G06
+548,60 months,Current,Verified,P09,G06
+549,60 months,Current,Not Verified,P10,G06
+550,60 months,Current,Source Verified,P10,G06
+551,60 months,Current,Verified,P10,G06
+552,60 months,Current,Not Verified,P12,G06
+553,60 months,Current,Source Verified,P12,G06
+554,60 months,Current,Verified,P13,G06
+555,60 months,Fully Paid,Not Verified,P01,G06
+556,60 months,Fully Paid,Source Verified,P01,G06
+557,60 months,Fully Paid,Verified,P01,G06
+558,60 months,Fully Paid,Not Verified,P02,G06
+559,60 months,Fully Paid,Source Verified,P02,G06
+560,60 months,Fully Paid,Verified,P02,G06
+561,60 months,Fully Paid,Not Verified,P03,G06
+562,60 months,Fully Paid,Source Verified,P03,G06
+563,60 months,Fully Paid,Not Verified,P05,G06
+564,60 months,Fully Paid,Source Verified,P05,G06
+565,60 months,Fully Paid,Verified,P05,G06
+566,60 months,Fully Paid,Verified,P06,G06
+567,60 months,Fully Paid,Not Verified,P07,G06
+568,60 months,Fully Paid,Source Verified,P07,G06
+569,60 months,Fully Paid,Verified,P07,G06
+570,60 months,Fully Paid,Source Verified,P08,G06
+571,60 months,Fully Paid,Verified,P08,G06
+572,60 months,Fully Paid,Not Verified,P09,G06
+573,60 months,Fully Paid,Source Verified,P09,G06
+574,60 months,Fully Paid,Not Verified,P10,G06
+575,60 months,Fully Paid,Source Verified,P10,G06
+576,60 months,Fully Paid,Verified,P10,G06
+577,60 months,Fully Paid,Not Verified,P12,G06
+578,60 months,Fully Paid,Source Verified,P12,G06
+579,60 months,Fully Paid,Verified,P12,G06
+580,60 months,Fully Paid,Not Verified,P13,G06
+581,60 months,Fully Paid,Not Verified,P14,G06
+582,60 months,Fully Paid,Source Verified,P14,G06
+583,36 months,Charged Off,Not Verified,P01,G07
+584,36 months,Charged Off,Source Verified,P01,G07
+585,36 months,Charged Off,Verified,P01,G07
+586,36 months,Charged Off,Not Verified,P02,G07
+587,36 months,Charged Off,Source Verified,P02,G07
+588,36 months,Charged Off,Not Verified,P03,G07
+589,36 months,Charged Off,Source Verified,P03,G07
+590,36 months,Charged Off,Verified,P03,G07
+591,36 months,Charged Off,Not Verified,P04,G07
+592,36 months,Charged Off,Not Verified,P05,G07
+593,36 months,Charged Off,Verified,P05,G07
+594,36 months,Charged Off,Not Verified,P06,G07
+595,36 months,Charged Off,Verified,P06,G07
+596,36 months,Charged Off,Not Verified,P07,G07
+597,36 months,Charged Off,Source Verified,P07,G07
+598,36 months,Charged Off,Verified,P07,G07
+599,36 months,Charged Off,Not Verified,P08,G07
+600,36 months,Charged Off,Verified,P08,G07
+601,36 months,Charged Off,Source Verified,P09,G07
+602,36 months,Charged Off,Not Verified,P10,G07
+603,36 months,Charged Off,Source Verified,P10,G07
+604,36 months,Charged Off,Not Verified,P11,G07
+605,36 months,Charged Off,Not Verified,P12,G07
+606,36 months,Charged Off,Source Verified,P12,G07
+607,36 months,Charged Off,Verified,P12,G07
+608,36 months,Charged Off,Not Verified,P13,G07
+609,36 months,Charged Off,Source Verified,P14,G07
+610,36 months,Charged Off,Verified,P14,G07
+611,36 months,Fully Paid,Not Verified,P01,G07
+612,36 months,Fully Paid,Not Verified,P02,G07
+613,36 months,Fully Paid,Source Verified,P02,G07
+614,36 months,Fully Paid,Verified,P02,G07
+615,36 months,Fully Paid,Not Verified,P03,G07
+616,36 months,Fully Paid,Not Verified,P04,G07
+617,36 months,Fully Paid,Source Verified,P04,G07
+618,36 months,Fully Paid,Verified,P04,G07
+619,36 months,Fully Paid,Not Verified,P05,G07
+620,36 months,Fully Paid,Source Verified,P05,G07
+621,36 months,Fully Paid,Verified,P05,G07
+622,36 months,Fully Paid,Source Verified,P03,G07
+623,36 months,Fully Paid,Verified,P03,G07
+624,36 months,Fully Paid,Source Verified,P01,G07
+625,36 months,Fully Paid,Verified,P01,G07
+626,36 months,Charged Off,Source Verified,P01,G08
+627,36 months,Charged Off,Verified,P01,G08
+628,36 months,Charged Off,Source Verified,P02,G08
+629,36 months,Charged Off,Verified,P02,G08
+630,36 months,Charged Off,Not Verified,P03,G08
+631,36 months,Charged Off,Source Verified,P03,G08
+632,36 months,Charged Off,Verified,P03,G08
+633,36 months,Charged Off,Not Verified,P04,G08
+634,36 months,Charged Off,Not Verified,P05,G08
+635,36 months,Charged Off,Source Verified,P05,G08
+636,36 months,Charged Off,Verified,P05,G08
+637,36 months,Charged Off,Source Verified,P06,G08
+638,36 months,Charged Off,Not Verified,P07,G08
+639,36 months,Charged Off,Source Verified,P07,G08
+640,36 months,Charged Off,Not Verified,P08,G08
+641,36 months,Charged Off,Verified,P08,G08
+642,36 months,Charged Off,Not Verified,P09,G08
+643,36 months,Charged Off,Source Verified,P09,G08
+644,36 months,Charged Off,Verified,P09,G08
+645,36 months,Charged Off,Not Verified,P10,G08
+646,36 months,Charged Off,Source Verified,P10,G08
+647,36 months,Charged Off,Verified,P10,G08
+648,36 months,Charged Off,Source Verified,P11,G08
+649,36 months,Charged Off,Not Verified,P12,G08
+650,36 months,Charged Off,Source Verified,P12,G08
+651,36 months,Charged Off,Verified,P12,G08
+652,36 months,Charged Off,Not Verified,P13,G08
+653,36 months,Charged Off,Source Verified,P13,G08
+654,36 months,Charged Off,Verified,P13,G08
+655,36 months,Charged Off,Not Verified,P14,G08
+656,36 months,Charged Off,Source Verified,P14,G08
+657,36 months,Charged Off,Verified,P14,G08
+658,36 months,Fully Paid,Not Verified,P01,G08
+659,36 months,Fully Paid,Not Verified,P06,G07
+660,36 months,Fully Paid,Source Verified,P06,G07
+661,36 months,Fully Paid,Verified,P06,G07
+662,36 months,Fully Paid,Not Verified,P07,G07
+663,36 months,Fully Paid,Source Verified,P07,G07
+664,36 months,Fully Paid,Verified,P07,G07
+665,36 months,Fully Paid,Not Verified,P08,G07
+666,36 months,Fully Paid,Source Verified,P08,G07
+667,36 months,Fully Paid,Verified,P08,G07
+668,36 months,Fully Paid,Not Verified,P09,G07
+669,36 months,Fully Paid,Source Verified,P09,G07
+670,36 months,Fully Paid,Verified,P09,G07
+671,36 months,Fully Paid,Not Verified,P10,G07
+672,36 months,Fully Paid,Source Verified,P10,G07
+673,36 months,Fully Paid,Verified,P10,G07
+674,36 months,Fully Paid,Not Verified,P11,G07
+675,36 months,Fully Paid,Source Verified,P11,G07
+676,36 months,Fully Paid,Not Verified,P12,G07
+677,36 months,Fully Paid,Source Verified,P12,G07
+678,36 months,Fully Paid,Verified,P12,G07
+679,36 months,Fully Paid,Not Verified,P13,G07
+680,36 months,Fully Paid,Source Verified,P13,G07
+681,36 months,Fully Paid,Verified,P13,G07
+682,36 months,Fully Paid,Not Verified,P14,G07
+683,36 months,Fully Paid,Source Verified,P14,G07
+684,36 months,Fully Paid,Verified,P14,G07
+685,60 months,Charged Off,Not Verified,P01,G07
+686,60 months,Charged Off,Source Verified,P01,G07
+687,60 months,Charged Off,Verified,P01,G07
+688,60 months,Charged Off,Not Verified,P02,G07
+689,60 months,Charged Off,Source Verified,P02,G07
+690,60 months,Charged Off,Verified,P02,G07
+691,60 months,Charged Off,Source Verified,P03,G07
+692,60 months,Charged Off,Verified,P03,G07
+693,60 months,Charged Off,Not Verified,P05,G07
+694,60 months,Charged Off,Source Verified,P05,G07
+695,60 months,Charged Off,Not Verified,P08,G07
+696,60 months,Charged Off,Verified,P08,G07
+697,60 months,Charged Off,Not Verified,P09,G07
+698,60 months,Charged Off,Not Verified,P10,G07
+699,60 months,Charged Off,Source Verified,P10,G07
+700,60 months,Charged Off,Verified,P10,G07
+701,60 months,Charged Off,Not Verified,P12,G07
+702,60 months,Charged Off,Source Verified,P12,G07
+703,60 months,Charged Off,Verified,P12,G07
+704,60 months,Current,Not Verified,P01,G07
+705,60 months,Current,Source Verified,P01,G07
+706,60 months,Current,Verified,P01,G07
+707,60 months,Current,Not Verified,P02,G07
+708,60 months,Current,Verified,P02,G07
+709,60 months,Current,Not Verified,P03,G07
+710,60 months,Current,Verified,P03,G07
+711,60 months,Current,Not Verified,P05,G07
+712,60 months,Current,Verified,P05,G07
+713,60 months,Current,Not Verified,P06,G07
+714,60 months,Current,Not Verified,P07,G07
+715,60 months,Current,Source Verified,P07,G07
+716,60 months,Current,Verified,P07,G07
+717,60 months,Current,Not Verified,P10,G07
+718,60 months,Current,Source Verified,P10,G07
+719,60 months,Current,Verified,P10,G07
+720,60 months,Current,Source Verified,P12,G07
+721,60 months,Current,Verified,P12,G07
+722,60 months,Fully Paid,Not Verified,P01,G07
+723,60 months,Fully Paid,Source Verified,P01,G07
+724,60 months,Fully Paid,Verified,P01,G07
+725,60 months,Fully Paid,Not Verified,P02,G07
+726,60 months,Fully Paid,Source Verified,P02,G07
+727,60 months,Fully Paid,Not Verified,P03,G07
+728,60 months,Fully Paid,Source Verified,P03,G07
+729,60 months,Fully Paid,Verified,P03,G07
+730,60 months,Fully Paid,Not Verified,P05,G07
+731,60 months,Fully Paid,Source Verified,P05,G07
+732,60 months,Fully Paid,Verified,P05,G07
+733,60 months,Fully Paid,Not Verified,P06,G07
+734,60 months,Fully Paid,Not Verified,P07,G07
+735,60 months,Fully Paid,Source Verified,P07,G07
+736,60 months,Fully Paid,Verified,P07,G07
+737,60 months,Fully Paid,Not Verified,P08,G07
+738,60 months,Fully Paid,Source Verified,P08,G07
+739,60 months,Fully Paid,Verified,P08,G07
+740,60 months,Fully Paid,Not Verified,P09,G07
+741,60 months,Fully Paid,Verified,P09,G07
+742,60 months,Fully Paid,Not Verified,P10,G07
+743,60 months,Fully Paid,Source Verified,P10,G07
+744,60 months,Fully Paid,Verified,P10,G07
+745,60 months,Fully Paid,Not Verified,P12,G07
+746,60 months,Fully Paid,Source Verified,P12,G07
+747,60 months,Fully Paid,Verified,P12,G07
+748,60 months,Fully Paid,Verified,P14,G07
+749,36 months,Charged Off,Not Verified,P01,G08
+750,60 months,Current,Not Verified,P05,G14
+751,60 months,Current,Verified,P05,G14
+752,60 months,Current,Not Verified,P09,G14
+753,60 months,Current,Source Verified,P09,G14
+754,60 months,Current,Not Verified,P10,G14
+755,60 months,Current,Verified,P10,G14
+756,60 months,Current,Source Verified,P12,G14
+757,60 months,Fully Paid,Not Verified,P01,G14
+758,60 months,Fully Paid,Source Verified,P01,G14
+759,60 months,Fully Paid,Verified,P01,G14
+760,60 months,Fully Paid,Not Verified,P02,G14
+761,60 months,Fully Paid,Source Verified,P02,G14
+762,36 months,Fully Paid,Source Verified,P10,G11
+763,36 months,Fully Paid,Verified,P10,G11
+764,36 months,Fully Paid,Source Verified,P11,G11
+765,36 months,Fully Paid,Verified,P11,G11
+766,36 months,Fully Paid,Source Verified,P05,G12
+767,36 months,Fully Paid,Verified,P05,G12
+768,36 months,Fully Paid,Not Verified,P06,G12
+769,36 months,Fully Paid,Source Verified,P06,G12
+770,36 months,Fully Paid,Verified,P06,G12
+771,36 months,Fully Paid,Not Verified,P07,G12
+772,36 months,Fully Paid,Source Verified,P07,G12
+773,36 months,Fully Paid,Verified,P07,G12
+774,36 months,Fully Paid,Not Verified,P08,G12
+775,36 months,Fully Paid,Verified,P03,G13
+776,36 months,Fully Paid,Not Verified,P04,G13
+777,36 months,Fully Paid,Verified,P04,G13
+778,36 months,Fully Paid,Not Verified,P05,G13
+779,36 months,Fully Paid,Source Verified,P05,G13
+780,36 months,Fully Paid,Verified,P05,G13
+781,36 months,Fully Paid,Not Verified,P06,G13
+782,36 months,Fully Paid,Source Verified,P06,G13
+783,36 months,Fully Paid,Not Verified,P07,G13
+784,60 months,Fully Paid,Verified,P02,G14
+785,60 months,Fully Paid,Not Verified,P03,G14
+786,60 months,Fully Paid,Source Verified,P03,G14
+787,60 months,Fully Paid,Verified,P03,G14
+788,60 months,Fully Paid,Not Verified,P05,G14
+789,60 months,Fully Paid,Source Verified,P05,G14
+790,60 months,Fully Paid,Verified,P05,G14
+791,60 months,Fully Paid,Source Verified,P06,G14
+792,60 months,Fully Paid,Verified,P06,G14
+793,60 months,Fully Paid,Not Verified,P07,G14
+794,60 months,Fully Paid,Source Verified,P07,G14
+795,60 months,Fully Paid,Verified,P07,G14
+796,60 months,Fully Paid,Source Verified,P08,G14
+797,60 months,Fully Paid,Verified,P08,G14
+798,60 months,Fully Paid,Not Verified,P09,G14
+799,60 months,Fully Paid,Not Verified,P10,G14
+800,60 months,Fully Paid,Source Verified,P10,G14
+801,60 months,Fully Paid,Verified,P10,G14
+802,60 months,Fully Paid,Not Verified,P12,G14
+803,60 months,Fully Paid,Source Verified,P12,G14
+804,60 months,Fully Paid,Verified,P12,G14
+805,60 months,Fully Paid,Verified,P13,G14
+806,60 months,Fully Paid,Source Verified,P14,G14
+807,60 months,Fully Paid,Verified,P14,G14
+808,36 months,Charged Off,Not Verified,P01,G15
+809,36 months,Fully Paid,Not Verified,P12,G11
+810,36 months,Fully Paid,Source Verified,P12,G11
+811,36 months,Fully Paid,Verified,P12,G11
+812,36 months,Fully Paid,Not Verified,P13,G11
+813,36 months,Fully Paid,Source Verified,P13,G11
+814,36 months,Fully Paid,Not Verified,P14,G11
+815,36 months,Fully Paid,Source Verified,P14,G11
+816,36 months,Fully Paid,Verified,P14,G11
+817,60 months,Charged Off,Not Verified,P01,G11
+818,60 months,Charged Off,Source Verified,P01,G11
+819,36 months,Fully Paid,Source Verified,P08,G12
+820,36 months,Fully Paid,Verified,P08,G12
+821,36 months,Fully Paid,Not Verified,P09,G12
+822,36 months,Fully Paid,Source Verified,P09,G12
+823,36 months,Fully Paid,Verified,P09,G12
+824,36 months,Fully Paid,Not Verified,P10,G12
+825,36 months,Fully Paid,Source Verified,P10,G12
+826,36 months,Fully Paid,Verified,P10,G12
+827,36 months,Fully Paid,Source Verified,P07,G13
+828,36 months,Fully Paid,Verified,P07,G13
+829,36 months,Fully Paid,Not Verified,P08,G13
+830,36 months,Fully Paid,Source Verified,P08,G13
+831,36 months,Fully Paid,Verified,P08,G13
+832,36 months,Fully Paid,Not Verified,P09,G13
+833,36 months,Fully Paid,Source Verified,P09,G13
+834,36 months,Fully Paid,Verified,P09,G13
+835,36 months,Fully Paid,Not Verified,P10,G13
+836,36 months,Fully Paid,Source Verified,P10,G13
+837,36 months,Charged Off,Source Verified,P01,G15
+838,36 months,Charged Off,Verified,P01,G15
+839,36 months,Charged Off,Not Verified,P02,G15
+840,36 months,Charged Off,Source Verified,P02,G15
+841,36 months,Charged Off,Verified,P02,G15
+842,36 months,Charged Off,Not Verified,P03,G15
+843,36 months,Charged Off,Source Verified,P03,G15
+844,36 months,Charged Off,Verified,P03,G15
+845,36 months,Charged Off,Not Verified,P05,G15
+846,36 months,Charged Off,Source Verified,P05,G15
+847,36 months,Charged Off,Verified,P05,G15
+848,36 months,Charged Off,Not Verified,P06,G15
+849,36 months,Charged Off,Source Verified,P06,G15
+850,36 months,Charged Off,Not Verified,P07,G15
+851,36 months,Charged Off,Source Verified,P07,G15
+852,36 months,Charged Off,Verified,P07,G15
+853,36 months,Charged Off,Not Verified,P08,G15
+854,36 months,Charged Off,Source Verified,P08,G15
+855,36 months,Charged Off,Source Verified,P09,G15
+856,36 months,Charged Off,Not Verified,P10,G15
+857,36 months,Charged Off,Source Verified,P10,G15
+858,36 months,Charged Off,Verified,P10,G15
+859,36 months,Charged Off,Not Verified,P12,G15
+860,36 months,Charged Off,Source Verified,P12,G15
+861,36 months,Charged Off,Verified,P12,G15
+862,36 months,Charged Off,Not Verified,P13,G15
+863,36 months,Charged Off,Not Verified,P14,G15
+864,36 months,Fully Paid,Not Verified,P01,G15
+865,60 months,Charged Off,Verified,P01,G11
+866,60 months,Charged Off,Not Verified,P02,G11
+867,60 months,Charged Off,Not Verified,P03,G11
+868,60 months,Charged Off,Source Verified,P03,G11
+869,60 months,Charged Off,Verified,P03,G11
+870,60 months,Charged Off,Not Verified,P04,G11
+871,60 months,Charged Off,Not Verified,P05,G11
+872,60 months,Charged Off,Source Verified,P05,G11
+873,60 months,Charged Off,Verified,P05,G11
+874,60 months,Charged Off,Not Verified,P07,G11
+875,60 months,Charged Off,Source Verified,P07,G11
+876,60 months,Charged Off,Verified,P07,G11
+877,60 months,Charged Off,Source Verified,P08,G11
+878,60 months,Charged Off,Verified,P08,G11
+879,60 months,Charged Off,Not Verified,P09,G11
+880,60 months,Charged Off,Not Verified,P10,G11
+881,60 months,Charged Off,Verified,P10,G11
+882,60 months,Charged Off,Verified,P11,G11
+883,60 months,Charged Off,Not Verified,P12,G11
+884,60 months,Charged Off,Verified,P12,G11
+885,60 months,Charged Off,Source Verified,P14,G11
+886,60 months,Current,Not Verified,P01,G11
+887,36 months,Fully Paid,Not Verified,P11,G12
+888,36 months,Fully Paid,Source Verified,P11,G12
+889,36 months,Fully Paid,Not Verified,P12,G12
+890,36 months,Fully Paid,Source Verified,P12,G12
+891,36 months,Fully Paid,Verified,P12,G12
+892,36 months,Fully Paid,Not Verified,P13,G12
+893,36 months,Fully Paid,Source Verified,P13,G12
+894,36 months,Fully Paid,Verified,P13,G12
+895,36 months,Fully Paid,Not Verified,P14,G12
+896,36 months,Fully Paid,Source Verified,P14,G12
+897,36 months,Fully Paid,Verified,P14,G12
+898,60 months,Charged Off,Not Verified,P01,G12
+899,60 months,Charged Off,Source Verified,P01,G12
+900,36 months,Fully Paid,Verified,P10,G13
+901,36 months,Fully Paid,Not Verified,P11,G13
+902,36 months,Fully Paid,Not Verified,P12,G13
+903,36 months,Fully Paid,Source Verified,P12,G13
+904,36 months,Fully Paid,Verified,P12,G13
+905,36 months,Fully Paid,Not Verified,P13,G13
+906,36 months,Fully Paid,Source Verified,P13,G13
+907,36 months,Fully Paid,Verified,P13,G13
+908,36 months,Fully Paid,Not Verified,P14,G13
+909,36 months,Fully Paid,Source Verified,P14,G13
+910,36 months,Fully Paid,Verified,P14,G13
+911,60 months,Charged Off,Not Verified,P01,G13
+912,60 months,Charged Off,Source Verified,P01,G13
+913,60 months,Charged Off,Verified,P01,G13
+914,60 months,Fully Paid,Not Verified,P02,G10
+915,60 months,Fully Paid,Source Verified,P02,G10
+916,60 months,Fully Paid,Verified,P02,G10
+917,60 months,Fully Paid,Not Verified,P03,G10
+918,60 months,Fully Paid,Source Verified,P03,G10
+919,60 months,Fully Paid,Verified,P03,G10
+920,60 months,Current,Source Verified,P01,G11
+921,60 months,Current,Verified,P01,G11
+922,60 months,Current,Source Verified,P02,G11
+923,60 months,Current,Not Verified,P03,G11
+924,60 months,Current,Source Verified,P03,G11
+925,60 months,Current,Verified,P03,G11
+926,60 months,Current,Not Verified,P05,G11
+927,60 months,Current,Source Verified,P05,G11
+928,60 months,Current,Verified,P05,G11
+929,60 months,Current,Verified,P06,G11
+930,60 months,Current,Not Verified,P07,G11
+931,60 months,Current,Source Verified,P07,G11
+932,60 months,Current,Verified,P07,G11
+933,60 months,Current,Not Verified,P10,G11
+934,60 months,Current,Verified,P10,G11
+935,60 months,Current,Source Verified,P12,G11
+936,60 months,Current,Verified,P12,G11
+937,60 months,Current,Not Verified,P14,G11
+938,60 months,Current,Source Verified,P14,G11
+939,60 months,Current,Verified,P14,G11
+940,60 months,Fully Paid,Not Verified,P01,G11
+941,60 months,Fully Paid,Source Verified,P01,G11
+942,60 months,Charged Off,Verified,P01,G12
+943,60 months,Charged Off,Not Verified,P02,G12
+944,60 months,Charged Off,Source Verified,P02,G12
+945,60 months,Charged Off,Verified,P02,G12
+946,60 months,Charged Off,Not Verified,P03,G12
+947,60 months,Charged Off,Source Verified,P03,G12
+948,60 months,Charged Off,Verified,P03,G12
+949,60 months,Charged Off,Source Verified,P05,G12
+950,60 months,Charged Off,Verified,P05,G12
+951,60 months,Charged Off,Not Verified,P06,G12
+952,60 months,Charged Off,Verified,P06,G12
+953,60 months,Charged Off,Not Verified,P07,G12
+954,60 months,Charged Off,Source Verified,P07,G12
+955,60 months,Charged Off,Verified,P07,G12
+956,60 months,Charged Off,Not Verified,P08,G12
+957,60 months,Charged Off,Source Verified,P08,G12
+958,60 months,Charged Off,Verified,P08,G12
+959,60 months,Charged Off,Source Verified,P09,G12
+960,60 months,Charged Off,Verified,P09,G12
+961,60 months,Charged Off,Not Verified,P10,G12
+962,60 months,Charged Off,Source Verified,P10,G12
+963,60 months,Charged Off,Verified,P10,G12
+964,60 months,Charged Off,Not Verified,P12,G12
+965,60 months,Charged Off,Source Verified,P12,G12
+966,60 months,Charged Off,Verified,P12,G12
+967,60 months,Charged Off,Verified,P14,G12
+968,60 months,Current,Not Verified,P01,G12
+969,60 months,Current,Source Verified,P01,G12
+970,60 months,Charged Off,Not Verified,P02,G13
+971,60 months,Charged Off,Source Verified,P02,G13
+972,60 months,Charged Off,Verified,P02,G13
+973,60 months,Charged Off,Not Verified,P03,G13
+974,60 months,Charged Off,Source Verified,P03,G13
+975,60 months,Charged Off,Verified,P03,G13
+976,60 months,Charged Off,Not Verified,P04,G13
+977,60 months,Charged Off,Not Verified,P05,G13
+978,60 months,Charged Off,Source Verified,P05,G13
+979,60 months,Charged Off,Verified,P05,G13
+980,60 months,Charged Off,Not Verified,P07,G13
+981,60 months,Charged Off,Source Verified,P07,G13
+982,60 months,Charged Off,Verified,P07,G13
+983,60 months,Charged Off,Source Verified,P08,G13
+984,60 months,Charged Off,Source Verified,P09,G13
+985,60 months,Charged Off,Not Verified,P10,G13
+986,60 months,Charged Off,Source Verified,P10,G13
+987,60 months,Charged Off,Verified,P10,G13
+988,60 months,Charged Off,Not Verified,P12,G13
+989,60 months,Charged Off,Source Verified,P12,G13
+990,60 months,Charged Off,Verified,P12,G13
+991,60 months,Charged Off,Source Verified,P14,G13
+992,60 months,Current,Not Verified,P01,G13
+993,60 months,Current,Source Verified,P01,G13
+994,60 months,Current,Verified,P01,G13
+995,60 months,Current,Source Verified,P02,G13
+996,60 months,Current,Not Verified,P03,G13
+997,60 months,Current,Source Verified,P03,G13
+998,60 months,Current,Verified,P03,G13
+999,60 months,Current,Source Verified,P05,G13
+1000,60 months,Current,Verified,P05,G13
+1001,60 months,Current,Not Verified,P10,G13
+1002,60 months,Current,Source Verified,P10,G13
+1003,60 months,Current,Verified,P10,G13
+1004,60 months,Current,Verified,P12,G13
+1005,60 months,Current,Not Verified,P13,G13
+1006,60 months,Current,Source Verified,P14,G13
+1007,60 months,Fully Paid,Not Verified,P01,G13
+1008,60 months,Fully Paid,Not Verified,P05,G10
+1009,60 months,Fully Paid,Source Verified,P05,G10
+1010,60 months,Fully Paid,Verified,P05,G10
+1011,60 months,Fully Paid,Source Verified,P06,G10
+1012,60 months,Fully Paid,Verified,P06,G10
+1013,60 months,Fully Paid,Not Verified,P07,G10
+1014,60 months,Fully Paid,Source Verified,P07,G10
+1015,60 months,Fully Paid,Verified,P07,G10
+1016,60 months,Fully Paid,Not Verified,P08,G10
+1017,60 months,Fully Paid,Source Verified,P08,G10
+1018,60 months,Fully Paid,Verified,P08,G10
+1019,60 months,Fully Paid,Not Verified,P10,G10
+1020,60 months,Fully Paid,Source Verified,P10,G10
+1021,60 months,Fully Paid,Verified,P10,G10
+1022,60 months,Fully Paid,Source Verified,P11,G10
+1023,60 months,Fully Paid,Verified,P11,G10
+1024,60 months,Fully Paid,Verified,P01,G11
+1025,60 months,Current,Verified,P01,G12
+1026,60 months,Current,Not Verified,P02,G12
+1027,60 months,Current,Not Verified,P03,G12
+1028,60 months,Current,Verified,P03,G12
+1029,60 months,Current,Not Verified,P05,G12
+1030,60 months,Current,Source Verified,P05,G12
+1031,60 months,Current,Verified,P05,G12
+1032,60 months,Current,Verified,P06,G12
+1033,60 months,Current,Not Verified,P07,G12
+1034,60 months,Current,Source Verified,P07,G12
+1035,60 months,Current,Verified,P07,G12
+1036,60 months,Current,Source Verified,P08,G12
+1037,60 months,Current,Verified,P08,G12
+1038,60 months,Current,Verified,P09,G12
+1039,60 months,Current,Not Verified,P10,G12
+1040,60 months,Current,Verified,P10,G12
+1041,60 months,Current,Not Verified,P12,G12
+1042,60 months,Current,Verified,P12,G12
+1043,60 months,Fully Paid,Not Verified,P01,G12
+1044,60 months,Fully Paid,Source Verified,P01,G13
+1045,60 months,Fully Paid,Verified,P01,G13
+1046,60 months,Fully Paid,Not Verified,P12,G10
+1047,60 months,Fully Paid,Source Verified,P12,G10
+1048,60 months,Fully Paid,Verified,P12,G10
+1049,60 months,Fully Paid,Source Verified,P13,G10
+1050,60 months,Fully Paid,Verified,P13,G10
+1051,60 months,Fully Paid,Not Verified,P14,G10
+1052,60 months,Fully Paid,Source Verified,P14,G10
+1053,60 months,Fully Paid,Verified,P14,G10
+1054,36 months,Charged Off,Not Verified,P01,G11
+1055,36 months,Charged Off,Source Verified,P01,G11
+1056,36 months,Charged Off,Verified,P01,G11
+1057,60 months,Fully Paid,Not Verified,P02,G11
+1058,60 months,Fully Paid,Source Verified,P02,G11
+1059,60 months,Fully Paid,Verified,P02,G11
+1060,60 months,Fully Paid,Not Verified,P03,G11
+1061,60 months,Fully Paid,Source Verified,P03,G11
+1062,60 months,Fully Paid,Verified,P03,G11
+1063,60 months,Fully Paid,Source Verified,P01,G12
+1064,60 months,Fully Paid,Verified,P01,G12
+1065,60 months,Fully Paid,Not Verified,P02,G13
+1066,60 months,Fully Paid,Source Verified,P02,G13
+1067,60 months,Fully Paid,Verified,P02,G13
+1068,60 months,Fully Paid,Not Verified,P03,G13
+1069,60 months,Fully Paid,Source Verified,P03,G13
+1070,60 months,Fully Paid,Verified,P03,G13
+1071,60 months,Fully Paid,Not Verified,P05,G13
+1072,60 months,Fully Paid,Source Verified,P05,G13
+1073,60 months,Fully Paid,Verified,P05,G13
+1074,60 months,Fully Paid,Not Verified,P06,G13
+1075,60 months,Fully Paid,Not Verified,P07,G13
+1076,60 months,Fully Paid,Source Verified,P07,G13
+1077,60 months,Fully Paid,Verified,P07,G13
+1078,60 months,Fully Paid,Not Verified,P08,G13
+1079,60 months,Fully Paid,Source Verified,P08,G13
+1080,60 months,Fully Paid,Verified,P08,G13
+1081,60 months,Fully Paid,Not Verified,P09,G13
+1082,60 months,Fully Paid,Source Verified,P09,G13
+1083,60 months,Fully Paid,Verified,P09,G13
+1084,60 months,Fully Paid,Not Verified,P10,G13
+1085,60 months,Fully Paid,Source Verified,P10,G13
+1086,36 months,Charged Off,Source Verified,P02,G11
+1087,36 months,Charged Off,Verified,P02,G11
+1088,36 months,Charged Off,Not Verified,P03,G11
+1089,36 months,Charged Off,Source Verified,P03,G11
+1090,36 months,Charged Off,Verified,P03,G11
+1091,36 months,Charged Off,Not Verified,P04,G11
+1092,36 months,Charged Off,Source Verified,P04,G11
+1093,36 months,Charged Off,Verified,P04,G11
+1094,36 months,Charged Off,Not Verified,P05,G11
+1095,36 months,Charged Off,Source Verified,P05,G11
+1096,36 months,Charged Off,Verified,P05,G11
+1097,36 months,Charged Off,Not Verified,P07,G11
+1098,36 months,Charged Off,Source Verified,P07,G11
+1099,36 months,Charged Off,Not Verified,P08,G11
+1100,36 months,Charged Off,Source Verified,P08,G11
+1101,36 months,Charged Off,Verified,P08,G11
+1102,36 months,Charged Off,Not Verified,P09,G11
+1103,36 months,Charged Off,Source Verified,P09,G11
+1104,36 months,Charged Off,Not Verified,P10,G11
+1105,36 months,Charged Off,Source Verified,P10,G11
+1106,36 months,Charged Off,Verified,P10,G11
+1107,36 months,Charged Off,Not Verified,P12,G11
+1108,36 months,Charged Off,Source Verified,P12,G11
+1109,36 months,Charged Off,Verified,P12,G11
+1110,36 months,Charged Off,Source Verified,P13,G11
+1111,36 months,Charged Off,Verified,P13,G11
+1112,36 months,Charged Off,Not Verified,P14,G11
+1113,36 months,Charged Off,Source Verified,P14,G11
+1114,36 months,Charged Off,Verified,P14,G11
+1115,36 months,Fully Paid,Not Verified,P01,G11
+1116,60 months,Fully Paid,Not Verified,P04,G11
+1117,60 months,Fully Paid,Verified,P04,G11
+1118,60 months,Fully Paid,Not Verified,P05,G11
+1119,60 months,Fully Paid,Source Verified,P05,G11
+1120,60 months,Fully Paid,Verified,P05,G11
+1121,60 months,Fully Paid,Not Verified,P06,G11
+1122,60 months,Fully Paid,Verified,P06,G11
+1123,60 months,Fully Paid,Not Verified,P07,G11
+1124,60 months,Fully Paid,Source Verified,P07,G11
+1125,60 months,Fully Paid,Verified,P07,G11
+1126,60 months,Fully Paid,Not Verified,P08,G11
+1127,60 months,Fully Paid,Source Verified,P08,G11
+1128,60 months,Fully Paid,Verified,P08,G11
+1129,60 months,Fully Paid,Source Verified,P09,G11
+1130,60 months,Fully Paid,Verified,P09,G11
+1131,60 months,Fully Paid,Not Verified,P10,G11
+1132,60 months,Fully Paid,Source Verified,P10,G11
+1133,60 months,Fully Paid,Verified,P10,G11
+1134,60 months,Fully Paid,Not Verified,P02,G12
+1135,60 months,Fully Paid,Source Verified,P02,G12
+1136,60 months,Fully Paid,Verified,P02,G12
+1137,60 months,Fully Paid,Not Verified,P03,G12
+1138,60 months,Fully Paid,Source Verified,P03,G12
+1139,60 months,Fully Paid,Verified,P10,G13
+1140,60 months,Fully Paid,Not Verified,P12,G13
+1141,60 months,Fully Paid,Source Verified,P12,G13
+1142,60 months,Fully Paid,Verified,P12,G13
+1143,60 months,Fully Paid,Source Verified,P13,G13
+1144,60 months,Fully Paid,Verified,P13,G13
+1145,60 months,Fully Paid,Not Verified,P14,G13
+1146,60 months,Fully Paid,Source Verified,P14,G13
+1147,60 months,Fully Paid,Verified,P14,G13
+1148,36 months,Charged Off,Not Verified,P01,G14
+1149,36 months,Charged Off,Source Verified,P01,G14
+1150,36 months,Charged Off,Verified,P01,G14
+1151,36 months,Charged Off,Source Verified,P02,G14
+1152,36 months,Charged Off,Not Verified,P03,G14
+1153,36 months,Charged Off,Source Verified,P03,G14
+1154,36 months,Charged Off,Verified,P03,G14
+1155,36 months,Charged Off,Verified,P04,G14
+1156,36 months,Charged Off,Not Verified,P05,G14
+1157,60 months,Fully Paid,Not Verified,P12,G11
+1158,60 months,Fully Paid,Source Verified,P12,G11
+1159,60 months,Fully Paid,Verified,P12,G11
+1160,60 months,Fully Paid,Not Verified,P13,G11
+1161,60 months,Fully Paid,Verified,P13,G11
+1162,60 months,Fully Paid,Not Verified,P14,G11
+1163,60 months,Fully Paid,Source Verified,P14,G11
+1164,60 months,Fully Paid,Verified,P14,G11
+1165,36 months,Charged Off,Not Verified,P01,G12
+1166,36 months,Charged Off,Source Verified,P01,G12
+1167,36 months,Charged Off,Verified,P01,G12
+1168,60 months,Fully Paid,Verified,P03,G12
+1169,60 months,Fully Paid,Not Verified,P05,G12
+1170,60 months,Fully Paid,Source Verified,P05,G12
+1171,60 months,Fully Paid,Verified,P05,G12
+1172,60 months,Fully Paid,Not Verified,P06,G12
+1173,60 months,Fully Paid,Source Verified,P06,G12
+1174,60 months,Fully Paid,Verified,P06,G12
+1175,60 months,Fully Paid,Not Verified,P07,G12
+1176,60 months,Fully Paid,Source Verified,P07,G12
+1177,60 months,Fully Paid,Verified,P07,G12
+1178,60 months,Fully Paid,Not Verified,P08,G12
+1179,60 months,Fully Paid,Verified,P08,G12
+1180,60 months,Fully Paid,Not Verified,P09,G12
+1181,60 months,Fully Paid,Verified,P09,G12
+1182,60 months,Fully Paid,Not Verified,P10,G12
+1183,36 months,Charged Off,Source Verified,P05,G14
+1184,36 months,Charged Off,Verified,P05,G14
+1185,36 months,Charged Off,Not Verified,P06,G14
+1186,36 months,Charged Off,Not Verified,P07,G14
+1187,36 months,Charged Off,Verified,P07,G14
+1188,36 months,Charged Off,Not Verified,P08,G14
+1189,36 months,Charged Off,Not Verified,P09,G14
+1190,36 months,Charged Off,Not Verified,P10,G14
+1191,36 months,Charged Off,Source Verified,P10,G14
+1192,36 months,Charged Off,Verified,P10,G14
+1193,36 months,Charged Off,Verified,P11,G14
+1194,36 months,Charged Off,Not Verified,P12,G14
+1195,36 months,Charged Off,Verified,P12,G14
+1196,36 months,Charged Off,Source Verified,P14,G14
+1197,36 months,Charged Off,Verified,P14,G14
+1198,36 months,Fully Paid,Not Verified,P01,G14
+1199,36 months,Charged Off,Not Verified,P02,G12
+1200,36 months,Charged Off,Source Verified,P02,G12
+1201,36 months,Charged Off,Verified,P02,G12
+1202,36 months,Charged Off,Not Verified,P03,G12
+1203,36 months,Charged Off,Source Verified,P03,G12
+1204,36 months,Charged Off,Verified,P03,G12
+1205,36 months,Charged Off,Not Verified,P04,G12
+1206,36 months,Charged Off,Verified,P04,G12
+1207,36 months,Charged Off,Not Verified,P05,G12
+1208,36 months,Charged Off,Source Verified,P05,G12
+1209,36 months,Charged Off,Verified,P05,G12
+1210,36 months,Charged Off,Not Verified,P06,G12
+1211,36 months,Charged Off,Source Verified,P06,G12
+1212,36 months,Charged Off,Verified,P06,G12
+1213,36 months,Charged Off,Not Verified,P07,G12
+1214,36 months,Charged Off,Source Verified,P07,G12
+1215,36 months,Charged Off,Verified,P07,G12
+1216,36 months,Charged Off,Not Verified,P08,G12
+1217,36 months,Charged Off,Source Verified,P08,G12
+1218,36 months,Charged Off,Verified,P08,G12
+1219,36 months,Charged Off,Not Verified,P09,G12
+1220,36 months,Charged Off,Source Verified,P09,G12
+1221,36 months,Charged Off,Not Verified,P10,G12
+1222,36 months,Charged Off,Source Verified,P10,G12
+1223,36 months,Charged Off,Verified,P10,G12
+1224,36 months,Charged Off,Not Verified,P11,G12
+1225,36 months,Charged Off,Source Verified,P11,G12
+1226,36 months,Charged Off,Not Verified,P12,G12
+1227,36 months,Charged Off,Source Verified,P12,G12
+1228,36 months,Charged Off,Verified,P12,G12
+1229,36 months,Charged Off,Verified,P13,G12
+1230,36 months,Charged Off,Not Verified,P14,G12
+1231,36 months,Charged Off,Verified,P14,G12
+1232,36 months,Fully Paid,Not Verified,P01,G12
+1233,60 months,Fully Paid,Source Verified,P10,G12
+1234,60 months,Fully Paid,Verified,P10,G12
+1235,60 months,Fully Paid,Not Verified,P12,G12
+1236,60 months,Fully Paid,Source Verified,P12,G12
+1237,60 months,Fully Paid,Verified,P12,G12
+1238,60 months,Fully Paid,Not Verified,P13,G12
+1239,60 months,Fully Paid,Source Verified,P13,G12
+1240,60 months,Fully Paid,Not Verified,P14,G12
+1241,60 months,Fully Paid,Source Verified,P14,G12
+1242,60 months,Fully Paid,Verified,P14,G12
+1243,36 months,Charged Off,Not Verified,P01,G13
+1244,36 months,Charged Off,Source Verified,P01,G13
+1245,36 months,Fully Paid,Source Verified,P01,G11
+1246,36 months,Charged Off,Verified,P01,G13
+1247,36 months,Charged Off,Not Verified,P02,G13
+1248,36 months,Charged Off,Not Verified,P03,G13
+1249,36 months,Charged Off,Source Verified,P03,G13
+1250,36 months,Charged Off,Verified,P03,G13
+1251,36 months,Charged Off,Not Verified,P04,G13
+1252,36 months,Charged Off,Verified,P04,G13
+1253,36 months,Charged Off,Not Verified,P05,G13
+1254,36 months,Charged Off,Source Verified,P05,G13
+1255,36 months,Charged Off,Verified,P05,G13
+1256,36 months,Charged Off,Not Verified,P07,G13
+1257,36 months,Charged Off,Not Verified,P08,G13
+1258,36 months,Charged Off,Source Verified,P08,G13
+1259,36 months,Charged Off,Not Verified,P10,G13
+1260,36 months,Charged Off,Source Verified,P10,G13
+1261,36 months,Charged Off,Verified,P10,G13
+1262,36 months,Charged Off,Not Verified,P12,G13
+1263,36 months,Charged Off,Verified,P12,G13
+1264,36 months,Charged Off,Not Verified,P13,G13
+1265,36 months,Charged Off,Source Verified,P13,G13
+1266,36 months,Charged Off,Source Verified,P14,G13
+1267,36 months,Charged Off,Verified,P14,G13
+1268,36 months,Fully Paid,Not Verified,P01,G13
+1269,36 months,Fully Paid,Source Verified,P01,G14
+1270,36 months,Fully Paid,Verified,P01,G14
+1271,36 months,Fully Paid,Not Verified,P02,G14
+1272,36 months,Fully Paid,Verified,P01,G11
+1273,36 months,Fully Paid,Source Verified,P01,G12
+1274,36 months,Fully Paid,Source Verified,P01,G13
+1275,36 months,Fully Paid,Source Verified,P02,G14
+1276,36 months,Fully Paid,Verified,P02,G14
+1277,36 months,Fully Paid,Not Verified,P03,G14
+1278,36 months,Fully Paid,Source Verified,P03,G14
+1279,36 months,Fully Paid,Verified,P03,G14
+1280,36 months,Fully Paid,Not Verified,P04,G14
+1281,36 months,Fully Paid,Verified,P04,G14
+1282,36 months,Fully Paid,Not Verified,P05,G14
+1283,36 months,Fully Paid,Not Verified,P02,G11
+1284,36 months,Fully Paid,Source Verified,P02,G11
+1285,36 months,Fully Paid,Verified,P02,G11
+1286,36 months,Fully Paid,Not Verified,P03,G11
+1287,36 months,Fully Paid,Verified,P01,G12
+1288,36 months,Fully Paid,Verified,P01,G13
+1289,36 months,Fully Paid,Source Verified,P05,G14
+1290,36 months,Fully Paid,Verified,P05,G14
+1291,36 months,Fully Paid,Not Verified,P06,G14
+1292,36 months,Fully Paid,Source Verified,P06,G14
+1293,36 months,Fully Paid,Verified,P06,G14
+1294,36 months,Fully Paid,Not Verified,P07,G14
+1295,36 months,Fully Paid,Source Verified,P07,G14
+1296,36 months,Fully Paid,Verified,P07,G14
+1297,36 months,Fully Paid,Not Verified,P08,G14
+1298,36 months,Fully Paid,Source Verified,P08,G14
+1299,36 months,Fully Paid,Verified,P08,G14
+1300,36 months,Fully Paid,Not Verified,P09,G14
+1301,36 months,Fully Paid,Source Verified,P09,G14
+1302,36 months,Fully Paid,Source Verified,P03,G11
+1303,36 months,Fully Paid,Verified,P03,G11
+1304,36 months,Fully Paid,Not Verified,P02,G13
+1305,36 months,Fully Paid,Verified,P09,G14
+1306,36 months,Fully Paid,Not Verified,P10,G14
+1307,36 months,Fully Paid,Source Verified,P10,G14
+1308,36 months,Fully Paid,Verified,P10,G14
+1309,36 months,Fully Paid,Source Verified,P11,G14
+1310,36 months,Fully Paid,Not Verified,P12,G14
+1311,36 months,Fully Paid,Source Verified,P12,G14
+1312,36 months,Fully Paid,Verified,P12,G14
+1313,36 months,Fully Paid,Not Verified,P04,G11
+1314,36 months,Fully Paid,Source Verified,P04,G11
+1315,36 months,Fully Paid,Verified,P04,G11
+1316,36 months,Fully Paid,Not Verified,P05,G11
+1317,36 months,Fully Paid,Source Verified,P05,G11
+1318,36 months,Fully Paid,Verified,P05,G11
+1319,36 months,Fully Paid,Not Verified,P06,G11
+1320,36 months,Fully Paid,Source Verified,P06,G11
+1321,36 months,Fully Paid,Not Verified,P02,G12
+1322,36 months,Fully Paid,Source Verified,P02,G12
+1323,36 months,Fully Paid,Verified,P02,G12
+1324,36 months,Fully Paid,Not Verified,P03,G12
+1325,36 months,Fully Paid,Source Verified,P02,G13
+1326,36 months,Fully Paid,Verified,P02,G13
+1327,36 months,Fully Paid,Not Verified,P03,G13
+1328,36 months,Fully Paid,Source Verified,P03,G13
+1329,36 months,Fully Paid,Not Verified,P13,G14
+1330,36 months,Fully Paid,Source Verified,P13,G14
+1331,36 months,Fully Paid,Verified,P13,G14
+1332,36 months,Fully Paid,Not Verified,P14,G14
+1333,36 months,Fully Paid,Source Verified,P14,G14
+1334,36 months,Fully Paid,Verified,P14,G14
+1335,60 months,Charged Off,Not Verified,P01,G14
+1336,60 months,Charged Off,Source Verified,P01,G14
+1337,60 months,Charged Off,Verified,P01,G14
+1338,60 months,Charged Off,Not Verified,P02,G14
+1339,60 months,Charged Off,Source Verified,P02,G14
+1340,60 months,Charged Off,Verified,P02,G14
+1341,60 months,Charged Off,Not Verified,P03,G14
+1342,60 months,Charged Off,Source Verified,P03,G14
+1343,60 months,Charged Off,Verified,P03,G14
+1344,60 months,Charged Off,Source Verified,P05,G14
+1345,60 months,Charged Off,Not Verified,P07,G14
+1346,60 months,Charged Off,Source Verified,P07,G14
+1347,60 months,Charged Off,Verified,P08,G14
+1348,60 months,Charged Off,Not Verified,P10,G14
+1349,60 months,Charged Off,Source Verified,P10,G14
+1350,60 months,Charged Off,Verified,P10,G14
+1351,60 months,Charged Off,Not Verified,P12,G14
+1352,60 months,Charged Off,Source Verified,P12,G14
+1353,60 months,Charged Off,Verified,P12,G14
+1354,60 months,Charged Off,Source Verified,P14,G14
+1355,60 months,Charged Off,Verified,P14,G14
+1356,60 months,Current,Not Verified,P01,G14
+1357,60 months,Current,Source Verified,P01,G14
+1358,60 months,Current,Verified,P01,G14
+1359,60 months,Current,Not Verified,P02,G14
+1360,60 months,Current,Not Verified,P03,G14
+1361,60 months,Current,Verified,P03,G14
+1362,36 months,Fully Paid,Verified,P06,G11
+1363,36 months,Fully Paid,Not Verified,P07,G11
+1364,36 months,Fully Paid,Source Verified,P07,G11
+1365,36 months,Fully Paid,Verified,P07,G11
+1366,36 months,Fully Paid,Not Verified,P08,G11
+1367,36 months,Fully Paid,Source Verified,P08,G11
+1368,36 months,Fully Paid,Verified,P08,G11
+1369,36 months,Fully Paid,Not Verified,P09,G11
+1370,36 months,Fully Paid,Source Verified,P09,G11
+1371,36 months,Fully Paid,Verified,P09,G11
+1372,36 months,Fully Paid,Not Verified,P10,G11
+1373,36 months,Fully Paid,Source Verified,P03,G12
+1374,36 months,Fully Paid,Verified,P03,G12
+1375,36 months,Fully Paid,Not Verified,P04,G12
+1376,36 months,Fully Paid,Source Verified,P04,G12
+1377,36 months,Fully Paid,Verified,P04,G12
+1378,36 months,Fully Paid,Not Verified,P05,G12
+1379,36 months,Fully Paid,Not Verified,P02,G09
+1380,36 months,Charged Off,Verified,P10,G10
+1381,36 months,Charged Off,Not Verified,P11,G10
+1382,36 months,Charged Off,Not Verified,P12,G10
+1383,36 months,Charged Off,Source Verified,P12,G10
+1384,36 months,Charged Off,Verified,P12,G10
+1385,36 months,Charged Off,Not Verified,P13,G10
+1386,36 months,Charged Off,Source Verified,P13,G10
+1387,36 months,Charged Off,Verified,P14,G10
+1388,36 months,Fully Paid,Not Verified,P01,G10
+1389,60 months,Fully Paid,Source Verified,P01,G10
+1390,36 months,Fully Paid,Source Verified,P10,G08
+1391,36 months,Fully Paid,Verified,P10,G08
+1392,36 months,Fully Paid,Source Verified,P02,G09
+1393,36 months,Fully Paid,Verified,P02,G09
+1394,36 months,Fully Paid,Not Verified,P03,G09
+1395,60 months,Fully Paid,Verified,P01,G10
+1396,36 months,Fully Paid,Not Verified,P11,G08
+1397,36 months,Fully Paid,Verified,P11,G08
+1398,36 months,Fully Paid,Not Verified,P12,G08
+1399,36 months,Fully Paid,Source Verified,P12,G08
+1400,36 months,Fully Paid,Verified,P12,G08
+1401,36 months,Fully Paid,Not Verified,P13,G08
+1402,36 months,Fully Paid,Source Verified,P13,G08
+1403,36 months,Fully Paid,Verified,P13,G08
+1404,36 months,Fully Paid,Not Verified,P14,G08
+1405,36 months,Fully Paid,Source Verified,P01,G10
+1406,36 months,Fully Paid,Source Verified,P14,G08
+1407,36 months,Fully Paid,Verified,P14,G08
+1408,60 months,Charged Off,Not Verified,P01,G08
+1409,60 months,Charged Off,Source Verified,P01,G08
+1410,60 months,Charged Off,Verified,P01,G08
+1411,60 months,Charged Off,Not Verified,P02,G08
+1412,60 months,Charged Off,Source Verified,P02,G08
+1413,60 months,Charged Off,Verified,P02,G08
+1414,60 months,Charged Off,Not Verified,P03,G08
+1415,60 months,Charged Off,Verified,P03,G08
+1416,60 months,Charged Off,Not Verified,P05,G08
+1417,60 months,Charged Off,Source Verified,P05,G08
+1418,60 months,Charged Off,Verified,P05,G08
+1419,60 months,Charged Off,Not Verified,P07,G08
+1420,60 months,Charged Off,Source Verified,P07,G08
+1421,36 months,Fully Paid,Source Verified,P03,G09
+1422,36 months,Fully Paid,Verified,P03,G09
+1423,60 months,Charged Off,Not Verified,P08,G08
+1424,60 months,Charged Off,Not Verified,P10,G08
+1425,60 months,Charged Off,Source Verified,P10,G08
+1426,60 months,Charged Off,Verified,P10,G08
+1427,60 months,Charged Off,Source Verified,P12,G08
+1428,60 months,Charged Off,Verified,P12,G08
+1429,60 months,Charged Off,Not Verified,P13,G08
+1430,60 months,Charged Off,Source Verified,P14,G08
+1431,60 months,Charged Off,Verified,P14,G08
+1432,60 months,Current,Not Verified,P01,G08
+1433,60 months,Current,Source Verified,P01,G08
+1434,60 months,Current,Verified,P01,G08
+1435,60 months,Current,Not Verified,P02,G08
+1436,60 months,Current,Source Verified,P02,G08
+1437,60 months,Current,Verified,P02,G08
+1438,60 months,Current,Not Verified,P03,G08
+1439,60 months,Current,Source Verified,P03,G08
+1440,60 months,Current,Verified,P03,G08
+1441,60 months,Current,Not Verified,P05,G08
+1442,60 months,Current,Source Verified,P05,G08
+1443,60 months,Current,Verified,P05,G08
+1444,60 months,Current,Verified,P06,G08
+1445,60 months,Current,Source Verified,P07,G08
+1446,60 months,Current,Verified,P08,G08
+1447,60 months,Current,Not Verified,P10,G08
+1448,60 months,Current,Source Verified,P10,G08
+1449,60 months,Current,Verified,P10,G08
+1450,60 months,Current,Source Verified,P12,G08
+1451,60 months,Current,Verified,P12,G08
+1452,60 months,Current,Not Verified,P13,G08
+1453,60 months,Current,Source Verified,P14,G08
+1454,60 months,Fully Paid,Not Verified,P01,G08
+1455,36 months,Fully Paid,Not Verified,P04,G09
+1456,36 months,Fully Paid,Source Verified,P04,G09
+1457,36 months,Fully Paid,Verified,P04,G09
+1458,36 months,Fully Paid,Not Verified,P05,G09
+1459,36 months,Fully Paid,Source Verified,P05,G09
+1460,36 months,Fully Paid,Verified,P05,G09
+1461,36 months,Fully Paid,Verified,P01,G10
+1462,60 months,Fully Paid,Source Verified,P01,G08
+1463,36 months,Fully Paid,Not Verified,P06,G09
+1464,36 months,Fully Paid,Source Verified,P06,G09
+1465,36 months,Fully Paid,Verified,P06,G09
+1466,36 months,Fully Paid,Not Verified,P07,G09
+1467,36 months,Fully Paid,Source Verified,P07,G09
+1468,36 months,Fully Paid,Verified,P07,G09
+1469,36 months,Fully Paid,Not Verified,P08,G09
+1470,36 months,Fully Paid,Source Verified,P01,G08
+1471,60 months,Fully Paid,Verified,P01,G08
+1472,60 months,Fully Paid,Not Verified,P02,G08
+1473,36 months,Fully Paid,Source Verified,P08,G09
+1474,36 months,Fully Paid,Verified,P08,G09
+1475,36 months,Fully Paid,Not Verified,P09,G09
+1476,36 months,Fully Paid,Source Verified,P09,G09
+1477,36 months,Fully Paid,Verified,P09,G09
+1478,36 months,Fully Paid,Not Verified,P10,G09
+1479,36 months,Fully Paid,Not Verified,P02,G10
+1480,60 months,Fully Paid,Source Verified,P02,G08
+1481,60 months,Fully Paid,Verified,P02,G08
+1482,60 months,Fully Paid,Not Verified,P03,G08
+1483,60 months,Fully Paid,Source Verified,P03,G08
+1484,60 months,Fully Paid,Verified,P03,G08
+1485,60 months,Fully Paid,Verified,P04,G08
+1486,60 months,Fully Paid,Not Verified,P05,G08
+1487,60 months,Fully Paid,Source Verified,P05,G08
+1488,36 months,Fully Paid,Source Verified,P10,G09
+1489,36 months,Fully Paid,Verified,P10,G09
+1490,36 months,Fully Paid,Not Verified,P11,G09
+1491,36 months,Fully Paid,Source Verified,P11,G09
+1492,36 months,Fully Paid,Verified,P11,G09
+1493,36 months,Fully Paid,Not Verified,P12,G09
+1494,36 months,Fully Paid,Source Verified,P12,G09
+1495,36 months,Fully Paid,Verified,P12,G09
+1496,36 months,Fully Paid,Source Verified,P02,G10
+1497,36 months,Fully Paid,Verified,P02,G10
+1498,36 months,Fully Paid,Not Verified,P03,G10
+1499,36 months,Fully Paid,Verified,P01,G08
+1500,60 months,Fully Paid,Verified,P05,G08
+1501,60 months,Fully Paid,Not Verified,P06,G08
+1502,60 months,Fully Paid,Source Verified,P06,G08
+1503,60 months,Fully Paid,Verified,P06,G08
+1504,60 months,Fully Paid,Not Verified,P07,G08
+1505,60 months,Fully Paid,Source Verified,P07,G08
+1506,60 months,Fully Paid,Verified,P07,G08
+1507,60 months,Fully Paid,Not Verified,P08,G08
+1508,60 months,Fully Paid,Source Verified,P08,G08
+1509,60 months,Fully Paid,Verified,P08,G08
+1510,60 months,Fully Paid,Not Verified,P09,G08
+1511,60 months,Fully Paid,Source Verified,P09,G08
+1512,60 months,Fully Paid,Verified,P09,G08
+1513,60 months,Fully Paid,Not Verified,P10,G08
+1514,60 months,Fully Paid,Source Verified,P10,G08
+1515,60 months,Fully Paid,Verified,P10,G08
+1516,60 months,Fully Paid,Not Verified,P11,G08
+1517,60 months,Fully Paid,Source Verified,P11,G08
+1518,60 months,Fully Paid,Verified,P11,G08
+1519,60 months,Fully Paid,Not Verified,P12,G08
+1520,60 months,Fully Paid,Source Verified,P12,G08
+1521,36 months,Fully Paid,Not Verified,P13,G09
+1522,36 months,Fully Paid,Source Verified,P13,G09
+1523,36 months,Fully Paid,Verified,P13,G09
+1524,36 months,Fully Paid,Not Verified,P14,G09
+1525,36 months,Fully Paid,Source Verified,P14,G09
+1526,36 months,Fully Paid,Verified,P14,G09
+1527,60 months,Charged Off,Not Verified,P01,G09
+1528,60 months,Charged Off,Source Verified,P01,G09
+1529,60 months,Charged Off,Verified,P01,G09
+1530,36 months,Fully Paid,Source Verified,P03,G10
+1531,36 months,Fully Paid,Verified,P03,G10
+1532,60 months,Fully Paid,Verified,P12,G08
+1533,60 months,Fully Paid,Verified,P13,G08
+1534,60 months,Fully Paid,Not Verified,P14,G08
+1535,60 months,Fully Paid,Source Verified,P14,G08
+1536,60 months,Fully Paid,Verified,P14,G08
+1537,36 months,Charged Off,Not Verified,P01,G09
+1538,36 months,Charged Off,Source Verified,P01,G09
+1539,36 months,Charged Off,Verified,P01,G09
+1540,36 months,Charged Off,Not Verified,P02,G09
+1541,36 months,Charged Off,Source Verified,P02,G09
+1542,36 months,Charged Off,Verified,P02,G09
+1543,36 months,Charged Off,Not Verified,P03,G09
+1544,60 months,Charged Off,Not Verified,P02,G09
+1545,60 months,Charged Off,Source Verified,P02,G09
+1546,60 months,Charged Off,Verified,P02,G09
+1547,60 months,Charged Off,Not Verified,P03,G09
+1548,60 months,Charged Off,Source Verified,P03,G09
+1549,60 months,Charged Off,Verified,P03,G09
+1550,60 months,Charged Off,Not Verified,P05,G09
+1551,60 months,Charged Off,Verified,P05,G09
+1552,60 months,Charged Off,Not Verified,P07,G09
+1553,60 months,Charged Off,Source Verified,P07,G09
+1554,60 months,Charged Off,Verified,P07,G09
+1555,60 months,Charged Off,Not Verified,P08,G09
+1556,60 months,Charged Off,Source Verified,P09,G09
+1557,60 months,Charged Off,Not Verified,P10,G09
+1558,60 months,Charged Off,Source Verified,P10,G09
+1559,60 months,Charged Off,Verified,P10,G09
+1560,60 months,Charged Off,Not Verified,P11,G09
+1561,60 months,Charged Off,Not Verified,P12,G09
+1562,60 months,Charged Off,Source Verified,P12,G09
+1563,60 months,Charged Off,Verified,P12,G09
+1564,60 months,Charged Off,Not Verified,P13,G09
+1565,60 months,Charged Off,Verified,P13,G09
+1566,60 months,Charged Off,Source Verified,P14,G09
+1567,60 months,Charged Off,Verified,P14,G09
+1568,60 months,Current,Not Verified,P01,G09
+1569,60 months,Current,Source Verified,P01,G09
+1570,60 months,Current,Verified,P01,G09
+1571,36 months,Fully Paid,Not Verified,P04,G10
+1572,36 months,Fully Paid,Source Verified,P04,G10
+1573,36 months,Fully Paid,Verified,P04,G10
+1574,36 months,Fully Paid,Not Verified,P05,G10
+1575,36 months,Charged Off,Source Verified,P03,G09
+1576,36 months,Charged Off,Verified,P03,G09
+1577,36 months,Charged Off,Not Verified,P04,G09
+1578,36 months,Charged Off,Verified,P04,G09
+1579,36 months,Charged Off,Not Verified,P05,G09
+1580,36 months,Charged Off,Source Verified,P05,G09
+1581,36 months,Charged Off,Verified,P05,G09
+1582,36 months,Charged Off,Source Verified,P06,G09
+1583,36 months,Charged Off,Not Verified,P07,G09
+1584,36 months,Charged Off,Source Verified,P07,G09
+1585,36 months,Charged Off,Verified,P07,G09
+1586,36 months,Charged Off,Not Verified,P08,G09
+1587,36 months,Charged Off,Not Verified,P09,G09
+1588,36 months,Charged Off,Source Verified,P09,G09
+1589,36 months,Charged Off,Not Verified,P10,G09
+1590,36 months,Charged Off,Source Verified,P10,G09
+1591,36 months,Charged Off,Verified,P10,G09
+1592,36 months,Charged Off,Not Verified,P11,G09
+1593,36 months,Charged Off,Not Verified,P12,G09
+1594,36 months,Charged Off,Source Verified,P12,G09
+1595,36 months,Charged Off,Verified,P12,G09
+1596,36 months,Charged Off,Not Verified,P14,G09
+1597,36 months,Charged Off,Verified,P14,G09
+1598,36 months,Fully Paid,Not Verified,P01,G09
+1599,60 months,Current,Not Verified,P02,G09
+1600,60 months,Current,Source Verified,P02,G09
+1601,60 months,Current,Verified,P02,G09
+1602,60 months,Current,Not Verified,P03,G09
+1603,60 months,Current,Source Verified,P03,G09
+1604,60 months,Current,Verified,P03,G09
+1605,60 months,Current,Not Verified,P05,G09
+1606,60 months,Current,Source Verified,P05,G09
+1607,60 months,Current,Verified,P05,G09
+1608,60 months,Current,Source Verified,P07,G09
+1609,60 months,Current,Verified,P07,G09
+1610,60 months,Current,Not Verified,P10,G09
+1611,60 months,Current,Source Verified,P10,G09
+1612,60 months,Current,Verified,P10,G09
+1613,60 months,Current,Verified,P11,G09
+1614,60 months,Current,Source Verified,P12,G09
+1615,60 months,Current,Verified,P12,G09
+1616,60 months,Fully Paid,Not Verified,P01,G09
+1617,60 months,Fully Paid,Source Verified,P01,G09
+1618,36 months,Fully Paid,Source Verified,P05,G10
+1619,36 months,Fully Paid,Verified,P05,G10
+1620,36 months,Fully Paid,Not Verified,P06,G10
+1621,36 months,Fully Paid,Source Verified,P06,G10
+1622,36 months,Fully Paid,Verified,P06,G10
+1623,36 months,Fully Paid,Not Verified,P07,G10
+1624,36 months,Fully Paid,Source Verified,P07,G10
+1625,36 months,Fully Paid,Not Verified,P02,G08
+1626,36 months,Fully Paid,Source Verified,P02,G08
+1627,36 months,Fully Paid,Verified,P02,G08
+1628,36 months,Fully Paid,Not Verified,P03,G08
+1629,60 months,Fully Paid,Verified,P01,G09
+1630,36 months,Fully Paid,Verified,P07,G10
+1631,36 months,Fully Paid,Not Verified,P08,G10
+1632,36 months,Fully Paid,Source Verified,P08,G10
+1633,36 months,Fully Paid,Verified,P08,G10
+1634,36 months,Fully Paid,Not Verified,P09,G10
+1635,36 months,Fully Paid,Source Verified,P09,G10
+1636,36 months,Fully Paid,Verified,P09,G10
+1637,36 months,Fully Paid,Not Verified,P10,G10
+1638,36 months,Fully Paid,Source Verified,P03,G08
+1639,60 months,Fully Paid,Not Verified,P02,G09
+1640,60 months,Fully Paid,Source Verified,P02,G09
+1641,60 months,Fully Paid,Verified,P02,G09
+1642,60 months,Fully Paid,Not Verified,P03,G09
+1643,60 months,Fully Paid,Source Verified,P03,G09
+1644,60 months,Fully Paid,Verified,P03,G09
+1645,60 months,Fully Paid,Source Verified,P04,G09
+1646,60 months,Fully Paid,Not Verified,P05,G09
+1647,36 months,Fully Paid,Source Verified,P10,G10
+1648,36 months,Fully Paid,Verified,P10,G10
+1649,36 months,Fully Paid,Verified,P03,G08
+1650,36 months,Fully Paid,Not Verified,P04,G08
+1651,60 months,Fully Paid,Source Verified,P05,G09
+1652,60 months,Fully Paid,Verified,P05,G09
+1653,60 months,Fully Paid,Source Verified,P06,G09
+1654,60 months,Fully Paid,Verified,P06,G09
+1655,60 months,Fully Paid,Not Verified,P07,G09
+1656,60 months,Fully Paid,Source Verified,P07,G09
+1657,60 months,Fully Paid,Verified,P07,G09
+1658,60 months,Fully Paid,Not Verified,P08,G09
+1659,60 months,Fully Paid,Source Verified,P08,G09
+1660,60 months,Fully Paid,Not Verified,P09,G09
+1661,60 months,Fully Paid,Source Verified,P09,G09
+1662,60 months,Fully Paid,Verified,P09,G09
+1663,60 months,Fully Paid,Not Verified,P10,G09
+1664,60 months,Fully Paid,Source Verified,P10,G09
+1665,60 months,Fully Paid,Verified,P10,G09
+1666,36 months,Fully Paid,Not Verified,P11,G10
+1667,36 months,Fully Paid,Source Verified,P11,G10
+1668,36 months,Fully Paid,Verified,P11,G10
+1669,36 months,Fully Paid,Not Verified,P12,G10
+1670,36 months,Fully Paid,Source Verified,P12,G10
+1671,36 months,Fully Paid,Verified,P12,G10
+1672,36 months,Fully Paid,Not Verified,P13,G10
+1673,36 months,Fully Paid,Source Verified,P13,G10
+1674,36 months,Fully Paid,Verified,P13,G10
+1675,36 months,Fully Paid,Not Verified,P14,G10
+1676,36 months,Fully Paid,Source Verified,P04,G08
+1677,36 months,Fully Paid,Verified,P04,G08
+1678,36 months,Fully Paid,Not Verified,P05,G08
+1679,36 months,Fully Paid,Source Verified,P05,G08
+1680,36 months,Fully Paid,Source Verified,P01,G09
+1681,60 months,Fully Paid,Not Verified,P12,G09
+1682,60 months,Fully Paid,Source Verified,P12,G09
+1683,60 months,Fully Paid,Verified,P12,G09
+1684,60 months,Fully Paid,Source Verified,P13,G09
+1685,60 months,Fully Paid,Verified,P13,G09
+1686,60 months,Fully Paid,Not Verified,P14,G09
+1687,60 months,Fully Paid,Source Verified,P14,G09
+1688,60 months,Fully Paid,Verified,P14,G09
+1689,36 months,Charged Off,Not Verified,P01,G10
+1690,36 months,Charged Off,Source Verified,P01,G10
+1691,36 months,Fully Paid,Source Verified,P14,G10
+1692,36 months,Fully Paid,Verified,P14,G10
+1693,60 months,Charged Off,Not Verified,P01,G10
+1694,60 months,Charged Off,Source Verified,P01,G10
+1695,60 months,Charged Off,Verified,P01,G10
+1696,60 months,Charged Off,Not Verified,P02,G10
+1697,60 months,Charged Off,Source Verified,P02,G10
+1698,60 months,Charged Off,Verified,P02,G10
+1699,60 months,Charged Off,Not Verified,P03,G10
+1700,60 months,Charged Off,Source Verified,P03,G10
+1701,60 months,Charged Off,Verified,P03,G10
+1702,60 months,Charged Off,Not Verified,P05,G10
+1703,60 months,Charged Off,Source Verified,P05,G10
+1704,60 months,Charged Off,Verified,P05,G10
+1705,36 months,Fully Paid,Verified,P05,G08
+1706,36 months,Fully Paid,Not Verified,P06,G08
+1707,36 months,Fully Paid,Source Verified,P06,G08
+1708,36 months,Fully Paid,Verified,P06,G08
+1709,36 months,Fully Paid,Not Verified,P07,G08
+1710,36 months,Fully Paid,Source Verified,P07,G08
+1711,36 months,Fully Paid,Verified,P01,G09
+1712,36 months,Charged Off,Verified,P01,G10
+1713,36 months,Charged Off,Not Verified,P02,G10
+1714,36 months,Charged Off,Verified,P02,G10
+1715,36 months,Charged Off,Not Verified,P03,G10
+1716,36 months,Charged Off,Source Verified,P03,G10
+1717,36 months,Charged Off,Verified,P03,G10
+1718,36 months,Charged Off,Not Verified,P04,G10
+1719,36 months,Charged Off,Verified,P04,G10
+1720,36 months,Charged Off,Not Verified,P05,G10
+1721,36 months,Charged Off,Source Verified,P05,G10
+1722,36 months,Charged Off,Verified,P05,G10
+1723,36 months,Charged Off,Source Verified,P06,G10
+1724,36 months,Charged Off,Verified,P06,G10
+1725,36 months,Charged Off,Not Verified,P07,G10
+1726,36 months,Charged Off,Verified,P07,G10
+1727,36 months,Charged Off,Not Verified,P08,G10
+1728,36 months,Charged Off,Verified,P08,G10
+1729,36 months,Charged Off,Not Verified,P09,G10
+1730,36 months,Charged Off,Source Verified,P09,G10
+1731,36 months,Charged Off,Verified,P09,G10
+1732,36 months,Charged Off,Not Verified,P10,G10
+1733,36 months,Charged Off,Source Verified,P10,G10
+1734,60 months,Charged Off,Source Verified,P07,G10
+1735,60 months,Charged Off,Verified,P07,G10
+1736,60 months,Charged Off,Source Verified,P08,G10
+1737,60 months,Charged Off,Not Verified,P10,G10
+1738,60 months,Charged Off,Source Verified,P10,G10
+1739,60 months,Charged Off,Verified,P10,G10
+1740,60 months,Charged Off,Not Verified,P12,G10
+1741,60 months,Charged Off,Source Verified,P12,G10
+1742,60 months,Charged Off,Verified,P12,G10
+1743,60 months,Charged Off,Not Verified,P13,G10
+1744,60 months,Charged Off,Source Verified,P13,G10
+1745,60 months,Charged Off,Source Verified,P14,G10
+1746,60 months,Current,Not Verified,P01,G10
+1747,60 months,Current,Source Verified,P01,G10
+1748,60 months,Current,Verified,P01,G10
+1749,60 months,Current,Not Verified,P02,G10
+1750,60 months,Current,Source Verified,P02,G10
+1751,60 months,Current,Not Verified,P03,G10
+1752,60 months,Current,Verified,P03,G10
+1753,60 months,Current,Not Verified,P05,G10
+1754,60 months,Current,Source Verified,P05,G10
+1755,60 months,Current,Verified,P05,G10
+1756,60 months,Current,Not Verified,P06,G10
+1757,60 months,Current,Not Verified,P07,G10
+1758,60 months,Current,Source Verified,P07,G10
+1759,60 months,Current,Verified,P09,G10
+1760,60 months,Current,Not Verified,P10,G10
+1761,60 months,Current,Source Verified,P10,G10
+1762,60 months,Current,Verified,P10,G10
+1763,60 months,Current,Source Verified,P12,G10
+1764,60 months,Current,Verified,P12,G10
+1765,60 months,Fully Paid,Not Verified,P01,G10
+1766,36 months,Fully Paid,Verified,P07,G08
+1767,36 months,Fully Paid,Not Verified,P08,G08
+1768,36 months,Fully Paid,Source Verified,P08,G08
+1769,36 months,Fully Paid,Verified,P08,G08
+1770,36 months,Fully Paid,Not Verified,P09,G08
+1771,36 months,Fully Paid,Source Verified,P09,G08
+1772,36 months,Fully Paid,Verified,P09,G08
+1773,36 months,Fully Paid,Not Verified,P10,G08
+1774,60 months,Fully Paid,Not Verified,P05,G25
+1775,60 months,Fully Paid,Source Verified,P05,G25
+1776,60 months,Fully Paid,Verified,P05,G25
+1777,60 months,Fully Paid,Not Verified,P07,G25
+1778,60 months,Fully Paid,Verified,P07,G25
+1779,60 months,Fully Paid,Not Verified,P08,G25
+1780,60 months,Fully Paid,Source Verified,P08,G25
+1781,60 months,Fully Paid,Verified,P09,G25
+1782,60 months,Fully Paid,Not Verified,P10,G25
+1783,60 months,Fully Paid,Source Verified,P10,G25
+1784,60 months,Fully Paid,Verified,P10,G25
+1785,60 months,Fully Paid,Not Verified,P12,G25
+1786,60 months,Fully Paid,Source Verified,P12,G25
+1787,60 months,Fully Paid,Verified,P12,G25
+1788,60 months,Fully Paid,Not Verified,P14,G25
+1789,60 months,Fully Paid,Source Verified,P14,G25
+1790,60 months,Fully Paid,Verified,P14,G25
+1791,36 months,Charged Off,Not Verified,P01,G26
+1792,36 months,Charged Off,Source Verified,P01,G26
+1793,36 months,Charged Off,Verified,P01,G26
+1794,36 months,Charged Off,Not Verified,P03,G26
+1795,36 months,Charged Off,Not Verified,P10,G26
+1796,36 months,Charged Off,Verified,P10,G26
+1797,36 months,Charged Off,Not Verified,P12,G26
+1798,36 months,Fully Paid,Not Verified,P01,G26
+1799,36 months,Fully Paid,Source Verified,P01,G26
+1800,36 months,Fully Paid,Verified,P01,G26
+1801,36 months,Fully Paid,Not Verified,P02,G26
+1802,36 months,Fully Paid,Not Verified,P03,G26
+1803,36 months,Fully Paid,Source Verified,P03,G26
+1804,36 months,Fully Paid,Verified,P03,G26
+1805,36 months,Fully Paid,Not Verified,P05,G26
+1806,36 months,Fully Paid,Verified,P05,G26
+1807,36 months,Fully Paid,Verified,P06,G26
+1808,36 months,Fully Paid,Not Verified,P07,G26
+1809,36 months,Fully Paid,Verified,P08,G26
+1810,36 months,Fully Paid,Not Verified,P10,G26
+1811,36 months,Fully Paid,Source Verified,P10,G26
+1812,36 months,Fully Paid,Verified,P10,G26
+1813,36 months,Fully Paid,Not Verified,P12,G26
+1814,60 months,Charged Off,Not Verified,P01,G26
+1815,60 months,Charged Off,Source Verified,P01,G26
+1816,60 months,Charged Off,Verified,P01,G26
+1817,60 months,Charged Off,Source Verified,P02,G26
+1818,60 months,Charged Off,Not Verified,P03,G26
+1819,60 months,Charged Off,Verified,P03,G26
+1820,60 months,Charged Off,Source Verified,P05,G26
+1821,60 months,Charged Off,Not Verified,P06,G26
+1822,60 months,Charged Off,Source Verified,P06,G26
+1823,60 months,Charged Off,Not Verified,P07,G26
+1824,60 months,Charged Off,Source Verified,P10,G26
+1825,60 months,Charged Off,Verified,P10,G26
+1826,60 months,Charged Off,Verified,P11,G26
+1827,60 months,Charged Off,Source Verified,P12,G26
+1828,60 months,Charged Off,Verified,P12,G26
+1829,60 months,Charged Off,Verified,P14,G26
+1830,60 months,Current,Not Verified,P01,G26
+1831,60 months,Current,Source Verified,P01,G26
+1832,60 months,Current,Verified,P01,G26
+1833,60 months,Current,Verified,P02,G26
+1834,60 months,Current,Verified,P05,G26
+1835,60 months,Current,Verified,P06,G26
+1836,60 months,Current,Not Verified,P10,G26
+1837,60 months,Current,Source Verified,P10,G26
+1838,60 months,Current,Source Verified,P12,G26
+1839,60 months,Current,Verified,P12,G26
+1840,60 months,Fully Paid,Not Verified,P01,G26
+1841,60 months,Fully Paid,Source Verified,P01,G26
+1842,60 months,Fully Paid,Verified,P01,G26
+1843,60 months,Fully Paid,Not Verified,P02,G26
+1844,60 months,Fully Paid,Source Verified,P02,G26
+1845,60 months,Fully Paid,Not Verified,P03,G26
+1846,60 months,Fully Paid,Source Verified,P03,G26
+1847,60 months,Fully Paid,Verified,P03,G26
+1848,60 months,Fully Paid,Not Verified,P05,G26
+1849,60 months,Fully Paid,Source Verified,P05,G26
+1850,60 months,Fully Paid,Not Verified,P02,G22
+1851,60 months,Fully Paid,Source Verified,P02,G22
+1852,60 months,Fully Paid,Not Verified,P03,G22
+1853,60 months,Fully Paid,Source Verified,P03,G22
+1854,60 months,Fully Paid,Verified,P03,G22
+1855,60 months,Fully Paid,Not Verified,P05,G22
+1856,60 months,Fully Paid,Source Verified,P05,G22
+1857,60 months,Fully Paid,Verified,P05,G22
+1858,60 months,Fully Paid,Not Verified,P06,G22
+1859,60 months,Fully Paid,Verified,P06,G22
+1860,60 months,Fully Paid,Not Verified,P07,G22
+1861,60 months,Fully Paid,Verified,P05,G26
+1862,60 months,Fully Paid,Not Verified,P06,G26
+1863,60 months,Fully Paid,Source Verified,P07,G26
+1864,60 months,Fully Paid,Verified,P07,G26
+1865,60 months,Fully Paid,Not Verified,P08,G26
+1866,60 months,Fully Paid,Source Verified,P08,G26
+1867,60 months,Fully Paid,Verified,P08,G26
+1868,60 months,Fully Paid,Verified,P09,G26
+1869,60 months,Fully Paid,Not Verified,P10,G26
+1870,60 months,Fully Paid,Source Verified,P10,G26
+1871,60 months,Fully Paid,Verified,P10,G26
+1872,60 months,Fully Paid,Source Verified,P12,G26
+1873,60 months,Fully Paid,Verified,P12,G26
+1874,60 months,Fully Paid,Source Verified,P13,G26
+1875,60 months,Fully Paid,Source Verified,P14,G26
+1876,60 months,Fully Paid,Verified,P14,G26
+1877,36 months,Charged Off,Not Verified,P01,G27
+1878,36 months,Charged Off,Verified,P01,G27
+1879,36 months,Charged Off,Not Verified,P03,G27
+1880,36 months,Charged Off,Verified,P04,G27
+1881,36 months,Charged Off,Not Verified,P07,G27
+1882,36 months,Charged Off,Verified,P07,G27
+1883,36 months,Charged Off,Not Verified,P08,G27
+1884,36 months,Charged Off,Verified,P08,G27
+1885,36 months,Charged Off,Verified,P12,G27
+1886,36 months,Charged Off,Not Verified,P14,G27
+1887,36 months,Fully Paid,Not Verified,P01,G27
+1888,36 months,Fully Paid,Source Verified,P01,G27
+1889,36 months,Fully Paid,Verified,P01,G27
+1890,36 months,Fully Paid,Not Verified,P03,G27
+1891,36 months,Fully Paid,Verified,P03,G27
+1892,36 months,Fully Paid,Not Verified,P04,G27
+1893,36 months,Fully Paid,Source Verified,P10,G27
+1894,36 months,Fully Paid,Verified,P10,G27
+1895,36 months,Fully Paid,Not Verified,P12,G27
+1896,36 months,Fully Paid,Source Verified,P12,G27
+1897,36 months,Fully Paid,Verified,P12,G27
+1898,36 months,Fully Paid,Source Verified,P14,G27
+1899,60 months,Charged Off,Not Verified,P01,G27
+1900,60 months,Charged Off,Source Verified,P01,G27
+1901,60 months,Charged Off,Verified,P01,G27
+1902,60 months,Fully Paid,Source Verified,P07,G22
+1903,60 months,Fully Paid,Verified,P07,G22
+1904,60 months,Fully Paid,Not Verified,P08,G22
+1905,60 months,Fully Paid,Source Verified,P08,G22
+1906,60 months,Fully Paid,Not Verified,P10,G22
+1907,60 months,Fully Paid,Source Verified,P10,G22
+1908,60 months,Fully Paid,Verified,P10,G22
+1909,60 months,Fully Paid,Source Verified,P11,G22
+1910,60 months,Fully Paid,Not Verified,P12,G22
+1911,60 months,Fully Paid,Source Verified,P12,G22
+1912,60 months,Fully Paid,Verified,P12,G22
+1913,60 months,Fully Paid,Not Verified,P13,G22
+1914,60 months,Fully Paid,Source Verified,P13,G22
+1915,60 months,Fully Paid,Source Verified,P14,G22
+1916,60 months,Fully Paid,Verified,P14,G22
+1917,36 months,Charged Off,Not Verified,P01,G23
+1918,36 months,Charged Off,Source Verified,P01,G23
+1919,36 months,Charged Off,Verified,P01,G23
+1920,36 months,Charged Off,Not Verified,P03,G23
+1921,36 months,Charged Off,Verified,P03,G23
+1922,36 months,Charged Off,Not Verified,P05,G23
+1923,36 months,Charged Off,Source Verified,P05,G23
+1924,36 months,Charged Off,Verified,P07,G23
+1925,36 months,Charged Off,Not Verified,P12,G23
+1926,36 months,Charged Off,Verified,P12,G23
+1927,36 months,Fully Paid,Not Verified,P01,G23
+1928,36 months,Fully Paid,Source Verified,P01,G23
+1929,60 months,Charged Off,Source Verified,P02,G27
+1930,60 months,Charged Off,Verified,P03,G27
+1931,60 months,Charged Off,Source Verified,P05,G27
+1932,60 months,Charged Off,Verified,P06,G27
+1933,60 months,Charged Off,Verified,P07,G27
+1934,60 months,Charged Off,Source Verified,P08,G27
+1935,60 months,Charged Off,Not Verified,P10,G27
+1936,60 months,Charged Off,Source Verified,P10,G27
+1937,60 months,Charged Off,Verified,P10,G27
+1938,60 months,Charged Off,Source Verified,P12,G27
+1939,60 months,Charged Off,Verified,P12,G27
+1940,60 months,Charged Off,Source Verified,P14,G27
+1941,60 months,Current,Verified,P01,G27
+1942,60 months,Current,Verified,P03,G27
+1943,60 months,Current,Verified,P05,G27
+1944,60 months,Current,Source Verified,P10,G27
+1945,60 months,Current,Verified,P10,G27
+1946,60 months,Current,Verified,P12,G27
+1947,60 months,Fully Paid,Not Verified,P01,G27
+1948,60 months,Fully Paid,Source Verified,P01,G27
+1949,60 months,Fully Paid,Verified,P01,G27
+1950,36 months,Fully Paid,Verified,P01,G23
+1951,36 months,Fully Paid,Not Verified,P02,G23
+1952,36 months,Fully Paid,Verified,P02,G23
+1953,36 months,Fully Paid,Not Verified,P03,G23
+1954,36 months,Fully Paid,Source Verified,P03,G23
+1955,36 months,Fully Paid,Verified,P03,G23
+1956,36 months,Fully Paid,Not Verified,P04,G23
+1957,36 months,Fully Paid,Not Verified,P05,G23
+1958,36 months,Fully Paid,Source Verified,P05,G23
+1959,36 months,Fully Paid,Verified,P05,G23
+1960,36 months,Fully Paid,Source Verified,P06,G23
+1961,36 months,Fully Paid,Source Verified,P07,G23
+1962,36 months,Fully Paid,Verified,P07,G23
+1963,36 months,Fully Paid,Not Verified,P09,G23
+1964,36 months,Fully Paid,Not Verified,P10,G23
+1965,36 months,Fully Paid,Source Verified,P10,G23
+1966,36 months,Fully Paid,Verified,P10,G23
+1967,36 months,Fully Paid,Not Verified,P12,G23
+1968,36 months,Fully Paid,Source Verified,P12,G23
+1969,36 months,Fully Paid,Verified,P12,G23
+1970,36 months,Fully Paid,Verified,P13,G23
+1971,36 months,Fully Paid,Not Verified,P14,G23
+1972,36 months,Fully Paid,Source Verified,P14,G23
+1973,60 months,Charged Off,Not Verified,P01,G23
+1974,60 months,Charged Off,Source Verified,P01,G23
+1975,60 months,Fully Paid,Verified,P02,G27
+1976,60 months,Fully Paid,Not Verified,P03,G27
+1977,60 months,Fully Paid,Source Verified,P03,G27
+1978,60 months,Fully Paid,Verified,P03,G27
+1979,60 months,Fully Paid,Not Verified,P04,G27
+1980,60 months,Fully Paid,Source Verified,P05,G27
+1981,60 months,Fully Paid,Verified,P05,G27
+1982,60 months,Fully Paid,Not Verified,P07,G27
+1983,60 months,Fully Paid,Verified,P07,G27
+1984,60 months,Fully Paid,Source Verified,P08,G27
+1985,60 months,Fully Paid,Verified,P08,G27
+1986,60 months,Fully Paid,Source Verified,P09,G27
+1987,60 months,Fully Paid,Source Verified,P10,G27
+1988,60 months,Fully Paid,Verified,P10,G27
+1989,60 months,Fully Paid,Verified,P11,G27
+1990,60 months,Fully Paid,Source Verified,P12,G27
+1991,60 months,Fully Paid,Verified,P12,G27
+1992,60 months,Fully Paid,Verified,P13,G27
+1993,60 months,Fully Paid,Not Verified,P14,G27
+1994,60 months,Fully Paid,Verified,P14,G27
+1995,36 months,Charged Off,Not Verified,P01,G28
+1996,36 months,Charged Off,Source Verified,P01,G28
+1997,36 months,Charged Off,Verified,P01,G28
+1998,36 months,Charged Off,Not Verified,P03,G28
+1999,36 months,Charged Off,Not Verified,P10,G28
+2000,36 months,Charged Off,Verified,P12,G28
+2001,36 months,Fully Paid,Not Verified,P01,G28
+2002,36 months,Fully Paid,Source Verified,P01,G28
+2003,36 months,Fully Paid,Verified,P01,G28
+2004,36 months,Fully Paid,Not Verified,P03,G28
+2005,36 months,Fully Paid,Verified,P04,G28
+2006,36 months,Fully Paid,Not Verified,P06,G28
+2007,36 months,Fully Paid,Not Verified,P09,G28
+2008,36 months,Fully Paid,Not Verified,P10,G28
+2009,36 months,Fully Paid,Source Verified,P10,G28
+2010,36 months,Fully Paid,Not Verified,P12,G28
+2011,36 months,Fully Paid,Source Verified,P12,G28
+2012,36 months,Fully Paid,Not Verified,P14,G28
+2013,60 months,Charged Off,Not Verified,P01,G28
+2014,60 months,Charged Off,Source Verified,P01,G28
+2015,60 months,Charged Off,Verified,P01,G28
+2016,60 months,Charged Off,Verified,P01,G23
+2017,60 months,Charged Off,Verified,P02,G23
+2018,60 months,Charged Off,Not Verified,P03,G23
+2019,60 months,Charged Off,Source Verified,P03,G23
+2020,60 months,Charged Off,Verified,P03,G23
+2021,60 months,Charged Off,Source Verified,P05,G23
+2022,60 months,Charged Off,Verified,P05,G23
+2023,60 months,Charged Off,Not Verified,P06,G23
+2024,60 months,Charged Off,Verified,P06,G23
+2025,60 months,Charged Off,Verified,P07,G23
+2026,60 months,Charged Off,Source Verified,P08,G23
+2027,60 months,Charged Off,Verified,P08,G23
+2028,60 months,Charged Off,Source Verified,P10,G23
+2029,60 months,Charged Off,Verified,P10,G23
+2030,60 months,Charged Off,Source Verified,P12,G23
+2031,60 months,Charged Off,Verified,P12,G23
+2032,60 months,Charged Off,Source Verified,P13,G23
+2033,60 months,Charged Off,Source Verified,P14,G23
+2034,60 months,Charged Off,Verified,P14,G23
+2035,60 months,Current,Not Verified,P01,G23
+2036,60 months,Current,Source Verified,P01,G23
+2037,60 months,Current,Verified,P01,G23
+2038,60 months,Current,Source Verified,P02,G23
+2039,60 months,Current,Not Verified,P03,G23
+2040,60 months,Current,Source Verified,P03,G23
+2041,60 months,Current,Verified,P03,G23
+2042,60 months,Current,Source Verified,P05,G23
+2043,60 months,Current,Verified,P05,G23
+2044,60 months,Current,Source Verified,P07,G23
+2045,60 months,Current,Not Verified,P10,G23
+2046,60 months,Current,Source Verified,P10,G23
+2047,60 months,Current,Verified,P10,G23
+2048,60 months,Current,Verified,P12,G23
+2049,60 months,Charged Off,Verified,P03,G28
+2050,60 months,Charged Off,Source Verified,P05,G28
+2051,60 months,Charged Off,Verified,P05,G28
+2052,60 months,Charged Off,Verified,P06,G28
+2053,60 months,Charged Off,Source Verified,P08,G28
+2054,60 months,Charged Off,Not Verified,P10,G28
+2055,60 months,Charged Off,Verified,P10,G28
+2056,60 months,Charged Off,Source Verified,P12,G28
+2057,60 months,Charged Off,Verified,P12,G28
+2058,60 months,Charged Off,Verified,P14,G28
+2059,60 months,Current,Not Verified,P01,G28
+2060,60 months,Current,Source Verified,P01,G28
+2061,60 months,Current,Verified,P01,G28
+2062,60 months,Current,Verified,P03,G28
+2063,60 months,Current,Verified,P05,G28
+2064,60 months,Current,Verified,P10,G28
+2065,60 months,Current,Verified,P14,G28
+2066,60 months,Fully Paid,Not Verified,P01,G28
+2067,60 months,Fully Paid,Source Verified,P01,G28
+2068,60 months,Fully Paid,Verified,P01,G28
+2069,60 months,Fully Paid,Source Verified,P02,G28
+2070,60 months,Fully Paid,Source Verified,P03,G28
+2071,60 months,Fully Paid,Verified,P03,G28
+2072,60 months,Fully Paid,Not Verified,P05,G28
+2073,60 months,Fully Paid,Source Verified,P05,G28
+2074,60 months,Fully Paid,Verified,P05,G28
+2075,60 months,Fully Paid,Source Verified,P06,G28
+2076,60 months,Fully Paid,Verified,P06,G28
+2077,60 months,Fully Paid,Source Verified,P09,G28
+2078,60 months,Fully Paid,Not Verified,P10,G28
+2079,60 months,Fully Paid,Source Verified,P10,G28
+2080,60 months,Fully Paid,Verified,P10,G28
+2081,60 months,Fully Paid,Source Verified,P11,G28
+2082,60 months,Fully Paid,Source Verified,P12,G28
+2083,60 months,Fully Paid,Not Verified,P01,G23
+2084,60 months,Fully Paid,Source Verified,P01,G23
+2085,60 months,Fully Paid,Verified,P01,G23
+2086,60 months,Fully Paid,Verified,P12,G28
+2087,60 months,Fully Paid,Source Verified,P14,G28
+2088,36 months,Charged Off,Verified,P03,G29
+2089,36 months,Charged Off,Not Verified,P05,G29
+2090,36 months,Charged Off,Not Verified,P12,G29
+2091,36 months,Fully Paid,Not Verified,P01,G29
+2092,36 months,Fully Paid,Verified,P01,G29
+2093,36 months,Fully Paid,Not Verified,P03,G29
+2094,36 months,Fully Paid,Not Verified,P05,G29
+2095,36 months,Fully Paid,Verified,P05,G29
+2096,36 months,Fully Paid,Verified,P07,G29
+2097,36 months,Fully Paid,Not Verified,P09,G29
+2098,36 months,Fully Paid,Not Verified,P10,G29
+2099,36 months,Fully Paid,Source Verified,P10,G29
+2100,36 months,Fully Paid,Verified,P10,G29
+2101,36 months,Fully Paid,Not Verified,P12,G29
+2102,36 months,Fully Paid,Source Verified,P12,G29
+2103,60 months,Charged Off,Not Verified,P01,G29
+2104,60 months,Charged Off,Source Verified,P01,G29
+2105,60 months,Charged Off,Verified,P01,G29
+2106,60 months,Charged Off,Source Verified,P03,G29
+2107,60 months,Charged Off,Verified,P05,G29
+2108,60 months,Charged Off,Source Verified,P06,G29
+2109,60 months,Charged Off,Not Verified,P10,G29
+2110,60 months,Charged Off,Verified,P10,G29
+2111,60 months,Charged Off,Source Verified,P12,G29
+2112,60 months,Charged Off,Verified,P12,G29
+2113,60 months,Current,Source Verified,P01,G29
+2114,60 months,Current,Verified,P01,G29
+2115,60 months,Current,Verified,P03,G29
+2116,60 months,Current,Verified,P08,G29
+2117,60 months,Current,Verified,P10,G29
+2118,60 months,Current,Source Verified,P12,G29
+2119,60 months,Current,Source Verified,P14,G29
+2120,60 months,Fully Paid,Not Verified,P01,G29
+2121,60 months,Fully Paid,Source Verified,P01,G29
+2122,60 months,Fully Paid,Not Verified,P02,G23
+2123,60 months,Fully Paid,Source Verified,P02,G23
+2124,60 months,Fully Paid,Verified,P02,G23
+2125,60 months,Fully Paid,Not Verified,P03,G23
+2126,60 months,Fully Paid,Source Verified,P03,G23
+2127,60 months,Fully Paid,Verified,P03,G23
+2128,60 months,Fully Paid,Not Verified,P05,G23
+2129,60 months,Fully Paid,Source Verified,P05,G23
+2130,60 months,Fully Paid,Verified,P05,G23
+2131,60 months,Fully Paid,Not Verified,P06,G23
+2132,60 months,Fully Paid,Source Verified,P06,G23
+2133,60 months,Fully Paid,Verified,P06,G23
+2134,60 months,Fully Paid,Not Verified,P07,G23
+2135,60 months,Fully Paid,Source Verified,P07,G23
+2136,60 months,Fully Paid,Verified,P07,G23
+2137,60 months,Fully Paid,Not Verified,P08,G23
+2138,60 months,Fully Paid,Source Verified,P08,G23
+2139,60 months,Fully Paid,Verified,P08,G23
+2140,60 months,Fully Paid,Not Verified,P09,G23
+2141,60 months,Fully Paid,Source Verified,P09,G23
+2142,60 months,Fully Paid,Not Verified,P10,G23
+2143,60 months,Fully Paid,Source Verified,P10,G23
+2144,60 months,Fully Paid,Verified,P10,G23
+2145,60 months,Fully Paid,Verified,P01,G29
+2146,60 months,Fully Paid,Not Verified,P03,G29
+2147,60 months,Fully Paid,Source Verified,P03,G29
+2148,60 months,Fully Paid,Verified,P03,G29
+2149,60 months,Fully Paid,Not Verified,P05,G29
+2150,60 months,Fully Paid,Verified,P05,G29
+2151,60 months,Fully Paid,Source Verified,P07,G29
+2152,60 months,Fully Paid,Verified,P07,G29
+2153,60 months,Fully Paid,Verified,P08,G29
+2154,60 months,Fully Paid,Source Verified,P10,G29
+2155,60 months,Fully Paid,Verified,P10,G29
+2156,60 months,Fully Paid,Source Verified,P12,G29
+2157,60 months,Fully Paid,Verified,P12,G29
+2158,60 months,Fully Paid,Source Verified,P14,G29
+2159,60 months,Fully Paid,Verified,P14,G29
+2160,36 months,Charged Off,Not Verified,P01,G30
+2161,36 months,Charged Off,Source Verified,P01,G30
+2162,36 months,Charged Off,Verified,P01,G30
+2163,36 months,Charged Off,Verified,P03,G30
+2164,36 months,Charged Off,Source Verified,P09,G30
+2165,36 months,Charged Off,Not Verified,P10,G30
+2166,36 months,Charged Off,Not Verified,P12,G30
+2167,36 months,Charged Off,Verified,P12,G30
+2168,36 months,Fully Paid,Not Verified,P01,G30
+2169,36 months,Fully Paid,Source Verified,P01,G30
+2170,36 months,Fully Paid,Verified,P01,G30
+2171,36 months,Fully Paid,Source Verified,P03,G30
+2172,36 months,Fully Paid,Verified,P03,G30
+2173,36 months,Fully Paid,Verified,P05,G30
+2174,36 months,Fully Paid,Source Verified,P06,G30
+2175,36 months,Fully Paid,Verified,P08,G30
+2176,36 months,Fully Paid,Source Verified,P10,G30
+2177,36 months,Fully Paid,Verified,P10,G30
+2178,36 months,Fully Paid,Not Verified,P12,G30
+2179,60 months,Charged Off,Not Verified,P01,G30
+2180,60 months,Charged Off,Source Verified,P01,G30
+2181,60 months,Charged Off,Verified,P01,G30
+2182,60 months,Charged Off,Not Verified,P03,G30
+2183,60 months,Charged Off,Source Verified,P03,G30
+2184,60 months,Charged Off,Verified,P03,G30
+2185,60 months,Charged Off,Source Verified,P05,G30
+2186,60 months,Charged Off,Verified,P05,G30
+2187,60 months,Fully Paid,Verified,P11,G23
+2188,60 months,Fully Paid,Not Verified,P12,G23
+2189,60 months,Fully Paid,Source Verified,P12,G23
+2190,60 months,Fully Paid,Verified,P12,G23
+2191,60 months,Fully Paid,Not Verified,P13,G23
+2192,60 months,Fully Paid,Source Verified,P14,G23
+2193,60 months,Fully Paid,Verified,P14,G23
+2194,36 months,Charged Off,Not Verified,P01,G24
+2195,36 months,Charged Off,Verified,P01,G24
+2196,36 months,Charged Off,Not Verified,P03,G24
+2197,36 months,Charged Off,Not Verified,P04,G24
+2198,36 months,Charged Off,Source Verified,P05,G24
+2199,36 months,Charged Off,Not Verified,P06,G24
+2200,36 months,Charged Off,Source Verified,P09,G24
+2201,36 months,Charged Off,Not Verified,P10,G24
+2202,36 months,Charged Off,Verified,P10,G24
+2203,36 months,Charged Off,Not Verified,P12,G24
+2204,36 months,Charged Off,Verified,P12,G24
+2205,36 months,Charged Off,Verified,P14,G24
+2206,36 months,Fully Paid,Not Verified,P01,G24
+2207,36 months,Fully Paid,Source Verified,P01,G24
+2208,36 months,Fully Paid,Verified,P01,G24
+2209,36 months,Fully Paid,Not Verified,P03,G24
+2210,36 months,Fully Paid,Source Verified,P03,G24
+2211,36 months,Fully Paid,Verified,P03,G24
+2212,36 months,Fully Paid,Not Verified,P05,G24
+2213,36 months,Fully Paid,Verified,P05,G24
+2214,36 months,Fully Paid,Verified,P06,G24
+2215,36 months,Fully Paid,Not Verified,P07,G24
+2216,36 months,Fully Paid,Source Verified,P07,G24
+2217,36 months,Fully Paid,Verified,P07,G24
+2218,36 months,Fully Paid,Source Verified,P09,G24
+2219,60 months,Charged Off,Source Verified,P10,G30
+2220,60 months,Charged Off,Verified,P10,G30
+2221,60 months,Charged Off,Source Verified,P12,G30
+2222,60 months,Charged Off,Verified,P12,G30
+2223,60 months,Current,Not Verified,P01,G30
+2224,60 months,Current,Source Verified,P01,G30
+2225,60 months,Current,Verified,P01,G30
+2226,60 months,Current,Source Verified,P12,G30
+2227,60 months,Fully Paid,Source Verified,P01,G30
+2228,60 months,Fully Paid,Verified,P01,G30
+2229,60 months,Fully Paid,Source Verified,P03,G30
+2230,60 months,Fully Paid,Verified,P03,G30
+2231,60 months,Fully Paid,Source Verified,P05,G30
+2232,60 months,Fully Paid,Verified,P05,G30
+2233,60 months,Fully Paid,Verified,P06,G30
+2234,60 months,Fully Paid,Verified,P07,G30
+2235,60 months,Fully Paid,Verified,P08,G30
+2236,60 months,Fully Paid,Verified,P10,G30
+2237,60 months,Fully Paid,Source Verified,P12,G30
+2238,60 months,Fully Paid,Verified,P12,G30
+2239,60 months,Fully Paid,Verified,P14,G30
+2240,36 months,Charged Off,Verified,P01,G31
+2241,36 months,Charged Off,Not Verified,P12,G31
+2242,36 months,Charged Off,Verified,P12,G31
+2243,36 months,Fully Paid,Not Verified,P01,G31
+2244,36 months,Fully Paid,Source Verified,P01,G31
+2245,36 months,Fully Paid,Verified,P01,G31
+2246,36 months,Fully Paid,Not Verified,P05,G31
+2247,36 months,Fully Paid,Source Verified,P06,G31
+2248,36 months,Fully Paid,Not Verified,P10,G31
+2249,36 months,Fully Paid,Not Verified,P12,G31
+2250,36 months,Fully Paid,Verified,P12,G31
+2251,60 months,Charged Off,Source Verified,P01,G31
+2252,60 months,Charged Off,Verified,P01,G31
+2253,60 months,Charged Off,Not Verified,P03,G31
+2254,60 months,Charged Off,Not Verified,P05,G31
+2255,60 months,Charged Off,Verified,P08,G31
+2256,60 months,Charged Off,Source Verified,P09,G31
+2257,60 months,Charged Off,Source Verified,P10,G31
+2258,60 months,Charged Off,Source Verified,P12,G31
+2259,60 months,Charged Off,Verified,P12,G31
+2260,60 months,Current,Verified,P01,G31
+2261,60 months,Current,Verified,P06,G31
+2262,60 months,Current,Source Verified,P07,G31
+2263,60 months,Current,Verified,P07,G31
+2264,60 months,Current,Verified,P10,G31
+2265,60 months,Current,Source Verified,P14,G31
+2266,60 months,Fully Paid,Not Verified,P01,G31
+2267,60 months,Fully Paid,Source Verified,P01,G31
+2268,36 months,Fully Paid,Verified,P09,G24
+2269,36 months,Fully Paid,Not Verified,P10,G24
+2270,36 months,Fully Paid,Source Verified,P10,G24
+2271,36 months,Fully Paid,Verified,P10,G24
+2272,36 months,Fully Paid,Not Verified,P12,G24
+2273,36 months,Fully Paid,Verified,P12,G24
+2274,36 months,Fully Paid,Source Verified,P14,G24
+2275,36 months,Fully Paid,Verified,P14,G24
+2276,60 months,Charged Off,Not Verified,P01,G24
+2277,60 months,Charged Off,Source Verified,P01,G24
+2278,60 months,Charged Off,Verified,P01,G24
+2279,60 months,Charged Off,Verified,P02,G24
+2280,60 months,Charged Off,Not Verified,P03,G24
+2281,60 months,Charged Off,Source Verified,P03,G24
+2282,60 months,Charged Off,Verified,P03,G24
+2283,60 months,Charged Off,Not Verified,P04,G24
+2284,60 months,Charged Off,Not Verified,P05,G24
+2285,60 months,Charged Off,Source Verified,P05,G24
+2286,60 months,Charged Off,Source Verified,P06,G24
+2287,60 months,Charged Off,Verified,P06,G24
+2288,60 months,Charged Off,Source Verified,P07,G24
+2289,60 months,Charged Off,Verified,P09,G24
+2290,60 months,Charged Off,Not Verified,P10,G24
+2291,60 months,Charged Off,Source Verified,P10,G24
+2292,60 months,Charged Off,Verified,P10,G24
+2293,60 months,Charged Off,Source Verified,P12,G24
+2294,60 months,Charged Off,Verified,P12,G24
+2295,60 months,Fully Paid,Verified,P01,G31
+2296,60 months,Fully Paid,Verified,P02,G31
+2297,60 months,Fully Paid,Source Verified,P03,G31
+2298,60 months,Fully Paid,Verified,P03,G31
+2299,60 months,Fully Paid,Source Verified,P05,G31
+2300,60 months,Fully Paid,Verified,P05,G31
+2301,60 months,Fully Paid,Source Verified,P09,G31
+2302,60 months,Fully Paid,Verified,P09,G31
+2303,60 months,Fully Paid,Verified,P10,G31
+2304,60 months,Fully Paid,Source Verified,P12,G31
+2305,60 months,Fully Paid,Verified,P12,G31
+2306,60 months,Fully Paid,Verified,P14,G31
+2307,36 months,Charged Off,Verified,P01,G32
+2308,36 months,Charged Off,Not Verified,P12,G32
+2309,36 months,Charged Off,Verified,P12,G32
+2310,36 months,Charged Off,Verified,P14,G32
+2311,36 months,Fully Paid,Source Verified,P01,G32
+2312,36 months,Fully Paid,Verified,P01,G32
+2313,36 months,Fully Paid,Not Verified,P03,G32
+2314,36 months,Fully Paid,Not Verified,P12,G32
+2315,36 months,Fully Paid,Verified,P12,G32
+2316,60 months,Charged Off,Not Verified,P01,G32
+2317,60 months,Charged Off,Source Verified,P01,G32
+2318,60 months,Charged Off,Verified,P01,G32
+2319,60 months,Charged Off,Source Verified,P03,G32
+2320,60 months,Charged Off,Source Verified,P05,G32
+2321,60 months,Charged Off,Verified,P06,G32
+2322,60 months,Charged Off,Verified,P07,G32
+2323,60 months,Charged Off,Not Verified,P10,G32
+2324,60 months,Charged Off,Verified,P10,G32
+2325,60 months,Charged Off,Verified,P12,G32
+2326,60 months,Current,Verified,P03,G32
+2327,60 months,Fully Paid,Source Verified,P01,G32
+2328,60 months,Fully Paid,Verified,P01,G32
+2329,60 months,Fully Paid,Source Verified,P03,G32
+2330,60 months,Fully Paid,Verified,P03,G32
+2331,60 months,Fully Paid,Verified,P05,G32
+2332,60 months,Fully Paid,Source Verified,P06,G32
+2333,60 months,Fully Paid,Verified,P07,G32
+2334,60 months,Fully Paid,Not Verified,P10,G32
+2335,60 months,Fully Paid,Verified,P10,G32
+2336,60 months,Fully Paid,Source Verified,P12,G32
+2337,60 months,Fully Paid,Verified,P12,G32
+2338,60 months,Charged Off,Not Verified,P13,G24
+2339,60 months,Charged Off,Source Verified,P13,G24
+2340,60 months,Charged Off,Not Verified,P14,G24
+2341,60 months,Current,Source Verified,P01,G24
+2342,60 months,Current,Verified,P01,G24
+2343,60 months,Current,Verified,P03,G24
+2344,60 months,Current,Not Verified,P05,G24
+2345,60 months,Current,Verified,P05,G24
+2346,60 months,Current,Not Verified,P10,G24
+2347,60 months,Current,Verified,P10,G24
+2348,60 months,Current,Verified,P12,G24
+2349,60 months,Current,Source Verified,P14,G24
+2350,60 months,Fully Paid,Not Verified,P01,G24
+2351,60 months,Fully Paid,Source Verified,P01,G24
+2352,60 months,Fully Paid,Verified,P01,G24
+2353,60 months,Fully Paid,Source Verified,P13,G32
+2354,36 months,Charged Off,Not Verified,P01,G33
+2355,36 months,Charged Off,Verified,P01,G33
+2356,36 months,Charged Off,Not Verified,P12,G33
+2357,60 months,Charged Off,Source Verified,P01,G33
+2358,60 months,Charged Off,Verified,P01,G33
+2359,60 months,Charged Off,Source Verified,P02,G33
+2360,60 months,Charged Off,Source Verified,P08,G33
+2361,60 months,Charged Off,Source Verified,P10,G33
+2362,60 months,Current,Not Verified,P01,G33
+2363,60 months,Current,Source Verified,P01,G33
+2364,60 months,Current,Verified,P01,G33
+2365,60 months,Fully Paid,Source Verified,P01,G33
+2366,60 months,Fully Paid,Verified,P01,G33
+2367,60 months,Fully Paid,Verified,P03,G33
+2368,60 months,Fully Paid,Not Verified,P05,G33
+2369,60 months,Fully Paid,Source Verified,P05,G33
+2370,60 months,Fully Paid,Verified,P05,G33
+2371,60 months,Fully Paid,Verified,P08,G33
+2372,60 months,Fully Paid,Source Verified,P10,G33
+2373,60 months,Fully Paid,Verified,P10,G33
+2374,60 months,Fully Paid,Source Verified,P12,G33
+2375,60 months,Fully Paid,Verified,P12,G33
+2376,60 months,Fully Paid,Verified,P14,G33
+2377,36 months,Charged Off,Not Verified,P06,G34
+2378,36 months,Charged Off,Not Verified,P10,G34
+2379,36 months,Charged Off,Verified,P12,G34
+2380,36 months,Fully Paid,Not Verified,P01,G34
+2381,36 months,Fully Paid,Source Verified,P01,G34
+2382,36 months,Fully Paid,Verified,P01,G34
+2383,36 months,Fully Paid,Verified,P03,G34
+2384,36 months,Fully Paid,Not Verified,P06,G34
+2385,60 months,Charged Off,Verified,P01,G34
+2386,60 months,Charged Off,Verified,P10,G34
+2387,60 months,Charged Off,Not Verified,P11,G34
+2388,60 months,Charged Off,Source Verified,P12,G34
+2389,60 months,Charged Off,Verified,P12,G34
+2390,60 months,Current,Verified,P01,G34
+2391,60 months,Current,Verified,P05,G34
+2392,60 months,Fully Paid,Not Verified,P01,G34
+2393,60 months,Fully Paid,Source Verified,P01,G34
+2394,60 months,Fully Paid,Verified,P01,G34
+2395,60 months,Fully Paid,Source Verified,P03,G34
+2396,60 months,Fully Paid,Verified,P03,G34
+2397,60 months,Fully Paid,Not Verified,P04,G34
+2398,60 months,Fully Paid,Verified,P05,G34
+2399,60 months,Fully Paid,Verified,P09,G34
+2400,60 months,Fully Paid,Verified,P10,G34
+2401,60 months,Fully Paid,Verified,P12,G34
+2402,36 months,Charged Off,Not Verified,P01,G35
+2403,36 months,Charged Off,Source Verified,P01,G35
+2404,36 months,Charged Off,Verified,P11,G35
+2405,36 months,Charged Off,Not Verified,P12,G35
+2406,36 months,Charged Off,Verified,P12,G35
+2407,36 months,Fully Paid,Verified,P01,G35
+2408,36 months,Fully Paid,Not Verified,P12,G35
+2409,60 months,Charged Off,Not Verified,P01,G35
+2410,60 months,Fully Paid,Not Verified,P02,G24
+2411,60 months,Fully Paid,Source Verified,P02,G24
+2412,60 months,Fully Paid,Not Verified,P03,G24
+2413,60 months,Fully Paid,Source Verified,P03,G24
+2414,60 months,Fully Paid,Verified,P03,G24
+2415,60 months,Fully Paid,Not Verified,P05,G24
+2416,60 months,Fully Paid,Source Verified,P05,G24
+2417,60 months,Fully Paid,Verified,P05,G24
+2418,60 months,Fully Paid,Verified,P06,G24
+2419,60 months,Fully Paid,Not Verified,P07,G24
+2420,60 months,Fully Paid,Source Verified,P07,G24
+2421,60 months,Fully Paid,Verified,P07,G24
+2422,60 months,Fully Paid,Source Verified,P08,G24
+2423,60 months,Fully Paid,Verified,P08,G24
+2424,60 months,Fully Paid,Source Verified,P09,G24
+2425,60 months,Fully Paid,Verified,P09,G24
+2426,60 months,Fully Paid,Not Verified,P10,G24
+2427,60 months,Fully Paid,Source Verified,P10,G24
+2428,60 months,Fully Paid,Verified,P10,G24
+2429,60 months,Fully Paid,Not Verified,P12,G24
+2430,60 months,Fully Paid,Source Verified,P12,G24
+2431,60 months,Charged Off,Verified,P01,G35
+2432,60 months,Charged Off,Source Verified,P12,G35
+2433,60 months,Current,Verified,P10,G35
+2434,60 months,Fully Paid,Not Verified,P01,G35
+2435,60 months,Fully Paid,Verified,P01,G35
+2436,60 months,Fully Paid,Verified,P03,G35
+2437,60 months,Fully Paid,Source Verified,P07,G35
+2438,60 months,Fully Paid,Verified,P09,G35
+2439,60 months,Fully Paid,Not Verified,P10,G35
+2440,60 months,Fully Paid,Verified,P10,G35
+2441,60 months,Fully Paid,Verified,P14,G35
+2442,60 months,Fully Paid,Verified,P12,G24
+2443,60 months,Fully Paid,Source Verified,P14,G24
+2444,60 months,Fully Paid,Verified,P14,G24
+2445,36 months,Charged Off,Not Verified,P01,G25
+2446,36 months,Charged Off,Source Verified,P01,G25
+2447,36 months,Charged Off,Verified,P01,G25
+2448,36 months,Charged Off,Verified,P02,G25
+2449,36 months,Charged Off,Not Verified,P04,G25
+2450,36 months,Charged Off,Verified,P07,G25
+2451,36 months,Charged Off,Not Verified,P10,G25
+2452,36 months,Charged Off,Not Verified,P12,G25
+2453,36 months,Charged Off,Verified,P12,G25
+2454,36 months,Fully Paid,Not Verified,P01,G25
+2455,36 months,Fully Paid,Source Verified,P01,G25
+2456,36 months,Fully Paid,Verified,P01,G25
+2457,36 months,Fully Paid,Not Verified,P03,G25
+2458,36 months,Fully Paid,Verified,P03,G25
+2459,36 months,Fully Paid,Not Verified,P04,G25
+2460,36 months,Fully Paid,Verified,P04,G25
+2461,36 months,Fully Paid,Not Verified,P05,G25
+2462,36 months,Fully Paid,Verified,P05,G25
+2463,36 months,Fully Paid,Not Verified,P07,G25
+2464,36 months,Fully Paid,Source Verified,P07,G25
+2465,36 months,Fully Paid,Verified,P08,G25
+2466,36 months,Fully Paid,Not Verified,P09,G25
+2467,36 months,Fully Paid,Not Verified,P10,G25
+2468,36 months,Fully Paid,Source Verified,P10,G25
+2469,36 months,Fully Paid,Verified,P10,G25
+2470,36 months,Fully Paid,Not Verified,P12,G25
+2471,36 months,Fully Paid,Source Verified,P12,G25
+2472,36 months,Fully Paid,Verified,P12,G25
+2473,36 months,Fully Paid,Source Verified,P14,G25
+2474,60 months,Charged Off,Not Verified,P01,G25
+2475,60 months,Charged Off,Source Verified,P01,G25
+2476,60 months,Charged Off,Verified,P01,G25
+2477,60 months,Charged Off,Not Verified,P03,G25
+2478,60 months,Charged Off,Source Verified,P03,G25
+2479,60 months,Charged Off,Verified,P03,G25
+2480,60 months,Charged Off,Not Verified,P05,G25
+2481,60 months,Charged Off,Source Verified,P05,G25
+2482,60 months,Charged Off,Verified,P05,G25
+2483,60 months,Charged Off,Verified,P06,G25
+2484,60 months,Charged Off,Source Verified,P07,G25
+2485,60 months,Charged Off,Source Verified,P08,G25
+2486,60 months,Charged Off,Source Verified,P09,G25
+2487,60 months,Charged Off,Verified,P09,G25
+2488,60 months,Charged Off,Not Verified,P10,G25
+2489,60 months,Charged Off,Source Verified,P10,G25
+2490,60 months,Charged Off,Verified,P10,G25
+2491,60 months,Charged Off,Source Verified,P12,G25
+2492,60 months,Charged Off,Verified,P12,G25
+2493,60 months,Charged Off,Not Verified,P13,G25
+2494,60 months,Charged Off,Verified,P14,G25
+2495,60 months,Current,Source Verified,P01,G25
+2496,60 months,Current,Verified,P01,G25
+2497,60 months,Current,Source Verified,P05,G25
+2498,60 months,Current,Verified,P05,G25
+2499,60 months,Current,Source Verified,P10,G25
+2500,60 months,Current,Verified,P10,G25
+2501,60 months,Current,Source Verified,P12,G25
+2502,60 months,Current,Verified,P12,G25
+2503,60 months,Current,Verified,P13,G25
+2504,60 months,Fully Paid,Not Verified,P01,G25
+2505,60 months,Fully Paid,Source Verified,P01,G25
+2506,60 months,Fully Paid,Verified,P01,G25
+2507,60 months,Fully Paid,Not Verified,P02,G25
+2508,60 months,Fully Paid,Source Verified,P02,G25
+2509,60 months,Fully Paid,Verified,P02,G25
+2510,60 months,Fully Paid,Not Verified,P03,G25
+2511,60 months,Fully Paid,Source Verified,P03,G25
+2512,60 months,Fully Paid,Verified,P03,G25
+2513,36 months,Fully Paid,Source Verified,P01,G18
+2514,36 months,Fully Paid,Verified,P01,G18
+2515,60 months,Fully Paid,Not Verified,P02,G19
+2516,60 months,Fully Paid,Source Verified,P02,G19
+2517,60 months,Fully Paid,Verified,P02,G19
+2518,60 months,Fully Paid,Not Verified,P03,G19
+2519,60 months,Fully Paid,Source Verified,P03,G19
+2520,60 months,Fully Paid,Verified,P03,G19
+2521,60 months,Fully Paid,Not Verified,P05,G19
+2522,60 months,Fully Paid,Source Verified,P05,G19
+2523,60 months,Fully Paid,Verified,P05,G19
+2524,60 months,Fully Paid,Source Verified,P06,G19
+2525,60 months,Fully Paid,Verified,P06,G19
+2526,60 months,Fully Paid,Not Verified,P07,G19
+2527,60 months,Fully Paid,Source Verified,P07,G19
+2528,60 months,Fully Paid,Verified,P07,G19
+2529,60 months,Fully Paid,Source Verified,P08,G19
+2530,60 months,Fully Paid,Verified,P08,G19
+2531,60 months,Fully Paid,Source Verified,P09,G19
+2532,60 months,Fully Paid,Verified,P09,G19
+2533,60 months,Fully Paid,Not Verified,P10,G19
+2534,60 months,Fully Paid,Source Verified,P10,G19
+2535,60 months,Fully Paid,Verified,P10,G19
+2536,60 months,Fully Paid,Source Verified,P11,G19
+2537,60 months,Fully Paid,Not Verified,P12,G19
+2538,60 months,Fully Paid,Source Verified,P12,G19
+2539,60 months,Charged Off,Verified,P01,G22
+2540,60 months,Charged Off,Source Verified,P02,G22
+2541,60 months,Charged Off,Verified,P02,G22
+2542,60 months,Charged Off,Source Verified,P03,G22
+2543,60 months,Charged Off,Verified,P03,G22
+2544,60 months,Charged Off,Not Verified,P05,G22
+2545,60 months,Charged Off,Source Verified,P05,G22
+2546,60 months,Charged Off,Verified,P05,G22
+2547,60 months,Charged Off,Not Verified,P07,G22
+2548,60 months,Charged Off,Source Verified,P07,G22
+2549,60 months,Charged Off,Verified,P07,G22
+2550,60 months,Charged Off,Not Verified,P08,G22
+2551,60 months,Charged Off,Source Verified,P08,G22
+2552,60 months,Charged Off,Verified,P08,G22
+2553,60 months,Charged Off,Source Verified,P09,G22
+2554,60 months,Charged Off,Source Verified,P10,G22
+2555,60 months,Charged Off,Verified,P10,G22
+2556,60 months,Charged Off,Source Verified,P12,G22
+2557,60 months,Charged Off,Verified,P12,G22
+2558,60 months,Charged Off,Source Verified,P13,G22
+2559,60 months,Charged Off,Verified,P13,G22
+2560,60 months,Charged Off,Source Verified,P14,G22
+2561,60 months,Current,Not Verified,P01,G22
+2562,60 months,Current,Source Verified,P01,G22
+2563,60 months,Current,Verified,P01,G22
+2564,60 months,Current,Source Verified,P03,G22
+2565,36 months,Fully Paid,Verified,P03,G16
+2566,36 months,Fully Paid,Not Verified,P04,G16
+2567,36 months,Fully Paid,Source Verified,P04,G16
+2568,36 months,Fully Paid,Not Verified,P05,G16
+2569,36 months,Fully Paid,Source Verified,P05,G16
+2570,36 months,Fully Paid,Verified,P05,G16
+2571,36 months,Fully Paid,Not Verified,P06,G16
+2572,36 months,Fully Paid,Verified,P06,G16
+2573,36 months,Fully Paid,Not Verified,P07,G16
+2574,36 months,Fully Paid,Source Verified,P07,G16
+2575,36 months,Fully Paid,Not Verified,P02,G18
+2576,36 months,Fully Paid,Source Verified,P02,G18
+2577,36 months,Fully Paid,Verified,P02,G18
+2578,36 months,Fully Paid,Not Verified,P03,G18
+2579,36 months,Fully Paid,Source Verified,P03,G18
+2580,36 months,Fully Paid,Verified,P03,G18
+2581,60 months,Fully Paid,Verified,P12,G19
+2582,60 months,Fully Paid,Not Verified,P13,G19
+2583,60 months,Fully Paid,Source Verified,P13,G19
+2584,60 months,Fully Paid,Not Verified,P14,G19
+2585,60 months,Fully Paid,Source Verified,P14,G19
+2586,60 months,Fully Paid,Verified,P14,G19
+2587,36 months,Charged Off,Not Verified,P01,G20
+2588,36 months,Charged Off,Source Verified,P01,G20
+2589,36 months,Charged Off,Verified,P01,G20
+2590,36 months,Charged Off,Verified,P02,G20
+2591,36 months,Charged Off,Not Verified,P03,G20
+2592,36 months,Charged Off,Source Verified,P03,G20
+2593,36 months,Charged Off,Verified,P03,G20
+2594,36 months,Charged Off,Verified,P05,G20
+2595,36 months,Charged Off,Verified,P07,G20
+2596,36 months,Charged Off,Verified,P08,G20
+2597,36 months,Charged Off,Not Verified,P09,G20
+2598,36 months,Charged Off,Source Verified,P09,G20
+2599,36 months,Charged Off,Not Verified,P10,G20
+2600,36 months,Charged Off,Source Verified,P10,G20
+2601,36 months,Charged Off,Verified,P10,G20
+2602,36 months,Charged Off,Not Verified,P12,G20
+2603,36 months,Charged Off,Source Verified,P12,G20
+2604,36 months,Charged Off,Verified,P12,G20
+2605,36 months,Charged Off,Not Verified,P14,G20
+2606,36 months,Fully Paid,Not Verified,P01,G20
+2607,60 months,Current,Verified,P03,G22
+2608,60 months,Current,Source Verified,P05,G22
+2609,60 months,Current,Verified,P05,G22
+2610,60 months,Current,Not Verified,P07,G22
+2611,60 months,Current,Source Verified,P07,G22
+2612,60 months,Current,Verified,P08,G22
+2613,60 months,Current,Not Verified,P10,G22
+2614,60 months,Current,Source Verified,P10,G22
+2615,60 months,Current,Verified,P10,G22
+2616,60 months,Current,Source Verified,P12,G22
+2617,60 months,Current,Verified,P12,G22
+2618,60 months,Current,Source Verified,P14,G22
+2619,60 months,Fully Paid,Not Verified,P01,G22
+2620,60 months,Fully Paid,Source Verified,P01,G22
+2621,60 months,Fully Paid,Verified,P01,G22
+2622,36 months,Fully Paid,Verified,P07,G16
+2623,36 months,Fully Paid,Not Verified,P08,G16
+2624,36 months,Fully Paid,Source Verified,P08,G16
+2625,36 months,Fully Paid,Verified,P08,G16
+2626,36 months,Fully Paid,Not Verified,P09,G16
+2627,36 months,Fully Paid,Source Verified,P09,G16
+2628,36 months,Fully Paid,Verified,P09,G16
+2629,36 months,Fully Paid,Not Verified,P10,G16
+2630,36 months,Fully Paid,Source Verified,P10,G16
+2631,36 months,Fully Paid,Verified,P10,G16
+2632,36 months,Fully Paid,Not Verified,P12,G16
+2633,36 months,Fully Paid,Source Verified,P01,G20
+2634,36 months,Fully Paid,Verified,P01,G20
+2635,36 months,Fully Paid,Verified,P02,G20
+2636,36 months,Fully Paid,Not Verified,P03,G20
+2637,36 months,Fully Paid,Source Verified,P03,G20
+2638,36 months,Fully Paid,Verified,P03,G20
+2639,36 months,Fully Paid,Not Verified,P04,G20
+2640,36 months,Fully Paid,Not Verified,P05,G20
+2641,36 months,Fully Paid,Source Verified,P05,G20
+2642,36 months,Fully Paid,Verified,P05,G20
+2643,36 months,Fully Paid,Not Verified,P06,G20
+2644,36 months,Fully Paid,Verified,P06,G20
+2645,36 months,Fully Paid,Not Verified,P07,G20
+2646,36 months,Fully Paid,Source Verified,P07,G20
+2647,36 months,Fully Paid,Verified,P07,G20
+2648,36 months,Fully Paid,Not Verified,P08,G20
+2649,36 months,Fully Paid,Verified,P08,G20
+2650,36 months,Fully Paid,Not Verified,P09,G20
+2651,36 months,Fully Paid,Source Verified,P09,G20
+2652,36 months,Fully Paid,Verified,P09,G20
+2653,36 months,Fully Paid,Not Verified,P10,G20
+2654,36 months,Fully Paid,Source Verified,P10,G20
+2655,36 months,Fully Paid,Verified,P10,G20
+2656,36 months,Fully Paid,Not Verified,P12,G20
+2657,36 months,Fully Paid,Source Verified,P12,G16
+2658,36 months,Fully Paid,Verified,P12,G16
+2659,36 months,Fully Paid,Not Verified,P13,G16
+2660,36 months,Fully Paid,Source Verified,P13,G16
+2661,36 months,Fully Paid,Verified,P13,G16
+2662,36 months,Fully Paid,Not Verified,P14,G16
+2663,36 months,Fully Paid,Source Verified,P14,G16
+2664,36 months,Fully Paid,Verified,P14,G16
+2665,60 months,Charged Off,Verified,P01,G16
+2666,60 months,Charged Off,Verified,P07,G16
+2667,60 months,Charged Off,Verified,P12,G16
+2668,60 months,Fully Paid,Not Verified,P01,G16
+2669,60 months,Fully Paid,Source Verified,P01,G16
+2670,60 months,Fully Paid,Verified,P01,G16
+2671,60 months,Fully Paid,Source Verified,P05,G16
+2672,60 months,Fully Paid,Source Verified,P06,G16
+2673,60 months,Fully Paid,Verified,P06,G16
+2674,36 months,Charged Off,Not Verified,P01,G17
+2675,36 months,Charged Off,Source Verified,P01,G17
+2676,36 months,Charged Off,Verified,P01,G17
+2677,36 months,Fully Paid,Not Verified,P04,G18
+2678,36 months,Fully Paid,Source Verified,P04,G18
+2679,36 months,Fully Paid,Not Verified,P05,G18
+2680,36 months,Fully Paid,Source Verified,P05,G18
+2681,36 months,Fully Paid,Verified,P05,G18
+2682,36 months,Fully Paid,Source Verified,P06,G18
+2683,36 months,Fully Paid,Verified,P06,G18
+2684,36 months,Fully Paid,Not Verified,P07,G18
+2685,36 months,Fully Paid,Source Verified,P07,G18
+2686,36 months,Fully Paid,Verified,P07,G18
+2687,36 months,Fully Paid,Not Verified,P08,G18
+2688,36 months,Fully Paid,Source Verified,P08,G18
+2689,36 months,Fully Paid,Verified,P08,G18
+2690,36 months,Fully Paid,Not Verified,P09,G18
+2691,36 months,Fully Paid,Source Verified,P09,G18
+2692,36 months,Fully Paid,Verified,P09,G18
+2693,36 months,Fully Paid,Not Verified,P10,G18
+2694,36 months,Fully Paid,Source Verified,P10,G18
+2695,36 months,Fully Paid,Verified,P10,G18
+2696,36 months,Fully Paid,Not Verified,P11,G18
+2697,36 months,Fully Paid,Source Verified,P11,G18
+2698,36 months,Fully Paid,Verified,P11,G18
+2699,36 months,Fully Paid,Not Verified,P12,G18
+2700,36 months,Fully Paid,Source Verified,P12,G20
+2701,36 months,Fully Paid,Verified,P12,G20
+2702,36 months,Fully Paid,Not Verified,P13,G20
+2703,36 months,Fully Paid,Source Verified,P13,G20
+2704,36 months,Fully Paid,Not Verified,P14,G20
+2705,36 months,Fully Paid,Source Verified,P14,G20
+2706,36 months,Fully Paid,Verified,P14,G20
+2707,60 months,Charged Off,Not Verified,P01,G20
+2708,60 months,Charged Off,Source Verified,P01,G20
+2709,60 months,Charged Off,Verified,P01,G20
+2710,36 months,Fully Paid,Source Verified,P01,G15
+2711,36 months,Charged Off,Not Verified,P02,G17
+2712,36 months,Charged Off,Source Verified,P02,G17
+2713,36 months,Charged Off,Not Verified,P03,G17
+2714,36 months,Charged Off,Source Verified,P03,G17
+2715,36 months,Charged Off,Verified,P03,G17
+2716,36 months,Charged Off,Not Verified,P04,G17
+2717,36 months,Charged Off,Not Verified,P05,G17
+2718,36 months,Charged Off,Source Verified,P05,G17
+2719,36 months,Charged Off,Verified,P05,G17
+2720,36 months,Charged Off,Not Verified,P06,G17
+2721,36 months,Charged Off,Not Verified,P07,G17
+2722,36 months,Charged Off,Source Verified,P07,G17
+2723,36 months,Charged Off,Not Verified,P08,G17
+2724,36 months,Charged Off,Not Verified,P09,G17
+2725,36 months,Charged Off,Not Verified,P10,G17
+2726,36 months,Charged Off,Source Verified,P10,G17
+2727,36 months,Charged Off,Verified,P10,G17
+2728,36 months,Charged Off,Not Verified,P12,G17
+2729,36 months,Charged Off,Source Verified,P12,G17
+2730,36 months,Charged Off,Verified,P12,G17
+2731,36 months,Charged Off,Source Verified,P13,G17
+2732,36 months,Charged Off,Not Verified,P14,G17
+2733,36 months,Charged Off,Source Verified,P14,G17
+2734,36 months,Fully Paid,Not Verified,P01,G17
+2735,36 months,Fully Paid,Source Verified,P12,G18
+2736,36 months,Fully Paid,Verified,P12,G18
+2737,36 months,Fully Paid,Not Verified,P13,G18
+2738,36 months,Fully Paid,Verified,P13,G18
+2739,36 months,Fully Paid,Not Verified,P14,G18
+2740,36 months,Fully Paid,Source Verified,P14,G18
+2741,36 months,Fully Paid,Verified,P14,G18
+2742,60 months,Charged Off,Not Verified,P01,G18
+2743,60 months,Charged Off,Source Verified,P01,G18
+2744,60 months,Charged Off,Verified,P01,G18
+2745,60 months,Charged Off,Not Verified,P02,G18
+2746,60 months,Charged Off,Source Verified,P02,G18
+2747,60 months,Charged Off,Verified,P02,G18
+2748,60 months,Charged Off,Not Verified,P03,G18
+2749,60 months,Charged Off,Source Verified,P03,G18
+2750,60 months,Charged Off,Not Verified,P02,G20
+2751,60 months,Charged Off,Source Verified,P02,G20
+2752,60 months,Charged Off,Not Verified,P03,G20
+2753,60 months,Charged Off,Source Verified,P03,G20
+2754,60 months,Charged Off,Verified,P03,G20
+2755,60 months,Charged Off,Source Verified,P05,G20
+2756,60 months,Charged Off,Verified,P05,G20
+2757,60 months,Charged Off,Not Verified,P07,G20
+2758,60 months,Charged Off,Source Verified,P07,G20
+2759,60 months,Charged Off,Verified,P07,G20
+2760,60 months,Charged Off,Not Verified,P08,G20
+2761,60 months,Charged Off,Source Verified,P08,G20
+2762,60 months,Charged Off,Source Verified,P09,G20
+2763,60 months,Charged Off,Not Verified,P10,G20
+2764,60 months,Charged Off,Source Verified,P10,G20
+2765,60 months,Charged Off,Verified,P10,G20
+2766,60 months,Charged Off,Not Verified,P12,G20
+2767,60 months,Charged Off,Source Verified,P12,G20
+2768,60 months,Charged Off,Verified,P12,G20
+2769,60 months,Charged Off,Verified,P14,G20
+2770,60 months,Current,Source Verified,P01,G20
+2771,60 months,Current,Verified,P01,G20
+2772,60 months,Current,Verified,P03,G20
+2773,60 months,Current,Source Verified,P05,G20
+2774,60 months,Current,Verified,P05,G20
+2775,60 months,Current,Source Verified,P06,G20
+2776,60 months,Current,Verified,P09,G20
+2777,60 months,Current,Not Verified,P10,G20
+2778,60 months,Current,Source Verified,P10,G20
+2779,60 months,Current,Verified,P10,G20
+2780,60 months,Current,Not Verified,P12,G20
+2781,60 months,Current,Not Verified,P14,G20
+2782,60 months,Current,Verified,P14,G20
+2783,60 months,Fully Paid,Not Verified,P01,G20
+2784,36 months,Fully Paid,Verified,P01,G15
+2785,60 months,Charged Off,Verified,P03,G18
+2786,60 months,Charged Off,Source Verified,P04,G18
+2787,60 months,Charged Off,Not Verified,P05,G18
+2788,60 months,Charged Off,Source Verified,P05,G18
+2789,60 months,Charged Off,Verified,P05,G18
+2790,60 months,Charged Off,Not Verified,P06,G18
+2791,60 months,Charged Off,Source Verified,P06,G18
+2792,60 months,Charged Off,Verified,P06,G18
+2793,60 months,Charged Off,Source Verified,P07,G18
+2794,60 months,Charged Off,Verified,P07,G18
+2795,60 months,Charged Off,Verified,P08,G18
+2796,60 months,Charged Off,Source Verified,P09,G18
+2797,60 months,Charged Off,Verified,P09,G18
+2798,60 months,Charged Off,Not Verified,P10,G18
+2799,60 months,Charged Off,Source Verified,P10,G18
+2800,60 months,Charged Off,Verified,P10,G18
+2801,60 months,Charged Off,Not Verified,P12,G18
+2802,60 months,Charged Off,Source Verified,P12,G18
+2803,60 months,Charged Off,Verified,P12,G18
+2804,60 months,Charged Off,Not Verified,P14,G18
+2805,60 months,Charged Off,Source Verified,P14,G18
+2806,60 months,Charged Off,Verified,P14,G18
+2807,60 months,Current,Not Verified,P01,G18
+2808,60 months,Current,Source Verified,P01,G18
+2809,60 months,Current,Verified,P01,G18
+2810,60 months,Current,Not Verified,P02,G18
+2811,60 months,Current,Not Verified,P03,G18
+2812,60 months,Current,Source Verified,P03,G18
+2813,60 months,Current,Verified,P03,G18
+2814,60 months,Current,Source Verified,P07,G18
+2815,60 months,Current,Verified,P08,G18
+2816,60 months,Current,Not Verified,P10,G18
+2817,60 months,Current,Source Verified,P10,G18
+2818,60 months,Current,Verified,P10,G18
+2819,60 months,Current,Not Verified,P12,G18
+2820,60 months,Current,Source Verified,P12,G18
+2821,60 months,Current,Source Verified,P14,G18
+2822,60 months,Fully Paid,Not Verified,P01,G18
+2823,60 months,Fully Paid,Source Verified,P01,G20
+2824,60 months,Fully Paid,Verified,P01,G20
+2825,36 months,Fully Paid,Not Verified,P02,G15
+2826,36 months,Fully Paid,Source Verified,P02,G15
+2827,36 months,Fully Paid,Verified,P02,G15
+2828,36 months,Fully Paid,Not Verified,P03,G15
+2829,36 months,Fully Paid,Source Verified,P03,G15
+2830,36 months,Fully Paid,Verified,P03,G15
+2831,36 months,Fully Paid,Source Verified,P01,G17
+2832,60 months,Fully Paid,Source Verified,P01,G18
+2833,60 months,Fully Paid,Verified,P01,G18
+2834,60 months,Fully Paid,Not Verified,P02,G20
+2835,60 months,Fully Paid,Source Verified,P02,G20
+2836,60 months,Fully Paid,Verified,P02,G20
+2837,60 months,Fully Paid,Not Verified,P03,G20
+2838,60 months,Fully Paid,Source Verified,P03,G20
+2839,60 months,Fully Paid,Verified,P03,G20
+2840,60 months,Fully Paid,Not Verified,P05,G20
+2841,60 months,Fully Paid,Source Verified,P05,G20
+2842,60 months,Fully Paid,Verified,P05,G20
+2843,36 months,Fully Paid,Not Verified,P04,G15
+2844,36 months,Fully Paid,Source Verified,P04,G15
+2845,36 months,Fully Paid,Verified,P04,G15
+2846,36 months,Fully Paid,Not Verified,P05,G15
+2847,36 months,Fully Paid,Source Verified,P05,G15
+2848,36 months,Fully Paid,Verified,P05,G15
+2849,36 months,Fully Paid,Not Verified,P06,G15
+2850,36 months,Fully Paid,Source Verified,P06,G15
+2851,36 months,Fully Paid,Verified,P06,G15
+2852,36 months,Fully Paid,Not Verified,P07,G15
+2853,36 months,Fully Paid,Source Verified,P07,G15
+2854,36 months,Fully Paid,Verified,P07,G15
+2855,36 months,Fully Paid,Not Verified,P08,G15
+2856,36 months,Fully Paid,Source Verified,P08,G15
+2857,36 months,Fully Paid,Verified,P08,G15
+2858,36 months,Fully Paid,Not Verified,P09,G15
+2859,36 months,Fully Paid,Verified,P01,G17
+2860,60 months,Fully Paid,Not Verified,P02,G18
+2861,60 months,Fully Paid,Source Verified,P02,G18
+2862,60 months,Fully Paid,Not Verified,P03,G18
+2863,60 months,Fully Paid,Source Verified,P03,G18
+2864,60 months,Fully Paid,Verified,P03,G18
+2865,60 months,Fully Paid,Not Verified,P06,G20
+2866,60 months,Fully Paid,Source Verified,P06,G20
+2867,60 months,Fully Paid,Verified,P06,G20
+2868,60 months,Fully Paid,Not Verified,P07,G20
+2869,60 months,Fully Paid,Source Verified,P07,G20
+2870,60 months,Fully Paid,Verified,P07,G20
+2871,60 months,Fully Paid,Not Verified,P08,G20
+2872,60 months,Fully Paid,Source Verified,P08,G20
+2873,60 months,Fully Paid,Verified,P08,G20
+2874,60 months,Fully Paid,Source Verified,P09,G20
+2875,60 months,Fully Paid,Not Verified,P10,G20
+2876,60 months,Fully Paid,Source Verified,P10,G20
+2877,60 months,Fully Paid,Verified,P10,G20
+2878,60 months,Fully Paid,Verified,P11,G20
+2879,60 months,Fully Paid,Verified,P12,G20
+2880,60 months,Fully Paid,Verified,P13,G20
+2881,60 months,Fully Paid,Not Verified,P14,G20
+2882,60 months,Fully Paid,Source Verified,P14,G20
+2883,60 months,Fully Paid,Verified,P14,G20
+2884,36 months,Charged Off,Not Verified,P01,G21
+2885,36 months,Charged Off,Source Verified,P01,G21
+2886,36 months,Charged Off,Verified,P01,G21
+2887,36 months,Charged Off,Not Verified,P03,G21
+2888,36 months,Charged Off,Source Verified,P03,G21
+2889,36 months,Charged Off,Not Verified,P04,G21
+2890,36 months,Charged Off,Source Verified,P04,G21
+2891,36 months,Charged Off,Not Verified,P05,G21
+2892,36 months,Charged Off,Verified,P05,G21
+2893,36 months,Charged Off,Not Verified,P06,G21
+2894,36 months,Charged Off,Source Verified,P06,G21
+2895,36 months,Charged Off,Source Verified,P07,G21
+2896,36 months,Charged Off,Verified,P07,G21
+2897,36 months,Charged Off,Source Verified,P08,G21
+2898,36 months,Charged Off,Source Verified,P09,G21
+2899,36 months,Charged Off,Not Verified,P10,G21
+2900,36 months,Charged Off,Source Verified,P10,G21
+2901,36 months,Charged Off,Verified,P10,G21
+2902,36 months,Charged Off,Not Verified,P12,G21
+2903,36 months,Fully Paid,Source Verified,P09,G15
+2904,36 months,Fully Paid,Not Verified,P10,G15
+2905,36 months,Fully Paid,Source Verified,P10,G15
+2906,36 months,Fully Paid,Verified,P10,G15
+2907,36 months,Fully Paid,Source Verified,P11,G15
+2908,36 months,Fully Paid,Not Verified,P12,G15
+2909,36 months,Fully Paid,Source Verified,P12,G15
+2910,36 months,Fully Paid,Verified,P12,G15
+2911,36 months,Fully Paid,Not Verified,P13,G15
+2912,36 months,Fully Paid,Source Verified,P13,G15
+2913,36 months,Fully Paid,Verified,P13,G15
+2914,36 months,Fully Paid,Not Verified,P14,G15
+2915,36 months,Fully Paid,Not Verified,P02,G17
+2916,36 months,Fully Paid,Source Verified,P02,G17
+2917,36 months,Fully Paid,Verified,P02,G17
+2918,36 months,Fully Paid,Not Verified,P03,G17
+2919,36 months,Fully Paid,Source Verified,P03,G17
+2920,36 months,Fully Paid,Verified,P03,G17
+2921,36 months,Fully Paid,Not Verified,P04,G17
+2922,36 months,Fully Paid,Source Verified,P04,G17
+2923,36 months,Fully Paid,Not Verified,P05,G17
+2924,36 months,Fully Paid,Source Verified,P05,G17
+2925,60 months,Fully Paid,Source Verified,P04,G18
+2926,60 months,Fully Paid,Not Verified,P05,G18
+2927,60 months,Fully Paid,Source Verified,P05,G18
+2928,60 months,Fully Paid,Verified,P05,G18
+2929,60 months,Fully Paid,Source Verified,P06,G18
+2930,60 months,Fully Paid,Verified,P06,G18
+2931,60 months,Fully Paid,Not Verified,P07,G18
+2932,60 months,Fully Paid,Source Verified,P07,G18
+2933,60 months,Fully Paid,Verified,P07,G18
+2934,60 months,Fully Paid,Not Verified,P08,G18
+2935,60 months,Fully Paid,Source Verified,P08,G18
+2936,60 months,Fully Paid,Verified,P08,G18
+2937,60 months,Fully Paid,Not Verified,P09,G18
+2938,60 months,Fully Paid,Source Verified,P09,G18
+2939,60 months,Fully Paid,Verified,P09,G18
+2940,60 months,Fully Paid,Not Verified,P10,G18
+2941,60 months,Fully Paid,Source Verified,P10,G18
+2942,60 months,Fully Paid,Verified,P10,G18
+2943,60 months,Fully Paid,Source Verified,P11,G18
+2944,60 months,Fully Paid,Not Verified,P12,G18
+2945,60 months,Fully Paid,Source Verified,P12,G18
+2946,60 months,Fully Paid,Verified,P12,G18
+2947,60 months,Fully Paid,Not Verified,P13,G18
+2948,60 months,Fully Paid,Source Verified,P13,G18
+2949,60 months,Fully Paid,Not Verified,P14,G18
+2950,60 months,Fully Paid,Source Verified,P14,G18
+2951,60 months,Fully Paid,Verified,P14,G18
+2952,36 months,Charged Off,Not Verified,P01,G19
+2953,36 months,Charged Off,Source Verified,P12,G21
+2954,36 months,Charged Off,Verified,P12,G21
+2955,36 months,Charged Off,Not Verified,P14,G21
+2956,36 months,Fully Paid,Not Verified,P01,G21
+2957,36 months,Fully Paid,Source Verified,P01,G21
+2958,36 months,Fully Paid,Verified,P01,G21
+2959,36 months,Fully Paid,Source Verified,P14,G15
+2960,36 months,Fully Paid,Verified,P14,G15
+2961,60 months,Charged Off,Not Verified,P01,G15
+2962,60 months,Charged Off,Source Verified,P01,G15
+2963,60 months,Charged Off,Verified,P01,G15
+2964,60 months,Charged Off,Source Verified,P02,G15
+2965,60 months,Charged Off,Verified,P02,G15
+2966,60 months,Charged Off,Not Verified,P03,G15
+2967,60 months,Charged Off,Source Verified,P03,G15
+2968,60 months,Charged Off,Verified,P03,G15
+2969,60 months,Charged Off,Source Verified,P05,G15
+2970,60 months,Charged Off,Verified,P06,G15
+2971,60 months,Charged Off,Verified,P07,G15
+2972,60 months,Charged Off,Not Verified,P08,G15
+2973,60 months,Charged Off,Verified,P08,G15
+2974,60 months,Charged Off,Not Verified,P10,G15
+2975,60 months,Charged Off,Source Verified,P10,G15
+2976,60 months,Charged Off,Verified,P10,G15
+2977,60 months,Charged Off,Not Verified,P12,G15
+2978,60 months,Charged Off,Verified,P12,G15
+2979,60 months,Current,Not Verified,P01,G15
+2980,60 months,Current,Source Verified,P01,G15
+2981,60 months,Current,Verified,P01,G15
+2982,60 months,Current,Not Verified,P02,G15
+2983,60 months,Current,Verified,P02,G15
+2984,60 months,Current,Not Verified,P03,G15
+2985,60 months,Current,Verified,P03,G15
+2986,60 months,Current,Verified,P05,G15
+2987,60 months,Current,Source Verified,P06,G15
+2988,60 months,Current,Not Verified,P10,G15
+2989,60 months,Current,Verified,P12,G15
+2990,60 months,Current,Not Verified,P14,G15
+2991,60 months,Fully Paid,Not Verified,P01,G15
+2992,36 months,Fully Paid,Verified,P05,G17
+2993,36 months,Fully Paid,Not Verified,P06,G17
+2994,36 months,Fully Paid,Source Verified,P06,G17
+2995,36 months,Fully Paid,Verified,P06,G17
+2996,36 months,Fully Paid,Not Verified,P07,G17
+2997,36 months,Fully Paid,Source Verified,P07,G17
+2998,36 months,Fully Paid,Verified,P07,G17
+2999,36 months,Fully Paid,Not Verified,P08,G17
+3000,36 months,Fully Paid,Source Verified,P08,G17
+3001,36 months,Fully Paid,Verified,P08,G17
+3002,36 months,Fully Paid,Not Verified,P09,G17
+3003,36 months,Fully Paid,Source Verified,P09,G17
+3004,36 months,Fully Paid,Verified,P09,G17
+3005,36 months,Fully Paid,Not Verified,P10,G17
+3006,36 months,Fully Paid,Source Verified,P10,G17
+3007,36 months,Fully Paid,Verified,P10,G17
+3008,36 months,Charged Off,Source Verified,P01,G19
+3009,36 months,Charged Off,Verified,P01,G19
+3010,36 months,Charged Off,Not Verified,P02,G19
+3011,36 months,Charged Off,Not Verified,P03,G19
+3012,36 months,Charged Off,Verified,P03,G19
+3013,36 months,Charged Off,Not Verified,P05,G19
+3014,36 months,Charged Off,Source Verified,P05,G19
+3015,36 months,Charged Off,Verified,P05,G19
+3016,36 months,Charged Off,Not Verified,P06,G19
+3017,36 months,Charged Off,Not Verified,P07,G19
+3018,36 months,Charged Off,Source Verified,P07,G19
+3019,36 months,Charged Off,Verified,P07,G19
+3020,36 months,Charged Off,Not Verified,P08,G19
+3021,36 months,Charged Off,Source Verified,P08,G19
+3022,36 months,Charged Off,Source Verified,P09,G19
+3023,36 months,Charged Off,Not Verified,P10,G19
+3024,36 months,Charged Off,Source Verified,P10,G19
+3025,36 months,Charged Off,Verified,P10,G19
+3026,36 months,Charged Off,Not Verified,P12,G19
+3027,36 months,Charged Off,Verified,P12,G19
+3028,36 months,Charged Off,Not Verified,P14,G19
+3029,36 months,Fully Paid,Not Verified,P01,G19
+3030,36 months,Fully Paid,Not Verified,P02,G21
+3031,36 months,Fully Paid,Source Verified,P02,G21
+3032,36 months,Fully Paid,Verified,P02,G21
+3033,36 months,Fully Paid,Not Verified,P03,G21
+3034,36 months,Fully Paid,Source Verified,P03,G21
+3035,36 months,Fully Paid,Verified,P03,G21
+3036,36 months,Fully Paid,Not Verified,P04,G21
+3037,36 months,Fully Paid,Not Verified,P05,G21
+3038,36 months,Fully Paid,Source Verified,P05,G21
+3039,36 months,Fully Paid,Verified,P05,G21
+3040,36 months,Fully Paid,Not Verified,P07,G21
+3041,36 months,Fully Paid,Source Verified,P07,G21
+3042,36 months,Fully Paid,Not Verified,P08,G21
+3043,36 months,Fully Paid,Verified,P08,G21
+3044,36 months,Fully Paid,Source Verified,P09,G21
+3045,36 months,Fully Paid,Not Verified,P10,G21
+3046,36 months,Fully Paid,Source Verified,P10,G21
+3047,36 months,Fully Paid,Verified,P10,G21
+3048,36 months,Fully Paid,Not Verified,P12,G21
+3049,36 months,Fully Paid,Source Verified,P12,G21
+3050,36 months,Fully Paid,Verified,P12,G21
+3051,36 months,Fully Paid,Not Verified,P13,G21
+3052,36 months,Fully Paid,Not Verified,P14,G21
+3053,36 months,Fully Paid,Verified,P14,G21
+3054,60 months,Charged Off,Not Verified,P01,G21
+3055,60 months,Fully Paid,Source Verified,P01,G15
+3056,60 months,Fully Paid,Verified,P01,G15
+3057,60 months,Fully Paid,Not Verified,P02,G15
+3058,60 months,Fully Paid,Source Verified,P02,G15
+3059,60 months,Fully Paid,Verified,P02,G15
+3060,60 months,Fully Paid,Not Verified,P03,G15
+3061,36 months,Fully Paid,Not Verified,P12,G17
+3062,36 months,Fully Paid,Source Verified,P12,G17
+3063,36 months,Fully Paid,Verified,P12,G17
+3064,36 months,Fully Paid,Not Verified,P13,G17
+3065,36 months,Fully Paid,Source Verified,P13,G17
+3066,36 months,Fully Paid,Verified,P13,G17
+3067,36 months,Fully Paid,Not Verified,P14,G17
+3068,36 months,Fully Paid,Source Verified,P14,G17
+3069,36 months,Fully Paid,Verified,P14,G17
+3070,60 months,Charged Off,Not Verified,P01,G17
+3071,60 months,Charged Off,Source Verified,P01,G17
+3072,60 months,Charged Off,Verified,P01,G17
+3073,36 months,Fully Paid,Source Verified,P01,G19
+3074,36 months,Fully Paid,Verified,P01,G19
+3075,60 months,Charged Off,Source Verified,P01,G21
+3076,60 months,Charged Off,Verified,P01,G21
+3077,60 months,Charged Off,Source Verified,P02,G21
+3078,60 months,Charged Off,Not Verified,P03,G21
+3079,60 months,Charged Off,Source Verified,P03,G21
+3080,60 months,Charged Off,Verified,P03,G21
+3081,60 months,Charged Off,Not Verified,P05,G21
+3082,60 months,Charged Off,Source Verified,P05,G21
+3083,60 months,Charged Off,Verified,P05,G21
+3084,60 months,Charged Off,Not Verified,P06,G21
+3085,60 months,Charged Off,Verified,P06,G21
+3086,60 months,Charged Off,Not Verified,P07,G21
+3087,60 months,Charged Off,Source Verified,P07,G21
+3088,60 months,Charged Off,Verified,P07,G21
+3089,60 months,Charged Off,Not Verified,P10,G21
+3090,60 months,Charged Off,Source Verified,P10,G21
+3091,60 months,Fully Paid,Source Verified,P03,G15
+3092,60 months,Fully Paid,Verified,P03,G15
+3093,60 months,Fully Paid,Not Verified,P05,G15
+3094,60 months,Fully Paid,Source Verified,P05,G15
+3095,60 months,Fully Paid,Verified,P05,G15
+3096,60 months,Fully Paid,Verified,P06,G15
+3097,60 months,Fully Paid,Not Verified,P07,G15
+3098,60 months,Fully Paid,Source Verified,P07,G15
+3099,60 months,Fully Paid,Verified,P07,G15
+3100,60 months,Fully Paid,Source Verified,P08,G15
+3101,60 months,Fully Paid,Verified,P08,G15
+3102,60 months,Fully Paid,Not Verified,P10,G15
+3103,60 months,Fully Paid,Source Verified,P10,G15
+3104,60 months,Fully Paid,Verified,P10,G15
+3105,60 months,Fully Paid,Verified,P11,G15
+3106,60 months,Fully Paid,Not Verified,P12,G15
+3107,60 months,Fully Paid,Source Verified,P12,G15
+3108,60 months,Fully Paid,Verified,P12,G15
+3109,60 months,Fully Paid,Source Verified,P13,G15
+3110,60 months,Fully Paid,Not Verified,P14,G15
+3111,60 months,Fully Paid,Verified,P14,G15
+3112,36 months,Charged Off,Not Verified,P01,G16
+3113,60 months,Charged Off,Source Verified,P02,G17
+3114,60 months,Charged Off,Verified,P02,G17
+3115,60 months,Charged Off,Not Verified,P03,G17
+3116,60 months,Charged Off,Source Verified,P03,G17
+3117,60 months,Charged Off,Verified,P03,G17
+3118,60 months,Charged Off,Not Verified,P05,G17
+3119,60 months,Charged Off,Source Verified,P05,G17
+3120,60 months,Charged Off,Verified,P05,G17
+3121,60 months,Charged Off,Verified,P06,G17
+3122,60 months,Charged Off,Not Verified,P07,G17
+3123,60 months,Charged Off,Source Verified,P07,G17
+3124,60 months,Charged Off,Verified,P07,G17
+3125,60 months,Charged Off,Not Verified,P08,G17
+3126,60 months,Charged Off,Source Verified,P08,G17
+3127,60 months,Charged Off,Source Verified,P09,G17
+3128,60 months,Charged Off,Not Verified,P10,G17
+3129,60 months,Charged Off,Source Verified,P10,G17
+3130,60 months,Charged Off,Verified,P10,G17
+3131,60 months,Charged Off,Not Verified,P12,G17
+3132,60 months,Charged Off,Source Verified,P12,G17
+3133,60 months,Charged Off,Verified,P12,G17
+3134,60 months,Charged Off,Source Verified,P14,G17
+3135,60 months,Current,Not Verified,P01,G17
+3136,60 months,Current,Source Verified,P01,G17
+3137,60 months,Current,Verified,P01,G17
+3138,60 months,Current,Source Verified,P02,G17
+3139,60 months,Current,Not Verified,P03,G17
+3140,60 months,Current,Source Verified,P03,G17
+3141,60 months,Current,Verified,P03,G17
+3142,60 months,Current,Source Verified,P05,G17
+3143,60 months,Current,Verified,P05,G17
+3144,60 months,Current,Not Verified,P07,G17
+3145,60 months,Current,Verified,P07,G17
+3146,60 months,Current,Source Verified,P09,G17
+3147,60 months,Current,Not Verified,P10,G17
+3148,60 months,Current,Source Verified,P10,G17
+3149,60 months,Current,Verified,P10,G17
+3150,60 months,Current,Source Verified,P12,G17
+3151,36 months,Fully Paid,Not Verified,P02,G19
+3152,36 months,Fully Paid,Source Verified,P02,G19
+3153,36 months,Fully Paid,Not Verified,P03,G19
+3154,36 months,Fully Paid,Source Verified,P03,G19
+3155,36 months,Fully Paid,Verified,P03,G19
+3156,36 months,Fully Paid,Not Verified,P04,G19
+3157,36 months,Fully Paid,Verified,P04,G19
+3158,36 months,Fully Paid,Not Verified,P05,G19
+3159,60 months,Charged Off,Verified,P10,G21
+3160,60 months,Charged Off,Source Verified,P12,G21
+3161,60 months,Charged Off,Verified,P12,G21
+3162,60 months,Charged Off,Verified,P13,G21
+3163,60 months,Charged Off,Source Verified,P14,G21
+3164,60 months,Charged Off,Verified,P14,G21
+3165,60 months,Current,Not Verified,P01,G21
+3166,60 months,Current,Source Verified,P01,G21
+3167,60 months,Current,Verified,P01,G21
+3168,60 months,Current,Not Verified,P02,G21
+3169,60 months,Current,Source Verified,P03,G21
+3170,60 months,Current,Verified,P03,G21
+3171,60 months,Current,Source Verified,P05,G21
+3172,60 months,Current,Verified,P05,G21
+3173,60 months,Current,Not Verified,P07,G21
+3174,60 months,Current,Verified,P07,G21
+3175,60 months,Current,Source Verified,P10,G21
+3176,60 months,Current,Verified,P10,G21
+3177,60 months,Current,Not Verified,P12,G21
+3178,60 months,Current,Verified,P12,G21
+3179,60 months,Fully Paid,Not Verified,P01,G21
+3180,60 months,Fully Paid,Source Verified,P01,G21
+3181,36 months,Charged Off,Source Verified,P01,G16
+3182,36 months,Charged Off,Verified,P01,G16
+3183,36 months,Charged Off,Verified,P02,G16
+3184,36 months,Charged Off,Not Verified,P03,G16
+3185,36 months,Charged Off,Source Verified,P03,G16
+3186,36 months,Charged Off,Verified,P03,G16
+3187,36 months,Charged Off,Not Verified,P04,G16
+3188,36 months,Charged Off,Not Verified,P05,G16
+3189,36 months,Charged Off,Source Verified,P05,G16
+3190,36 months,Charged Off,Verified,P05,G16
+3191,36 months,Charged Off,Not Verified,P07,G16
+3192,36 months,Charged Off,Verified,P07,G16
+3193,36 months,Charged Off,Not Verified,P08,G16
+3194,36 months,Charged Off,Source Verified,P08,G16
+3195,36 months,Charged Off,Verified,P08,G16
+3196,36 months,Charged Off,Verified,P09,G16
+3197,36 months,Charged Off,Not Verified,P10,G16
+3198,36 months,Charged Off,Source Verified,P10,G16
+3199,36 months,Charged Off,Verified,P10,G16
+3200,36 months,Charged Off,Not Verified,P12,G16
+3201,36 months,Charged Off,Source Verified,P12,G16
+3202,36 months,Charged Off,Verified,P12,G16
+3203,36 months,Charged Off,Verified,P13,G16
+3204,36 months,Charged Off,Not Verified,P14,G16
+3205,36 months,Fully Paid,Not Verified,P01,G16
+3206,60 months,Current,Verified,P12,G17
+3207,60 months,Current,Not Verified,P14,G17
+3208,60 months,Current,Source Verified,P14,G17
+3209,60 months,Fully Paid,Not Verified,P01,G17
+3210,60 months,Fully Paid,Source Verified,P01,G17
+3211,60 months,Fully Paid,Verified,P01,G17
+3212,36 months,Fully Paid,Source Verified,P05,G19
+3213,36 months,Fully Paid,Verified,P05,G19
+3214,36 months,Fully Paid,Not Verified,P06,G19
+3215,36 months,Fully Paid,Source Verified,P06,G19
+3216,36 months,Fully Paid,Not Verified,P07,G19
+3217,36 months,Fully Paid,Source Verified,P07,G19
+3218,36 months,Fully Paid,Verified,P07,G19
+3219,36 months,Fully Paid,Not Verified,P08,G19
+3220,36 months,Fully Paid,Source Verified,P08,G19
+3221,36 months,Fully Paid,Verified,P08,G19
+3222,36 months,Fully Paid,Not Verified,P09,G19
+3223,36 months,Fully Paid,Source Verified,P09,G19
+3224,36 months,Fully Paid,Verified,P09,G19
+3225,36 months,Fully Paid,Not Verified,P10,G19
+3226,36 months,Fully Paid,Source Verified,P10,G19
+3227,36 months,Fully Paid,Verified,P10,G19
+3228,36 months,Fully Paid,Not Verified,P11,G19
+3229,36 months,Fully Paid,Not Verified,P12,G19
+3230,36 months,Fully Paid,Source Verified,P12,G19
+3231,36 months,Fully Paid,Verified,P12,G19
+3232,36 months,Fully Paid,Source Verified,P13,G19
+3233,36 months,Fully Paid,Verified,P13,G19
+3234,36 months,Fully Paid,Not Verified,P14,G19
+3235,60 months,Fully Paid,Verified,P01,G21
+3236,60 months,Fully Paid,Not Verified,P02,G21
+3237,60 months,Fully Paid,Source Verified,P02,G21
+3238,60 months,Fully Paid,Not Verified,P02,G17
+3239,60 months,Fully Paid,Source Verified,P02,G17
+3240,60 months,Fully Paid,Verified,P02,G17
+3241,60 months,Fully Paid,Not Verified,P03,G17
+3242,60 months,Fully Paid,Source Verified,P03,G17
+3243,60 months,Fully Paid,Verified,P03,G17
+3244,36 months,Fully Paid,Source Verified,P14,G19
+3245,36 months,Fully Paid,Verified,P14,G19
+3246,60 months,Charged Off,Not Verified,P01,G19
+3247,60 months,Charged Off,Source Verified,P01,G19
+3248,60 months,Charged Off,Verified,P01,G19
+3249,60 months,Charged Off,Source Verified,P02,G19
+3250,60 months,Charged Off,Not Verified,P03,G19
+3251,60 months,Charged Off,Source Verified,P03,G19
+3252,60 months,Charged Off,Verified,P03,G19
+3253,60 months,Charged Off,Not Verified,P04,G19
+3254,60 months,Charged Off,Not Verified,P05,G19
+3255,60 months,Charged Off,Source Verified,P05,G19
+3256,60 months,Charged Off,Verified,P05,G19
+3257,60 months,Charged Off,Source Verified,P06,G19
+3258,60 months,Charged Off,Source Verified,P07,G19
+3259,60 months,Charged Off,Verified,P07,G19
+3260,60 months,Charged Off,Not Verified,P08,G19
+3261,60 months,Charged Off,Verified,P08,G19
+3262,60 months,Charged Off,Not Verified,P10,G19
+3263,60 months,Charged Off,Source Verified,P10,G19
+3264,60 months,Fully Paid,Verified,P02,G21
+3265,60 months,Fully Paid,Not Verified,P03,G21
+3266,60 months,Fully Paid,Source Verified,P03,G21
+3267,60 months,Fully Paid,Verified,P03,G21
+3268,60 months,Fully Paid,Source Verified,P04,G21
+3269,60 months,Fully Paid,Not Verified,P05,G21
+3270,60 months,Fully Paid,Source Verified,P05,G21
+3271,60 months,Fully Paid,Verified,P05,G21
+3272,60 months,Fully Paid,Not Verified,P06,G21
+3273,60 months,Fully Paid,Not Verified,P07,G21
+3274,60 months,Fully Paid,Source Verified,P07,G21
+3275,60 months,Fully Paid,Verified,P07,G21
+3276,60 months,Fully Paid,Not Verified,P08,G21
+3277,60 months,Fully Paid,Source Verified,P08,G21
+3278,60 months,Fully Paid,Not Verified,P09,G21
+3279,60 months,Fully Paid,Source Verified,P09,G21
+3280,60 months,Fully Paid,Not Verified,P10,G21
+3281,60 months,Fully Paid,Source Verified,P10,G21
+3282,60 months,Fully Paid,Verified,P10,G21
+3283,60 months,Fully Paid,Source Verified,P11,G21
+3284,60 months,Fully Paid,Not Verified,P12,G21
+3285,60 months,Fully Paid,Source Verified,P12,G21
+3286,60 months,Fully Paid,Verified,P12,G21
+3287,60 months,Fully Paid,Not Verified,P13,G21
+3288,60 months,Fully Paid,Not Verified,P14,G21
+3289,60 months,Fully Paid,Source Verified,P14,G21
+3290,60 months,Fully Paid,Verified,P14,G21
+3291,36 months,Charged Off,Not Verified,P01,G22
+3292,36 months,Fully Paid,Source Verified,P01,G16
+3293,60 months,Fully Paid,Not Verified,P05,G17
+3294,60 months,Fully Paid,Source Verified,P05,G17
+3295,60 months,Fully Paid,Verified,P05,G17
+3296,60 months,Fully Paid,Source Verified,P06,G17
+3297,60 months,Fully Paid,Verified,P06,G17
+3298,60 months,Fully Paid,Not Verified,P07,G17
+3299,60 months,Fully Paid,Source Verified,P07,G17
+3300,60 months,Fully Paid,Verified,P07,G17
+3301,60 months,Fully Paid,Not Verified,P08,G17
+3302,60 months,Fully Paid,Source Verified,P08,G17
+3303,60 months,Fully Paid,Verified,P08,G17
+3304,60 months,Fully Paid,Not Verified,P09,G17
+3305,60 months,Fully Paid,Source Verified,P09,G17
+3306,60 months,Fully Paid,Verified,P09,G17
+3307,60 months,Fully Paid,Not Verified,P10,G17
+3308,60 months,Fully Paid,Source Verified,P10,G17
+3309,60 months,Fully Paid,Verified,P10,G17
+3310,60 months,Fully Paid,Source Verified,P11,G17
+3311,60 months,Fully Paid,Verified,P11,G17
+3312,60 months,Fully Paid,Not Verified,P12,G17
+3313,60 months,Fully Paid,Source Verified,P12,G17
+3314,60 months,Fully Paid,Verified,P12,G17
+3315,60 months,Fully Paid,Source Verified,P13,G17
+3316,60 months,Fully Paid,Source Verified,P14,G17
+3317,60 months,Fully Paid,Verified,P14,G17
+3318,36 months,Charged Off,Not Verified,P01,G18
+3319,60 months,Charged Off,Verified,P10,G19
+3320,60 months,Charged Off,Not Verified,P12,G19
+3321,60 months,Charged Off,Source Verified,P12,G19
+3322,60 months,Charged Off,Verified,P12,G19
+3323,60 months,Charged Off,Not Verified,P14,G19
+3324,60 months,Charged Off,Source Verified,P14,G19
+3325,60 months,Current,Not Verified,P01,G19
+3326,60 months,Current,Source Verified,P01,G19
+3327,60 months,Current,Verified,P01,G19
+3328,60 months,Current,Not Verified,P02,G19
+3329,60 months,Current,Source Verified,P02,G19
+3330,60 months,Current,Verified,P02,G19
+3331,60 months,Current,Not Verified,P03,G19
+3332,60 months,Current,Verified,P03,G19
+3333,60 months,Current,Source Verified,P05,G19
+3334,60 months,Current,Verified,P05,G19
+3335,60 months,Current,Verified,P07,G19
+3336,60 months,Current,Verified,P08,G19
+3337,60 months,Current,Not Verified,P10,G19
+3338,60 months,Current,Source Verified,P10,G19
+3339,60 months,Current,Verified,P10,G19
+3340,60 months,Current,Not Verified,P12,G19
+3341,60 months,Current,Source Verified,P12,G19
+3342,60 months,Fully Paid,Not Verified,P01,G19
+3343,60 months,Fully Paid,Source Verified,P01,G19
+3344,36 months,Charged Off,Source Verified,P01,G22
+3345,36 months,Charged Off,Verified,P01,G22
+3346,36 months,Charged Off,Verified,P03,G22
+3347,36 months,Charged Off,Not Verified,P05,G22
+3348,36 months,Charged Off,Verified,P05,G22
+3349,36 months,Charged Off,Source Verified,P09,G22
+3350,36 months,Charged Off,Not Verified,P10,G22
+3351,36 months,Charged Off,Source Verified,P10,G22
+3352,36 months,Charged Off,Not Verified,P12,G22
+3353,36 months,Charged Off,Source Verified,P12,G22
+3354,36 months,Charged Off,Verified,P12,G22
+3355,36 months,Fully Paid,Not Verified,P01,G22
+3356,36 months,Fully Paid,Source Verified,P01,G22
+3357,36 months,Fully Paid,Verified,P01,G22
+3358,36 months,Fully Paid,Verified,P01,G16
+3359,36 months,Charged Off,Source Verified,P01,G18
+3360,36 months,Charged Off,Verified,P01,G18
+3361,36 months,Charged Off,Not Verified,P03,G18
+3362,36 months,Charged Off,Verified,P03,G18
+3363,36 months,Charged Off,Not Verified,P04,G18
+3364,36 months,Charged Off,Verified,P04,G18
+3365,36 months,Charged Off,Not Verified,P05,G18
+3366,36 months,Charged Off,Source Verified,P05,G18
+3367,36 months,Charged Off,Not Verified,P06,G18
+3368,36 months,Charged Off,Source Verified,P06,G18
+3369,36 months,Charged Off,Not Verified,P07,G18
+3370,36 months,Charged Off,Verified,P07,G18
+3371,36 months,Charged Off,Not Verified,P08,G18
+3372,36 months,Charged Off,Source Verified,P08,G18
+3373,36 months,Charged Off,Not Verified,P09,G18
+3374,36 months,Charged Off,Source Verified,P09,G18
+3375,36 months,Charged Off,Not Verified,P10,G18
+3376,36 months,Charged Off,Source Verified,P10,G18
+3377,36 months,Charged Off,Verified,P10,G18
+3378,36 months,Charged Off,Not Verified,P12,G18
+3379,36 months,Charged Off,Source Verified,P12,G18
+3380,36 months,Charged Off,Verified,P12,G18
+3381,36 months,Charged Off,Source Verified,P13,G18
+3382,36 months,Fully Paid,Not Verified,P01,G18
+3383,60 months,Fully Paid,Verified,P01,G19
+3384,36 months,Fully Paid,Source Verified,P02,G22
+3385,36 months,Fully Paid,Verified,P02,G22
+3386,36 months,Fully Paid,Not Verified,P03,G22
+3387,36 months,Fully Paid,Source Verified,P03,G22
+3388,36 months,Fully Paid,Verified,P03,G22
+3389,36 months,Fully Paid,Not Verified,P04,G22
+3390,36 months,Fully Paid,Source Verified,P04,G22
+3391,36 months,Fully Paid,Verified,P04,G22
+3392,36 months,Fully Paid,Not Verified,P05,G22
+3393,36 months,Fully Paid,Verified,P05,G22
+3394,36 months,Fully Paid,Not Verified,P06,G22
+3395,36 months,Fully Paid,Not Verified,P07,G22
+3396,36 months,Fully Paid,Source Verified,P07,G22
+3397,36 months,Fully Paid,Verified,P07,G22
+3398,36 months,Fully Paid,Not Verified,P08,G22
+3399,36 months,Fully Paid,Source Verified,P09,G22
+3400,36 months,Fully Paid,Not Verified,P10,G22
+3401,36 months,Fully Paid,Source Verified,P10,G22
+3402,36 months,Fully Paid,Verified,P10,G22
+3403,36 months,Fully Paid,Not Verified,P11,G22
+3404,36 months,Fully Paid,Not Verified,P12,G22
+3405,36 months,Fully Paid,Verified,P12,G22
+3406,36 months,Fully Paid,Not Verified,P13,G22
+3407,36 months,Fully Paid,Source Verified,P13,G22
+3408,36 months,Fully Paid,Not Verified,P14,G22
+3409,36 months,Fully Paid,Verified,P14,G22
+3410,60 months,Charged Off,Not Verified,P01,G22
+3411,60 months,Charged Off,Source Verified,P01,G22
+3412,36 months,Fully Paid,Not Verified,P02,G16
+3413,36 months,Fully Paid,Source Verified,P02,G16
+3414,36 months,Fully Paid,Verified,P02,G16
+3415,36 months,Fully Paid,Not Verified,P03,G16
+3416,36 months,Fully Paid,Source Verified,P03,G16
