@@ -1,0 +1,32 @@
+I am excited to share the completion of my latest project: a Banking Risk Analytics & Loan Portfolio Intelligence Platform! 📊💳
+
+As a Data Analytics Intern at SyntecxHub, I transformed flat, unnormalized consumer lending transactional records into a structured, high-performance database warehouse model to help bank executives and underwriters manage credit risk and optimize lending profitability.
+
+Here is a breakdown of what I built and delivered:
+
+🔧 1. Python Data Pipeline (ETL)
+Used pandas and NumPy to automate data cleansing, handle missing inputs, map regional classifications, and engineer borrower income categories. I also developed a post-ETL testing script to enforce primary/foreign key uniqueness and value constraints with 100% success.
+
+📐 2. Star Schema Data Modeling
+Normalized flat transaction data into a robust Star Schema (1 central Fact table connected to 6 Dimension tables: Customer, Employment, Geography, Date, Grade, and Purpose). This optimized join paths and reduced database size.
+
+💻 3. SQL Relational Analytics
+Authored advanced relational SQL queries using Common Table Expressions (CTEs), window functions (LAG()), and sub-joins to track Month-over-Month originations growth, default exposure trends, and borrower risk cohorts.
+
+📈 4. Power BI Interactive Reporting
+Designed a conformed 5-page reporting suite (Executive Overview, Portfolio Analysis, Borrower Risk, KPI Growth, Risk Segmentation) in Modern Dark Mode. Implemented advanced DAX measures (like USERELATIONSHIP to handle role-playing date relationships) for dynamic analysis.
+
+💡 Key Portfolio Insights Discovered:
+- Term Pricing Mismatches: 60-month term loans default at 22.34% (more than double 36-month terms), but are only priced 3.8% higher. I recommended a 250 bps pricing hike on long-term loans.
+- Grade G Losses: Grade G loans carry a 31.31% default rate, which exceeds their average interest rate (21.40%), resulting in a net loss segment.
+- Small Business Default Exposures: Business loan products default at a rate of 25.62%, indicating the need for collateral requirements for loans over $10,000.
+- 10% DTI Tipping Point: Default rates jump by 176 basis points when a borrower's Debt-to-Income (DTI) ratio passes 10%.
+
+This project gave me hands-on experience in applying SQL, Python, and Power BI to solve real-world financial risk problems.
+
+👉 Check out the full source code, queries, and technical documentation on my GitHub:
+https://github.com/Priyan2520/Banking-Risk-Analytics
+
+I would love to get your thoughts on this! If you work in credit risk or business intelligence, how do you track default concentrations?
+
+#dataanalytics #creditrisk #powerbi #sql #python #dataengineering #businessintelligence #fintech #portfolioanalytics #syntecxhub

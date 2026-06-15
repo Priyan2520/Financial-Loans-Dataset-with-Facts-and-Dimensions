@@ -13,8 +13,8 @@ import numpy as np
 # Define relative paths based on script location
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(SCRIPT_DIR)
-RAW_DIR = os.path.join(BASE_DIR, "Dataset", "raw")
-PROCESSED_DIR = os.path.join(BASE_DIR, "Dataset", "processed")
+RAW_DIR = os.path.join(BASE_DIR, "data", "raw")
+PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
 
 # Create output directories if they do not exist
 os.makedirs(PROCESSED_DIR, exist_ok=True)

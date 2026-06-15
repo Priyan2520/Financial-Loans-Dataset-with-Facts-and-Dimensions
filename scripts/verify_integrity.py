@@ -12,7 +12,7 @@ import pandas as pd
 # Define relative paths based on script location
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(SCRIPT_DIR)
-PROCESSED_DIR = os.path.join(BASE_DIR, "Dataset", "processed")
+PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
 
 def test_referential_integrity(fact_df, dim_df, fact_fk, dim_pk, dim_name):
     """Verifies that all values in the fact's FK column exist in the dimension's PK column."""
